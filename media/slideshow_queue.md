@@ -9,7 +9,7 @@ Scheduled: Nov 29 14:30 = Dark Mysteries (6b0b16075d4376bde3c7db0b)
 Order (strongest reference first):
 1. Free Grotti Cheetah + garage (ref GameRant 975K, missable!) - 6b0b1f3f5d4376bde3cc1049 - media/edits/2026-11-29_slides_cheetah
 2. BuckMe explained (ref kiminino72 919K) - 6b0b274d64285fb3372d8107 - media/edits/2026-11-29_slides_buckme
-3. Lucia's boldest outfits (ref HxA_RSHA31 963K; ref images look AI-made -> owner toggles the AI label in-app) - 6b0b27545d4376bde3cfae25 - media/edits/2026-11-29_slides_lucia_outfits
+3. Lucia's boldest outfits (ref HxA_RSHA31 963K; owner 2026-11-28: keep exactly as built, no changes) - 6b0b27545d4376bde3cfae25 - media/edits/2026-11-29_slides_lucia_outfits
 4. 7 side missions you shouldn't skip (SPOILER, ref 181K) - 6b0b1f7f64285fb3372a1fd5 - media/edits/2026-11-29_slides_side_missions
 5. 480 collectible cards (ref halt_addicted 51K / 1.2K bookmarks) - 6b0b1f791a50ad40505a4919 - media/edits/2026-11-29_slides_cards
 6. $67,200 secret room + Tallaloko Knife (ref GTA6NewsHub) - 6b0b27581a50ad40505dba7b - media/edits/2026-11-29_slides_tallaloko_knife
