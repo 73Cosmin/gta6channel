@@ -247,3 +247,6 @@ Footage: best = owner's own capture of the walkthrough (original -> no 'unorigin
 guide footage re-narrated by us (rule 7: transform). Every step must be visible in the footage (no guessed steps).
 Workflow = skill **/guide-video** (`.claude/skills/guide-video`): prep -> script -> vo -> config -> build -> check -> publish. Builder: `tools/guide_build.py` (one footage cut per VO sentence, title box, captions).
 First one: 2026-11-26_guide_serial_killer_quest (gameranx '10 Secret Locations' #7, 39.6 s).
+
+## Slideshow queue (2026-11-28)
+Finished TikTok slideshows wait as Buffer reminder drafts; `media/slideshow_queue.md` lists the order. Each day the content run puts the top one on 14:30 (notification) unless a fresher owner request exists.
