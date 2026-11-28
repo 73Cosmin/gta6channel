@@ -9,13 +9,13 @@ TWITCH_TOKEN). Never write the key into a file, log or chat. Also accepted: ELEV
   python3 tools/eleven.py scribe in.mp3 words.json [language]     # word timings for info_build.py
   python3 tools/eleven.py music "<prompt>" out.mp3 [seconds]
 
-Defaults: voice Nicholas – YouTuber AHc7z8dzjrGlVbbQ8enm, model eleven_v4 (CLAUDE.md).
+Defaults: voice Cosmin (owner clone, 2026-11-28) QpPKTqz22VJzwAXh6fRU, model eleven_v4 (CLAUDE.md).
 scribe writes [["word",start,end], ...] — paste straight into the config's "words".
 """
 import json, os, sys, urllib.request, urllib.error, uuid
 
 API = "https://api.elevenlabs.io/v1"
-VOICE = "AHc7z8dzjrGlVbbQ8enm"
+VOICE = "QpPKTqz22VJzwAXh6fRU"   # Cosmin (owner clone); was Nicholas AHc7z8dzjrGlVbbQ8enm
 MODEL = "eleven_v4"
 
 

@@ -5,7 +5,7 @@
                                                      contact sheet every 2 s (timestamps = section seconds)
   guide.py sheet <name> <from> <to> [step]            extra contact sheet of the section (default step 1 s)
   guide.py frame <name> <t>                           one full-size section frame (read menus/map text)
-  guide.py vo    <name> "<script with [excited]>"     Nicholas TTS + Scribe word timings + sentence list
+  guide.py vo    <name> "<script with [excited]>"     Cosmin (owner clone) TTS + Scribe word timings + sentence list
   guide.py check <name> [t1 t2 ...]                   phone-crop frames of media/edits/<date>_guide_<name>.mp4
 Times may be seconds or m:ss. Files: media/raw/yt/<name>/ (gitignored), sheets in /tmp/guide_<name>/.
 """

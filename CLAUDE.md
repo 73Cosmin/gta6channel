@@ -10,7 +10,7 @@ relax them. Read `playbook.md` before doing anything; it holds the mix, slots an
   account time zone **Europe/Vienna**. Always use the exact channel IDs in `playbook.md`.
 - **OpusClip** connector — turns long videos (YouTube/Twitch URLs) into vertical clips with captions.
   Trial plan with limited minutes: check `opusclip_get_usage` before submitting; never buy or upgrade.
-- **ElevenLabs** connector (Creator plan, ~130k chars/month) — AI voiceover (voice **Nicholas – YouTuber**, `AHc7z8dzjrGlVbbQ8enm`, model
+- **ElevenLabs** connector (Creator plan, ~130k chars/month) — AI voiceover (voice **Cosmin** (owner's own clone, owner 2026-11-28 ~20:00; replaces Nicholas), `QpPKTqz22VJzwAXh6fRU`, model
   `eleven_v4`, generations_count 1 on scheduled runs), word timings (Scribe), background music, images.
 - **ElevenLabs fallback (no connector needed)** — if the ElevenLabs connector fails to connect, use
   `python3 tools/eleven.py` (REST API). Key = env var `ELEVENLABS_TOKEN` in the cloud **gta6**
@@ -35,7 +35,7 @@ Build with `python3 tools/info_build.py media/configs/<name>.json` (keep the con
    streamer/creator is talking. Word timings from ElevenLabs Scribe (`eleven_scribe_v1`).
 3. **Creator clips: NO AI voice** (owner 2026-11-19 23:40, "nicht gut"). Instead run
    `python3 tools/replay_extend.py <cfg> <cfg_rp> <payoff_start> <payoff_end>` -> slow-mo replay, total 20-30 s, never <15 s
-   (TikTok flagged a 12 s re-cut as "unoriginal, low-quality" 2026-11-19). Info videos only: **Voice**: Nicholas – YouTuber `AHc7z8dzjrGlVbbQ8enm`, model `eleven_v4`, hyped/enthusiastic
+   (TikTok flagged a 12 s re-cut as "unoriginal, low-quality" 2026-11-19). Info videos only: **Voice**: Cosmin (owner clone) `QpPKTqz22VJzwAXh6fRU`, model `eleven_v4`, hyped/enthusiastic
    delivery (use tags like [excited]). Memes/vibe edits may skip voice.
 4. **Compilations/Top-5: NO music bed** (owner 2026-11-20: "die Musik stört") - original audio + `media/music/sting_whoosh_boom.wav`
    at every rank change (`"music": null, "sting": ...` in the top5 config). Single clips/info videos: **Background music under every video** (`media/music/`, ducked under the voice, loudnorm -14 LUFS).
