@@ -1,0 +1,140 @@
+{
+ "title": [
+  "this mode is gonna be",
+  "diabolical in online 🤣🤣"
+ ],
+ "game_db": -6,
+ "out": "media/edits/2026-11-28_dirtbike_diabolical_cuts.mp4",
+ "style": "cuts",
+ "segments": [
+  {
+   "src": "media/raw/clips/dirtbike/c.mp4",
+   "a": 26.3,
+   "b": 29.7,
+   "cx": 0.5,
+   "sfx": [
+    {
+     "name": "fast_as_f_boi_short",
+     "t": 26.5,
+     "db": 0
+    }
+   ]
+  },
+  {
+   "src": "media/raw/clips/dirtbike/a.mp4",
+   "a": 71.95,
+   "b": 73.6,
+   "cx": 0.4,
+   "hits": [
+    {
+     "t": 72.68,
+     "x": 0.3,
+     "y": 0.6,
+     "z": 1.8,
+     "freeze": 0.35,
+     "slow": [
+      0.5,
+      0.4
+     ],
+     "sfx": "fortnite_pump_shotgun",
+     "db": 0
+    }
+   ],
+   "sfx": [
+    {
+     "name": "cat_laugh",
+     "t": 73.3,
+     "db": -5
+    }
+   ]
+  },
+  {
+   "src": "media/raw/clips/dirtbike/a.mp4",
+   "a": 83.2,
+   "b": 85.4,
+   "cx": 0.5,
+   "sfx": [
+    {
+     "name": "omg",
+     "t": 84.35,
+     "db": -2
+    }
+   ]
+  },
+  {
+   "src": "media/raw/clips/dirtbike/a.mp4",
+   "a": 6.2,
+   "b": 11.4,
+   "cx": 0.5,
+   "speed": 1.1,
+   "hits": [
+    {
+     "t": 6.75,
+     "x": 0.45,
+     "y": 0.62,
+     "z": 1.5,
+     "freeze": 0.3,
+     "slow": [
+      0.4,
+      0.5
+     ],
+     "sfx": "metal_pipe",
+     "db": -2
+    }
+   ],
+   "sfx": [
+    {
+     "name": "roblox_oof",
+     "t": 7.45,
+     "db": 0
+    },
+    {
+     "name": "punch",
+     "t": 9.95,
+     "db": -4
+    }
+   ]
+  },
+  {
+   "src": "media/raw/clips/dirtbike/c.mp4",
+   "a": 172.85,
+   "b": 174.4,
+   "cx": 0.5,
+   "hits": [
+    {
+     "t": 173.27,
+     "x": 0.56,
+     "y": 0.55,
+     "z": 1.7,
+     "freeze": 0.35,
+     "slow": [
+      0.5,
+      0.4
+     ],
+     "sfx": "fortnite_sniper_shot",
+     "db": 0
+    }
+   ],
+   "sfx": [
+    {
+     "name": "hehe_boi",
+     "t": 174.0,
+     "db": -3
+    }
+   ]
+  },
+  {
+   "src": "media/raw/clips/dirtbike/a.mp4",
+   "a": 170.6,
+   "b": 176.2,
+   "cx": 0.5,
+   "sfx": [
+    {
+     "name": "sad_trumpet",
+     "t": 173.1,
+     "db": -3
+    }
+   ]
+  }
+ ]
+}

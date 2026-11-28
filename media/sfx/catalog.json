@@ -428,6 +428,32 @@
    "source": "existing in media/music/",
    "path": "media/music/mentality_end_hit.wav",
    "dur": 1.4
+  },
+  {
+   "name": "fast_as_f_boi",
+   "desc": "\"I'm fast as f*** boi\"",
+   "tags": [
+    "meme",
+    "fast",
+    "overtake",
+    "speed"
+   ],
+   "use": "overtaking several riders, speed boost, blowing past someone",
+   "source": "https://youtu.be/zu6jr9WF7ZI",
+   "dur": 6.51
+  },
+  {
+   "name": "fast_as_f_boi_short",
+   "desc": "\"I'm fast as f*** boi\" (short)",
+   "tags": [
+    "meme",
+    "fast",
+    "overtake",
+    "speed"
+   ],
+   "use": "short version: only 'I'm fast as f*** boy' + laugh",
+   "source": "owner upload",
+   "dur": 2.99
   }
  ]
 }
