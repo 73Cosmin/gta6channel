@@ -476,3 +476,4 @@
 - ~19:15 (Nov 28) OWNER: 2-3 slideshows/day (11:30/14:30/18:30 reminders). Cheetah slides sent to owner, posted manually now. Nov 29: BuckMe 11:30, Mysteries 14:30, Lucia outfits 18:30.
 - ~19:25 (Nov 28) OWNER posted the Grotti Cheetah slideshow manually on TikTok (cheetah slides). Next sent to owner: BuckMe for Nov 29 11:30.
 - ~20:40 (Nov 28) OWNER: own cloned voice "Cosmin" (QpPKTqz22VJzwAXh6fRU) replaces Nicholas for every voiceover. Updated CLAUDE.md, tools/eleven.py default, guide.py, content-run prompt (also: 2-3 slideshows/day from the queue, glitches allowed).
+- ~21:30 (Nov 28) OWNER upload (Jason picks Lucia up from prison, TikTok repost w/ text): cropped the clean 576x284 gameplay band (all text/TikTok logo gone), AI-upscaled every frame x4 (Real-ESRGAN compact, tools/vup) -> media/edits/2026-11-28_jason_lucia_release_upscaled.mp4 (2304x1136, 22 s). New skill /edit (tools/edit_build.py, ref @hoboedits1 3.3M views).
