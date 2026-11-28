@@ -112,7 +112,8 @@ videos or X stories 2+ days ahead. Older finished posts wait as Buffer DRAFTS an
 **CONTENT PLAN v5 (owner 2026-11-28 ~09:05: "die Guides sind auf TikTok richtig tot, auf YouTube geht's noch halbwegs"):**
 - **TikTok: NO guide VIDEOS any more.** TikTok gets the utility content as SLIDESHOWS (/slideshow: lists like 'every supercar +
   location', step-by-step how-tos like Hurricane) = owner REMINDER at 14:30 (1/day; a 2nd only if the owner asks), plus strong
-  own captures / banger clips when available. Data: TT guides 181-1.4K vs slideshows 9.8K-38K (supercars 9,765 overnight).
+  own captures / banger clips when available. **OWNER 2026-11-28 ~19:15: 2-3 SLIDESHOW REMINDERS PER DAY (11:30 / 14:30 / 18:30)
+  so the infos don't go stale - queue in media/slideshow_queue.md.** Data: TT guides 181-1.4K vs slideshows 9.8K-38K (supercars 9,765 overnight).
 - **Guide videos (/guide-video) = YouTube Shorts** (Porsche guide: 6.2K on YT vs 425 on TT), slots 07:00/10:00/20:00,
   IG Reel for the day's strongest one. A finished guide never goes to TikTok.
 **(slots/count superseded by v5 for TikTok) CONTENT PLAN v4 (owner 2026-11-27 ~10:20: "zu viel gerade") - TikTok MAX 4 POSTS PER DAY**, default slots **07:00, 10:00, 14:30, 20:00**
