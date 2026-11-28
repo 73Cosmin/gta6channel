@@ -69,7 +69,7 @@
    "img": [
     "media/raw/yt/ss_eggs/03_scene_x4.png",
     0,
-    260,
+    480,
     99999,
     99999
    ],
@@ -202,10 +202,19 @@
  ],
  "end": {
   "h1": [
+   "WHICH ONE",
+   "DID YOU MISS?"
+  ],
+  "sub": "Bet you missed at least one - tell me",
+  "cta": "FOLLOW FOR PART 2"
+ },
+ "follow_slide": {
+  "after": 2,
+  "h1": [
    "FOLLOW FOR",
    "PART 2"
   ],
-  "sub": "Bet you missed at least one - which?",
-  "cta": "MORE SECRET LOCATIONS NEXT"
+  "sub": "Part 2 drops next: more secret locations nobody talks about",
+  "cta": "6 MORE EGGS"
  }
 }

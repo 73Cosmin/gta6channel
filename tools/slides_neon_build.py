@@ -22,7 +22,12 @@ FX, FB, FS = ("brand/fonts/BarlowCondensed-ExtraBold.ttf", "brand/fonts/BarlowCo
 fx = lambda s: ImageFont.truetype(FX, s); fb = lambda s: ImageFont.truetype(FB, s); fs = lambda s: ImageFont.truetype(FS, s)
 CREAM = (250, 240, 225); CARD = (28, 22, 52, 215); NAVY = (24, 18, 46)
 hexc = lambda h: tuple(int(h[i:i + 2], 16) for i in (1, 3, 5))
-items = C["items"]; N = len(items) + 2
+items = C["items"]
+# owner 2026-11-28: 'FOLLOW FOR PART 2' as slide 3-4 (nobody swipes to the last slide) -> "follow_slide": {"after": 2, ...}
+FOL = C.get("follow_slide"); FA = FOL.get("after", 2) if FOL else 99
+N = len(items) + 2 + (1 if FOL else 0)
+def snum(k):   # slide number of item k (0-based)
+    return k + 2 + (1 if k >= FA else 0)
 
 
 def background():
@@ -186,7 +191,7 @@ save(im, 1)
 
 # 2) items
 for k, it in enumerate(items):
-    col = hexc(it["color"]); im = BG.convert("RGBA"); brand(im, k + 2); d = ImageDraw.Draw(im)
+    col = hexc(it["color"]); im = BG.convert("RGBA"); brand(im, snum(k)); d = ImageDraw.Draw(im)
     pic = fit(crop_img(it["img"]), 940, 410); x0, y0 = (W - 940) // 2, 100
     if C.get("img_border", False):   # owner 2026-11-28: no coloured frame around pictures (looks less AI)
         d.rounded_rectangle((x0 - 7, y0 - 7, x0 + 947, y0 + 417), 32, fill=col)
@@ -208,19 +213,33 @@ for k, it in enumerate(items):
         yy = y + 54
         for ln in lines: d.text((x0 + 124, yy), ln, font=cf, fill=CREAM); yy += 38
         y += ch + 14
-    nav(im, k); save(im, k + 2)
+    nav(im, k); save(im, snum(k))
 
-# 3) end
-e = C["end"]; im = BG.convert("RGBA"); brand(im, N)
-y = 140
-for ln in e["h1"]:
-    f = fx(130)
-    while ImageDraw.Draw(im).textlength(ln, font=f) > W - 110: f = fx(f.size - 4)
-    shadow_text(im, (W / 2, y), ln, f, CREAM, off=8); y += int(f.size * 0.93)
-stripe(im, y + 16, (255, 95, 175)); y += 66
-d = ImageDraw.Draw(im)
-for ln in wrap(d, e["sub"].upper(), fb(44), W - 160):
-    shadow_text(im, (W / 2, y), ln, fb(44), (255, 210, 90), off=3); y += 52
-circles_row(im, y + 150, r=82, dy=235)
-shadow_text(im, (W / 2, 1225), e.get("cta", "SAVE THIS FOR LATER"), fx(64), CREAM, off=5)
-save(im, N)
+# 3) text slides: follow CTA (mid-deck) + end
+def text_slide(e, num, circles=True, swipe=False):
+    im = BG.convert("RGBA"); brand(im, num)
+    y = 140
+    for ln in e["h1"]:
+        f = fx(130)
+        while ImageDraw.Draw(im).textlength(ln, font=f) > W - 110: f = fx(f.size - 4)
+        shadow_text(im, (W / 2, y), ln, f, CREAM, off=8); y += int(f.size * 0.93)
+    stripe(im, y + 16, (255, 95, 175)); y += 66
+    d = ImageDraw.Draw(im)
+    for ln in wrap(d, e["sub"].upper(), fb(44), W - 160):
+        shadow_text(im, (W / 2, y), ln, fb(44), (255, 210, 90), off=3); y += 52
+    if circles:
+        circles_row(im, y + 150, r=82, dy=235)
+    cta = e.get("cta", "SAVE THIS FOR LATER")
+    if swipe:
+        shadow_text(im, (W / 2 - 40, 1225), cta, fx(64), CREAM, off=5)
+        d = ImageDraw.Draw(im); ax = W / 2 - 40 + d.textlength(cta, font=fx(64)) / 2 + 24
+        d.line((ax, 1262, ax + 70, 1262), fill=CREAM, width=9); d.polygon([(ax + 92, 1262), (ax + 64, 1242), (ax + 64, 1282)], fill=CREAM)
+    else:
+        shadow_text(im, (W / 2, 1225), cta, fx(64), CREAM, off=5)
+    save(im, num)
+
+
+if FOL:
+    text_slide({"h1": FOL.get("h1", ["FOLLOW FOR", "PART 2"]), "sub": FOL.get("sub", ""), "cta": FOL.get("cta", "KEEP SWIPING")},
+               FA + 2, circles=FOL.get("circles", True), swipe=True)
+text_slide(C["end"], N)

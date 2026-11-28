@@ -112,7 +112,7 @@ videos or X stories 2+ days ahead. Older finished posts wait as Buffer DRAFTS an
 **CONTENT PLAN v6 - GROWTH FIXES (owner 2026-11-28 ~23:30 'setz die Punkte um', from the 28-day TikTok analytics: 726K views
 but only 0.2% profile visits / 0.03% follows, comments 0.06%, search 4.1%, our viewers watch EASTER-EGG/LOCATION posts + VIBE EDITS):**
 - **SERIES, not one-offs:** slideshows run as numbered series ('Every GTA 6 easter egg - Part 1/5', 'Secret weapon locations
-  Part 2'). Title + cover say 'PART n'; the LAST slide = 'FOLLOW FOR PART n+1' (+ what's in it). Same series topic max every
+  Part 2'). Title + cover say 'PART n'; **'FOLLOW FOR PART n+1' is SLIDE 3-4** (owner 2026-11-28: almost nobody swipes to the last slide; neon builder `follow_slide: {after: 2}`), the last slide repeats it with the comment question. Same series topic max every
   2-3 days so Part 2 lands while Part 1 still travels. Track parts in media/slideshow_queue.md.
 - **ONE IDENTITY:** own content only in English, same look (official artwork cover + neon/card brand, @ne0nleonida watermark).
   German streamer re-cuts only when a clip is a clear banger - they bring views, not followers.
