@@ -333,3 +333,11 @@
 - (2026-11-27 01:15 run) Only new read: IG SWAT Reel 131 views / reach 109 / 10.5 s avg @7.5 h - IDENTICAL to the Lucia Reel (131 / 111) -> IG Reels sit at a ~130-view floor whatever the content. LESSON: IG is not where reach comes from right now; keep IG to the 1 strongest guide/day and spend effort on TikTok. Process lesson: Buffer had TWO TikTok posts at 19:00 (Urus guide + SWAT moved there by a manual swap) and the Urus caption still had the banned 'Fan page, not affiliated' line -> RULE: every run lists today's scheduled TT posts, checks for two posts in one slot and greps captions for 'affiliated'/'Fan page' before building anything.
 
 - 2026-11-28 OWNER: slideshows with an OFFICIAL GTA VI ARTWORK on slide 1 always performed best (Platinum 278K Lucia artwork, Hurricane 37K Jason) vs gameplay/map covers (controls 3.6K, collectibles 4.7K, supercars 10K). Rule: every slideshow cover = artwork from brand/artwork/ (22 official Rockstar wallpapers).
+
+## TikTok analytics read (owner screen recording 2026-11-28, period Oct 31 - Nov 27, 28 days)
+- 726.4K post views, 565K viewers (565.1K NEW = ~100%), 40.1K likes, 464 comments, 6.1K shares, 1.5K profile views, followers 273 (+239).
+- Traffic: For You 94.0%, Search 4.1%, profile 1.8%. Hit-driven: Platinum slideshow 433K = 60% of all views; MontanaBlack Delfin 128K; Hurricane 38K; Monte mentality 16K; everything else 3.5-6.3K.
+- CONVERSION IS THE BOTTLENECK: 0.2% of views -> profile visit, 0.03% -> follow. Shares/views 0.84% (good), comments/views 0.06% (weak).
+- Viewers 75% male (followers 61/39). Active peak Sat 00-01h; daily views peaked Nov 22 (19.2K).
+- Our viewers also watch: Overtime, Typical Gamer, SpectreX Gaming, DarkFire; their top posts = EASTER EGG LOCATIONS (TMNT 8.8M, 4 secret gold guns 8M, Scarface 3.4M) and VIBE EDITS with music ('the reason is you #gta6 #miami' 8.3M/2.8M).
+- Actions: series + 'Part 2' CTA, pin the 3 best posts, one consistent identity (English, same cover look), search keywords on the cover + caption, easter-egg location lists, /edit vibe edits, a late slot ~21:30-23:00.
