@@ -474,3 +474,4 @@
 | 2026-11-29 14:30 | TikTok (reminder) | Utility slideshow, NEON style (8 slides) | SPOILER GTA 6's 6 darkest mysteries | 📋 @kiminino72 (X) | 6b0b16075d4376bde3c7db0b |
 - ~19:30 (Nov 28) OWNER sent 8 X refs -> 8 neon slideshows (official artwork covers, NO picture frames per owner 'sieht weniger wie KI aus'; preview of cards approved 'passt'). All saved as TikTok REMINDER drafts in Buffer; daily 14:30 queue in media/slideshow_queue.md. Sources credited in captions + tiny on slides. Card spots read via OCR from @halt_addicted screenshots; egg regions read from @AdnaanJnr map frames.
 - ~19:15 (Nov 28) OWNER: 2-3 slideshows/day (11:30/14:30/18:30 reminders). Cheetah slides sent to owner, posted manually now. Nov 29: BuckMe 11:30, Mysteries 14:30, Lucia outfits 18:30.
+- ~19:25 (Nov 28) OWNER posted the Grotti Cheetah slideshow manually on TikTok (cheetah slides). Next sent to owner: BuckMe for Nov 29 11:30.
