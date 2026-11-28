@@ -17,6 +17,8 @@ relax them. Read `playbook.md` before doing anything; it holds the mix, slots an
   environment (like `TWITCH_TOKEN`; never put it in files/chat). `check` | `tts "<text>" out.mp3` |
   `scribe in.mp3 words.json` (word timings for info_build.py) | `music "<prompt>" out.mp3 30`.
   Last resort if both fail: local faster-whisper for timings (see learning.md).
+- **SFX library** (owner 2026-11-28) — `media/sfx/` (catalog.json, 30+ meme/gun/fail/reaction sounds), `python3 tools/sfx.py
+  list|place|add`, skill `/sfx`. Owner picks on the soundboard (link in media/sfx/README.md); new sounds -> `sfx.py add`.
 - **ffmpeg** — local edits: 9:16 crop, trims, burned-in captions, mixing voiceover.
 - Media for Buffer must be a public permanent HTTPS URL. Put finished files in `media/edits/`,
   commit + push to `main`, and use

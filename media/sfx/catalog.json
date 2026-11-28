@@ -1,0 +1,433 @@
+{
+ "_readme": "SFX library. Files: media/sfx/<name>.wav (48 kHz stereo, peak -1 dBFS, silence trimmed). Use tools/sfx.py (list / place / add). Skill: .claude/skills/sfx/SKILL.md",
+ "sounds": [
+  {
+   "name": "omg",
+   "desc": "\"Ohh my God\" voice",
+   "tags": [
+    "reaction",
+    "meme",
+    "shock"
+   ],
+   "use": "jaw-drop moment, crazy stunt, unexpected reveal",
+   "source": "https://youtu.be/NQrfRZKWcJE (No Copyright Sound Effects / NCSE)",
+   "dur": 1.82
+  },
+  {
+   "name": "awkward_cricket",
+   "desc": "crickets chirping",
+   "tags": [
+    "fail",
+    "awkward",
+    "silence"
+   ],
+   "use": "joke that lands flat, nobody reacts, empty street",
+   "source": "https://youtu.be/NQrfRZKWcJE (No Copyright Sound Effects / NCSE)",
+   "dur": 3.82
+  },
+  {
+   "name": "rizz",
+   "desc": "rizz 'brr' sound",
+   "tags": [
+    "meme",
+    "flirt",
+    "cool"
+   ],
+   "use": "smooth move, picking up an NPC, flex",
+   "source": "https://youtu.be/NQrfRZKWcJE (No Copyright Sound Effects / NCSE)",
+   "dur": 1.43
+  },
+  {
+   "name": "metal_pipe",
+   "desc": "metal pipe clang",
+   "tags": [
+    "fail",
+    "impact",
+    "meme"
+   ],
+   "use": "something falls / hits hard, ragdoll, dumb crash",
+   "source": "https://youtu.be/NQrfRZKWcJE (No Copyright Sound Effects / NCSE)",
+   "dur": 2.61
+  },
+  {
+   "name": "cat_laugh",
+   "desc": "cat laughing",
+   "tags": [
+    "laugh",
+    "meme",
+    "fail"
+   ],
+   "use": "making fun of a fail",
+   "source": "https://youtu.be/NQrfRZKWcJE (No Copyright Sound Effects / NCSE)",
+   "dur": 3.23
+  },
+  {
+   "name": "ive_got_this_fah",
+   "desc": "\"I've got this... FAAAH\"",
+   "tags": [
+    "fail",
+    "meme",
+    "overconfidence"
+   ],
+   "use": "confident setup -> instant fail (quote-cut style)",
+   "source": "https://youtu.be/NQrfRZKWcJE (No Copyright Sound Effects / NCSE)",
+   "dur": 2.55
+  },
+  {
+   "name": "dun_dun_dun",
+   "desc": "dun dun dunnn drama",
+   "tags": [
+    "drama",
+    "reveal",
+    "suspense"
+   ],
+   "use": "plot twist, police show up, reveal of a secret",
+   "source": "https://youtu.be/NQrfRZKWcJE (No Copyright Sound Effects / NCSE)",
+   "dur": 3.99
+  },
+  {
+   "name": "keyboard_typing",
+   "desc": "keyboard typing",
+   "tags": [
+    "ui",
+    "ambient",
+    "hacker"
+   ],
+   "use": "phone/menu/hacking shots, text appearing on screen",
+   "source": "https://youtu.be/NQrfRZKWcJE (No Copyright Sound Effects / NCSE)",
+   "dur": 5.19
+  },
+  {
+   "name": "why_are_you_running",
+   "desc": "\"Why are you running?\"",
+   "tags": [
+    "meme",
+    "chase",
+    "police"
+   ],
+   "use": "chase, NPC flees, running from cops",
+   "source": "https://youtu.be/NQrfRZKWcJE (No Copyright Sound Effects / NCSE)",
+   "dur": 6.46
+  },
+  {
+   "name": "oh_no_no_laugh",
+   "desc": "\"oh no no no\" + laugh",
+   "tags": [
+    "fail",
+    "meme",
+    "laugh"
+   ],
+   "use": "long fail build-up, car about to crash",
+   "source": "https://youtu.be/NQrfRZKWcJE (No Copyright Sound Effects / NCSE)",
+   "dur": 10.72
+  },
+  {
+   "name": "pew",
+   "desc": "cartoon 'pew' shot",
+   "tags": [
+    "gun",
+    "cartoon",
+    "funny"
+   ],
+   "use": "silly gunshot, finger gun, weak weapon",
+   "source": "https://youtu.be/NQrfRZKWcJE (No Copyright Sound Effects / NCSE)",
+   "dur": 0.51
+  },
+  {
+   "name": "shocked",
+   "desc": "shocked reaction sting",
+   "tags": [
+    "reaction",
+    "shock"
+   ],
+   "use": "sudden surprise, cut-to-reveal",
+   "source": "https://youtu.be/NQrfRZKWcJE (No Copyright Sound Effects / NCSE)",
+   "dur": 1.18
+  },
+  {
+   "name": "sad_trumpet",
+   "desc": "sad trumpet (wah wah wah)",
+   "tags": [
+    "fail",
+    "sad"
+   ],
+   "use": "failed mission, wasted, lost money",
+   "source": "https://youtu.be/NQrfRZKWcJE (No Copyright Sound Effects / NCSE)",
+   "dur": 3.75
+  },
+  {
+   "name": "wee_wee_wee",
+   "desc": "\"weee weee weeee\"",
+   "tags": [
+    "meme",
+    "fall",
+    "fly"
+   ],
+   "use": "ragdoll flying, car jump, falling from height",
+   "source": "https://youtu.be/NQrfRZKWcJE (No Copyright Sound Effects / NCSE)",
+   "dur": 9.38
+  },
+  {
+   "name": "what_da_dog_doin",
+   "desc": "\"what da dog doin\"",
+   "tags": [
+    "meme",
+    "animal",
+    "confused"
+   ],
+   "use": "dogs/animals doing something weird, confused moment",
+   "source": "https://youtu.be/NQrfRZKWcJE (No Copyright Sound Effects / NCSE)",
+   "dur": 1.09
+  },
+  {
+   "name": "wow",
+   "desc": "\"Wow\" voice",
+   "tags": [
+    "reaction",
+    "meme"
+   ],
+   "use": "impressive shot, nice car, nice view",
+   "source": "https://youtu.be/NQrfRZKWcJE (No Copyright Sound Effects / NCSE)",
+   "dur": 0.68
+  },
+  {
+   "name": "roblox_oof",
+   "desc": "Roblox 'oof'",
+   "tags": [
+    "death",
+    "fail",
+    "meme"
+   ],
+   "use": "character dies / gets hit (very short)",
+   "source": "https://youtu.be/NQrfRZKWcJE (No Copyright Sound Effects / NCSE)",
+   "dur": 0.28
+  },
+  {
+   "name": "ok",
+   "desc": "\"OK\" voice",
+   "tags": [
+    "reaction",
+    "meme"
+   ],
+   "use": "deadpan reaction, awkward acceptance",
+   "source": "https://youtu.be/NQrfRZKWcJE (No Copyright Sound Effects / NCSE)",
+   "dur": 0.36
+  },
+  {
+   "name": "romantic",
+   "desc": "romantic music sting",
+   "tags": [
+    "love",
+    "meme",
+    "flirt"
+   ],
+   "use": "Lucia & Jason moment, NPC flirt, sunset car shot",
+   "source": "https://youtu.be/NQrfRZKWcJE (No Copyright Sound Effects / NCSE)",
+   "dur": 6.88
+  },
+  {
+   "name": "wrong_buzzer",
+   "desc": "wrong answer buzzer",
+   "tags": [
+    "fail",
+    "wrong",
+    "quiz"
+   ],
+   "use": "wrong choice, myth busted, 'don't do this'",
+   "source": "https://youtu.be/NQrfRZKWcJE (No Copyright Sound Effects / NCSE)",
+   "dur": 1.04
+  },
+  {
+   "name": "money",
+   "desc": "cash register / money",
+   "tags": [
+    "money",
+    "cash",
+    "win"
+   ],
+   "use": "money glitch, payout, robbery loot, price reveal",
+   "source": "https://youtu.be/NQrfRZKWcJE (No Copyright Sound Effects / NCSE)",
+   "dur": 1.13
+  },
+  {
+   "name": "ocean_meme",
+   "desc": "ocean meme music",
+   "tags": [
+    "meme",
+    "sad",
+    "ironic"
+   ],
+   "use": "dramatic slow scene played for laughs, ironic sadness",
+   "source": "https://youtu.be/NQrfRZKWcJE (No Copyright Sound Effects / NCSE)",
+   "dur": 10.84
+  },
+  {
+   "name": "eh_eh_eh",
+   "desc": "\"eh eh ehhhh\"",
+   "tags": [
+    "meme",
+    "funny"
+   ],
+   "use": "awkward silly moment, NPC weird behaviour",
+   "source": "https://youtu.be/NQrfRZKWcJE (No Copyright Sound Effects / NCSE)",
+   "dur": 6.68
+  },
+  {
+   "name": "anime_ah",
+   "desc": "anime 'ahhh' scream",
+   "tags": [
+    "reaction",
+    "meme",
+    "anime"
+   ],
+   "use": "sudden surprise, character startled (short)",
+   "source": "https://youtu.be/NQrfRZKWcJE (No Copyright Sound Effects / NCSE)",
+   "dur": 0.57
+  },
+  {
+   "name": "hehe_boi",
+   "desc": "\"hehe boi\"",
+   "tags": [
+    "meme",
+    "funny",
+    "sneaky"
+   ],
+   "use": "sneaky move, getting away with it",
+   "source": "https://youtu.be/NQrfRZKWcJE (No Copyright Sound Effects / NCSE)",
+   "dur": 1.33
+  },
+  {
+   "name": "cartoon_run",
+   "desc": "cartoon running feet",
+   "tags": [
+    "cartoon",
+    "run",
+    "escape"
+   ],
+   "use": "running away, fast exit, escape",
+   "source": "https://youtu.be/NQrfRZKWcJE (No Copyright Sound Effects / NCSE)",
+   "dur": 2.07
+  },
+  {
+   "name": "meme_final",
+   "desc": "meme outro music",
+   "tags": [
+    "outro",
+    "meme",
+    "ending"
+   ],
+   "use": "end of a meme video, credits-style ending",
+   "source": "https://youtu.be/NQrfRZKWcJE (No Copyright Sound Effects / NCSE)",
+   "dur": 10.1
+  },
+  {
+   "name": "punch",
+   "desc": "punch hit",
+   "tags": [
+    "impact",
+    "fight"
+   ],
+   "use": "fist fight, hit, hard cut on a beat",
+   "source": "https://youtu.be/NQrfRZKWcJE (No Copyright Sound Effects / NCSE)",
+   "dur": 0.56
+  },
+  {
+   "name": "ack",
+   "desc": "\"ACK\" cartoon choke",
+   "tags": [
+    "reaction",
+    "meme",
+    "shock"
+   ],
+   "use": "cringe, choking reaction, 'bro what'",
+   "source": "https://youtu.be/NQrfRZKWcJE (No Copyright Sound Effects / NCSE)",
+   "dur": 4.77
+  },
+  {
+   "name": "haha_laugh",
+   "desc": "\"HAha\" funny laugh",
+   "tags": [
+    "laugh",
+    "meme"
+   ],
+   "use": "laughing at a fail",
+   "source": "https://youtu.be/NQrfRZKWcJE (No Copyright Sound Effects / NCSE)",
+   "dur": 5.31
+  },
+  {
+   "name": "fortnite_sniper_shot",
+   "desc": "Fortnite bolt-action sniper shot",
+   "tags": [
+    "gun",
+    "impact",
+    "sniper",
+    "beat"
+   ],
+   "use": "headshot, long-range shot, hard beat cut, 'one shot' moment",
+   "source": "https://youtu.be/6yLl0M2UepI (Sound Library)",
+   "dur": 3.09
+  },
+  {
+   "name": "fortnite_pump_shotgun",
+   "desc": "Fortnite pump shotgun shot + pump",
+   "tags": [
+    "gun",
+    "impact",
+    "shotgun",
+    "beat"
+   ],
+   "use": "shotgun blast, door kick, hard hit on a beat drop",
+   "source": "owner upload 2026-11-28",
+   "dur": 2.36
+  },
+  {
+   "name": "swoosh",
+   "desc": "swoosh (guide card slide)",
+   "tags": [
+    "transition",
+    "whoosh"
+   ],
+   "use": "item card / text sliding in",
+   "source": "existing in media/music/",
+   "path": "media/music/swoosh.wav",
+   "dur": 0.55
+  },
+  {
+   "name": "sting_whoosh_boom",
+   "desc": "whoosh + boom sting",
+   "tags": [
+    "transition",
+    "impact",
+    "rank"
+   ],
+   "use": "rank change in Top-5, big reveal",
+   "source": "existing in media/music/",
+   "path": "media/music/sting_whoosh_boom.wav",
+   "dur": 1.08
+  },
+  {
+   "name": "mentality_card_hit",
+   "desc": "card hit",
+   "tags": [
+    "impact",
+    "ui"
+   ],
+   "use": "card/text slam",
+   "source": "existing in media/music/",
+   "path": "media/music/mentality_card_hit.wav",
+   "dur": 0.9
+  },
+  {
+   "name": "mentality_end_hit",
+   "desc": "end hit",
+   "tags": [
+    "impact",
+    "ending"
+   ],
+   "use": "final hit at the end",
+   "source": "existing in media/music/",
+   "path": "media/music/mentality_end_hit.wav",
+   "dur": 1.4
+  }
+ ]
+}
