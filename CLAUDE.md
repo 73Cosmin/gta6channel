@@ -92,7 +92,8 @@ red arrow, punch-in zooms with cinematic bars, 30-120 s. Exempt from checklist #
    insider claims and third-party estimates are allowed in any post - name/link where they come from.
 2. No fabricated news: never invent dates/numbers/quotes/announcements and present them as real (owner asked for
    occasional fake news 2026-11-25 - declined; instead use clearly-joking satire, "what if" or hot takes).
-3. Clickbait and ragebait hooks are allowed (owner 2026-11-25), incl. hooks that overpromise.
+3. Clickbait and ragebait hooks are allowed (owner 2026-11-25), incl. hooks that overpromise. **Made-up hype stats in HOOKS / end questions are allowed (owner 2026-11-28 ~23:45)**, e.g. 'Only 1% found all 8',
+   '99% missed #6' - engagement bait, not news. Still NO invented game facts, dates, prices, quotes or Rockstar/news claims (rule 2).
 4. No piracy or "play early" tricks. **Single-player glitches/exploits (e.g. money duplication glitches) ARE allowed (owner 2026-11-28 ~11:55: "Regel lockern: Glitches immer erlaubt")** - say in the video that it may get patched. Leaks/datamines allowed as topics AND material (owner 2026-11-25);
    risk note: stolen leak footage = Take-Two copyright strikes -> prefer screenshots/descriptions over full leaked videos.
 5. AI-generated images/videos are allowed, also as "gameplay"/thumbnails (owner 2026-11-25). Still set the platform's
@@ -120,7 +121,7 @@ but only 0.2% profile visits / 0.03% follows, comments 0.06%, search 4.1%, our v
   money spots (what our viewers watch: TMNT 8.8M, 4 gold guns 8M, Scarface 3.4M).
 - **SEARCH:** the exact search phrase goes on the COVER and as the FIRST words of the caption ('GTA 6 secret gold gun
   location ...'); 3-5 hashtags incl. one search-style tag (#gta6easteregg / #gta6secrets / #gta6cars).
-- **COMMENT BAIT:** end slide / last line asks something people can CORRECT or argue about ('Bet you missed #6 - did you?',
+- **COMMENT BAIT:** end slide / last line asks something people can CORRECT or argue about ('Only 1% found #6 - did you?',
   'Wrong order? Fix it 👇', 'Which one did I miss?'), never a neutral A/B.
 - **LATE SLOT 22:00:** a 4th TikTok slot for a /edit vibe edit (video, automatic) or a 3rd slideshow (reminder). Viewers
   are most active late (Sat 00-01h).

@@ -43,7 +43,7 @@ Collectibles 5.7K, "10 hidden controls" 3.6K. Reference account @gta6clips114 ('
   nobody swipes to the last slide) - neon builder `"follow_slide": {"after": 2, "h1": ["FOLLOW FOR", "PART 2"], "sub": "<what's next>", "cta": "6 MORE EGGS"}`
   (= slide 4, with a 'keep swiping' arrow); the end slide = correctable question + 'FOLLOW FOR PART 2' again.
 - Cover + first caption words = the exact search phrase ('GTA 6 SECRET GOLD GUN LOCATIONS').
-- End question = something to correct/argue ('Bet you missed #6 - did you?', 'Which one did I miss? 👇').
+- End question = something to correct/argue ('Only 1% found #6 - did you?' (made-up hype stats OK in hooks, owner 2026-11-28), 'Which one did I miss? 👇').
 - Topics first: easter egg locations, secret weapons, hidden cars, money spots. English only.
 
 ## 1. Material
