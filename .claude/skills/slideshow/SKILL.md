@@ -38,6 +38,13 @@ Collectibles 5.7K, "10 hidden controls" 3.6K. Reference account @gta6clips114 ('
 6. Bright, clean images only: real in-game frames, no dark/blurry stream shots, no facecam/HUD junk where avoidable.
    Cover = real frame (an AI-looking cover did 543 views vs 10.1K for the same slides with a real frame = 18x).
 
+## 0b. CONTENT PLAN v6 (owner 2026-11-28, analytics: 0.03% follow rate, comments 0.06%)
+- Build SERIES: 'Part 1/5' in the cover h1/sub + caption; last slide = **'FOLLOW FOR PART n+1'** + 1 line what's next
+  (neon builder: end `"h1": ["FOLLOW FOR", "PART 2"]`, `"sub": "<what's in part 2>"`, `"cta": "<comment bait>"`).
+- Cover + first caption words = the exact search phrase ('GTA 6 SECRET GOLD GUN LOCATIONS').
+- End question = something to correct/argue ('Bet you missed #6 - did you?', 'Which one did I miss? 👇').
+- Topics first: easter egg locations, secret weapons, hidden cars, money spots. English only.
+
 ## 1. Material
 - Source: owner capture > credited YouTube guide (download with `tools/yt.sh <url> --write-info-json -o media/raw/yt/<n>/src.%(ext)s`,
   chapters in `src.info.json`) > credited streams/X posts. `media/raw/yt/` is gitignored - never commit raw footage.

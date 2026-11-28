@@ -109,6 +109,22 @@ red arrow, punch-in zooms with cinematic bars, 30-120 s. Exempt from checklist #
 **DAY-BY-DAY ONLY (owner 2026-11-21 13:40):** clips go stale fast ("den kennt jeder bis Sonntag"). Each run makes MAX 2 videos,
 and they go out the SAME day (next open/weaker slot today; only if today is over -> tomorrow's first slot). Never schedule
 videos or X stories 2+ days ahead. Older finished posts wait as Buffer DRAFTS and are only used if nothing fresher exists.
+**CONTENT PLAN v6 - GROWTH FIXES (owner 2026-11-28 ~23:30 'setz die Punkte um', from the 28-day TikTok analytics: 726K views
+but only 0.2% profile visits / 0.03% follows, comments 0.06%, search 4.1%, our viewers watch EASTER-EGG/LOCATION posts + VIBE EDITS):**
+- **SERIES, not one-offs:** slideshows run as numbered series ('Every GTA 6 easter egg - Part 1/5', 'Secret weapon locations
+  Part 2'). Title + cover say 'PART n'; the LAST slide = 'FOLLOW FOR PART n+1' (+ what's in it). Same series topic max every
+  2-3 days so Part 2 lands while Part 1 still travels. Track parts in media/slideshow_queue.md.
+- **ONE IDENTITY:** own content only in English, same look (official artwork cover + neon/card brand, @ne0nleonida watermark).
+  German streamer re-cuts only when a clip is a clear banger - they bring views, not followers.
+- **EASTER EGGS + LOCATIONS first:** priority topics = easter egg locations, secret/gold weapon locations, hidden cars,
+  money spots (what our viewers watch: TMNT 8.8M, 4 gold guns 8M, Scarface 3.4M).
+- **SEARCH:** the exact search phrase goes on the COVER and as the FIRST words of the caption ('GTA 6 secret gold gun
+  location ...'); 3-5 hashtags incl. one search-style tag (#gta6easteregg / #gta6secrets / #gta6cars).
+- **COMMENT BAIT:** end slide / last line asks something people can CORRECT or argue about ('Bet you missed #6 - did you?',
+  'Wrong order? Fix it 👇', 'Which one did I miss?'), never a neutral A/B.
+- **LATE SLOT 22:00:** a 4th TikTok slot for a /edit vibe edit (video, automatic) or a 3rd slideshow (reminder). Viewers
+  are most active late (Sat 00-01h).
+
 **CONTENT PLAN v5 (owner 2026-11-28 ~09:05: "die Guides sind auf TikTok richtig tot, auf YouTube geht's noch halbwegs"):**
 - **TikTok: NO guide VIDEOS any more.** TikTok gets the utility content as SLIDESHOWS (/slideshow: lists like 'every supercar +
   location', step-by-step how-tos like Hurricane) = owner REMINDER at 14:30 (1/day; a 2nd only if the owner asks), plus strong

@@ -7,6 +7,11 @@ mode customScheduled, dueAt <day>T..+01:00), then strike them here. Never 2+ day
 Posted manually by owner Nov 28 ~19:15: Grotti Cheetah (Buffer draft 6b0b1f3f... stays unused)
 Scheduled Nov 29: 11:30 BuckMe (6b0b274d...), 14:30 Dark Mysteries (6b0b1607...), 18:30 Lucia outfits (6b0b2754...)
 
+v6 (2026-11-28): new slideshows are SERIES ('Part n', last slide 'FOLLOW FOR PART n+1'). Planned series:
+- 'Every GTA 6 easter egg' - Part 1 = 8 insane Easter eggs (queue #8) -> build Part 2 from new sources.
+- 'Secret weapon locations' - Part 1 = Bonnie & Clyde guns (posted) / Lucia's gun (queue #7) -> Part 2 = gold guns.
+22:00 slot = /edit vibe edit (or 3rd slideshow).
+
 Order (strongest reference first):
 ~~1. Free Grotti Cheetah + garage (ref GameRant 975K, missable!) - 6b0b1f3f5d4376bde3cc1049 - media/edits/2026-11-29_slides_cheetah~~ POSTED
 ~~2. BuckMe explained (ref kiminino72 919K) - 6b0b274d64285fb3372d8107 - media/edits/2026-11-29_slides_buckme~~ Nov 29 11:30

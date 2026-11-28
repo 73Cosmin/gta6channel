@@ -42,7 +42,7 @@ Copy of the analysis frames: media/raw/yt/editref/ (gitignored).
    flash on explosions, whip between locations, words max 2-3, artwork match cut in the middle.
 5. **Build**: `python3 tools/edit_build.py media/configs/<date>_edit_<slug>.json` (~1 min for 20 s).
 6. **Check** 4+ frames (first frame bright, a transition, the artwork cut, the end) and play the audio sync.
-7. **Publish**: TikTok VIDEO (automatic; the owner can swap the sound in-app - suggest the trending sound in the final
+7. **Publish**: TikTok VIDEO at the **22:00 late slot** (CONTENT PLAN v6; automatic; the owner can swap the sound in-app - suggest the trending sound in the final
    message), YouTube Shorts only if it is OWN footage (no creator footage on YT). Caption = short tease/question like
    the reference ("best mission..?" style) + max 4 hashtags (#gta6 #gtaedit #grandtheftauto6 #fyp). Credit footage
    owners (`🎥 @creator`) when it is not ours. AI-upscaled footage is still real footage (isAiGenerated false).

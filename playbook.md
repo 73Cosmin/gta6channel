@@ -74,7 +74,7 @@ went very viral. Make posts like it, mainly on X (IG/TikTok only if it can't get
 ## Posts per day + daily slots (weekly review 2026-11-22 — replaces the 2026-11-19 table; owner rules Nov 20-21 included)
 | Platform | Per day | Slots (Vienna) |
 |---|---|---|
-| TikTok | 1-2 | **14:30 slideshow (owner reminder)** + strong own captures/bangers; NO guide videos (owner 2026-11-28, CONTENT PLAN v5) |
+| TikTok | 3-4 | **11:30 / 14:30 / 18:30 slideshow reminders** (series, queue) + **22:00 /edit vibe edit or 3rd slideshow** (CONTENT PLAN v6); NO guide videos (v5) |
 | YouTube Shorts | up to 3 | guide videos at 07:00 / 10:00 / 20:00 + own-made videos; never stream clips (CONTENT PLAN v5) |
 | Instagram Reels | 1-2 | the day's strongest guide(s), same time as on TikTok; own creative formats only (Top-3/5, Versus) - single re-cuts got 0 + originality warning |
 | X | 3 | 10:00, 16:45, 22:45 (1 story tweet per run; median 5 impressions all week) |
@@ -250,3 +250,6 @@ First one: 2026-11-26_guide_serial_killer_quest (gameranx '10 Secret Locations' 
 
 ## Slideshow queue (2026-11-28)
 Finished TikTok slideshows wait as Buffer reminder drafts; `media/slideshow_queue.md` lists the order. Each day the content run puts the top one on 14:30 (notification) unless a fresher owner request exists.
+
+## Growth fixes (CONTENT PLAN v6, 2026-11-28)
+Series with 'FOLLOW FOR PART n+1' end slide, English-only identity, easter eggs/locations first, search phrase on cover + caption start, comment-bait end question, 22:00 late slot. Owner to do in-app: pin Platinum / Hurricane / Supercars, bio (see log.md 2026-11-28).
