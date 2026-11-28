@@ -21,7 +21,7 @@
    "img": [
     "media/raw/yt/ss_eggs/01_scene_x4.png",
     0,
-    0,
+    260,
     99999,
     99999
    ],
@@ -45,7 +45,7 @@
    "img": [
     "media/raw/yt/ss_eggs/02_scene_x4.png",
     0,
-    0,
+    260,
     99999,
     99999
    ],
@@ -69,7 +69,7 @@
    "img": [
     "media/raw/yt/ss_eggs/03_scene_x4.png",
     0,
-    0,
+    260,
     99999,
     99999
    ],
@@ -93,9 +93,9 @@
    "img": [
     "media/raw/yt/ss_eggs/04_scene_x4.png",
     0,
-    0,
-    99999,
-    99999
+    520,
+    4000,
+    2284
    ],
    "color": "#F0566A",
    "kicker": "LEONIDA STRAITS",
@@ -117,7 +117,7 @@
    "img": [
     "media/raw/yt/ss_eggs/05_scene_x4.png",
     0,
-    0,
+    260,
     99999,
     99999
    ],
@@ -136,7 +136,7 @@
    "img": [
     "media/raw/yt/ss_eggs/06_scene_x4.png",
     0,
-    0,
+    260,
     99999,
     99999
    ],
@@ -160,7 +160,7 @@
    "img": [
     "media/raw/yt/ss_eggs/07_scene_x4.png",
     0,
-    0,
+    360,
     99999,
     99999
    ],
@@ -184,7 +184,7 @@
    "img": [
     "media/raw/yt/ss_eggs/08_scene_x4.png",
     0,
-    0,
+    260,
     99999,
     99999
    ],
