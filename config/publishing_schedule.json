@@ -1,5 +1,5 @@
 {
-  "_doc": "ONLY source for slots, daily limits and run times. Skills, playbook and scheduled-task prompts refer here and never name their own slot times. Strategy v7 (2026-11-29). All times Europe/Vienna.",
+  "_doc": "ONLY source for slots, daily limits and run times. Skills, playbook and scheduled-task prompts refer here and never name their own slot times. Strategy v7 (2026-11-29; streamer-inbox slots added same day). All times Europe/Vienna.",
   "version": 7,
   "timezone": "Europe/Vienna",
   "content_runs": [
@@ -24,7 +24,7 @@
   },
   "platforms": {
     "tiktok": {
-      "max_per_day": 4,
+      "max_per_day": 6,
       "slots": [
         {
           "time": "11:30",
@@ -41,12 +41,30 @@
           "required": true
         },
         {
+          "time": "16:30",
+          "series": "STREAMER CLIP",
+          "format": "streamer_clip",
+          "scheduling": "automatic",
+          "required": false,
+          "source": "media/streamer_inbox/ready/",
+          "note": "finished clip from the owner's local clip chat; QA + rules check here first (playbook: streamer inbox). Empty if the inbox has no banger."
+        },
+        {
           "time": "18:30",
           "series": "FILES or INTEL",
           "format": "slideshow",
           "scheduling": "notification",
           "required": false,
           "note": "only if a genuinely useful, verified topic is in media/slideshow_queue.md - otherwise leave empty"
+        },
+        {
+          "time": "20:00",
+          "series": "STREAMER CLIP",
+          "format": "streamer_clip",
+          "scheduling": "automatic",
+          "required": false,
+          "source": "media/streamer_inbox/ready/",
+          "note": "2nd streamer clip of the day, only if a 2nd passing clip with a different creator/moment is in the inbox"
         },
         {
           "time": "22:00",
