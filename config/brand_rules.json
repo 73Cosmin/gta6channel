@@ -1,0 +1,46 @@
+{
+  "_doc": "ONLY source for brand look: series, CTAs, watermark, colours, fonts, covers, credits. Builders implement these defaults. Strategy v7 (2026-11-29).",
+  "version": 7,
+  "name": "NE0N LEONIDA",
+  "handle": "@ne0nleonida",
+  "positioning": "The GTA VI intelligence hub: hidden locations, easter eggs, secrets - documenting every corner of Leonida.",
+  "series": {
+    "LEONIDA FILES": {"content": "easter eggs, mysteries, hidden details", "goal": "reach + follows",
+                       "numbering": "FILE #001, #002 ... continuous across all FILES posts (track in media/slideshow_queue.md)",
+                       "cta": "WE'RE DOCUMENTING EVERY GTA 6 SECRET. FOLLOW THE FILES."},
+    "LEONIDA INTEL": {"content": "locations, cars, weapons, money spots, useful lists / how-tos", "goal": "saves + search",
+                       "numbering": "INTEL #001 ...", "cta": "FOLLOW FOR EVERY HIDDEN LOCATION IN LEONIDA."},
+    "LEONIDA AFTER DARK": {"content": "cinematic edits, atmosphere, trailer moments", "goal": "brand identity",
+                            "end_card": "MADE BY / NE0N + 'LEONIDA AFTER DARK'", "cta": "FOLLOW FOR MORE AFTER DARK."}
+  },
+  "series_rules": [
+    "Every post visibly belongs to one series: series name + number on the cover tag (e.g. '▍LEONIDA FILES #004').",
+    "Numbering mirrors a real editorial database (knowledge/leonida_db.csv) - never artificial scarcity.",
+    "No fake 'Part 2' teasers: announce a next part only if it exists or is concretely planned in the queue.",
+    "Follow CTA on slide 3-4 (neon builder follow_slide {after: 2}) with the series' value CTA; the last slide repeats it with the comment question."
+  ],
+  "watermark": {
+    "rule": "@ne0nleonida on EVERY video and slide; builders add it automatically via tools/brandmark.py; never turn it off",
+    "video_9x16": "translucent dark box top-left of the safe zone (x 130, y 258), whole video",
+    "edit_4x3": "bottom-left (x 36, y H-70) - the wanted stars own the top-right",
+    "slides_card_v2": "pill with teal dot, footer centre",
+    "slides_neon": "pill, top centre"
+  },
+  "colours": {"teal_accent": "#5EE6C8", "navy": "dark navy pills with teal bar", "caption_info_videos": "bold yellow, key words red", "caption_guides": "white + teal key word (guide_build_v2 brand default)"},
+  "fonts": {"titles": "brand/fonts/TikTokSans-700.ttf / TikTok Sans 800", "guide_captions": "Poppins ExtraBold", "edit_words": "Pricedown (downloaded to /tmp by edit_build.py, never committed - EULA)"},
+  "covers": {
+    "slideshow": "official GTA VI artwork from brand/artwork/ (card builder 'img', neon builder 'art' + 'art_y'); gameplay frames only on body slides; never an AI-looking cover (543 vs 10.1K views for the same slides)",
+    "first_frame_video": "bright (mean luma >= 90 in 0-3 s), never a dark opening"
+  },
+  "credits": {
+    "on_screen": "tiny bottom-left (20 px, white ~60%, x 24, y h-44); builders do this",
+    "caption": "own line: '🎥 @creator' (videos) / '📋 Source: @creator' (slideshows)",
+    "never": "a 'Fan page / not affiliated with Rockstar' line - not on screen, not in captions (owner hard rule 2026-11-26)"
+  },
+  "voice": {"name": "Cosmin (owner's own clone)", "voice_id": "QpPKTqz22VJzwAXh6fRU", "model": "eleven_v4", "generations_per_scheduled_run": 1,
+            "style": "hyped/enthusiastic, tags like [excited], [whispers] before a twist", "use": "guides and info videos only; never on creator clips or edits"},
+  "profile_owner_todo": {
+    "bio": "THE GTA VI INTELLIGENCE HUB 🌴 / Hidden locations • Easter eggs • Secrets / Documenting every corner of Leonida. Follow the investigation.",
+    "pinned": ["LEONIDA FILES: strongest easter-egg / mystery post", "LEONIDA INTEL: best locations/utility slideshow (Platinum or Hurricane)", "START HERE: short overview of what NE0N LEONIDA posts"]
+  }
+}

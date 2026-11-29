@@ -1,6 +1,13 @@
 # Learning
 
 ## Current Rules
+Operating rules are NOT kept here any more (v7, 2026-11-29): they live in CLAUDE.md, config/, strategy/ and the skills.
+This file is the chronological log of observations and tests. New entries use the format in strategy/analytics_rules.md
+(OBSERVATION / HYPOTHESIS / EVIDENCE / ACTION / APPROVAL), newest first, directly under "## Log".
+An entry that changes how we work needs owner approval (owner_feedback.md) and then goes into the file it belongs to.
+Older entries may name slots, voices or formats that are no longer current - they are history, never instructions.
+
+## Log
 - (2026-11-28 21:45 EVENING REVIEW; no Buffer refresh since the 18:35 run: TT 13:59 / IG 13:40 / YT 05:09 UTC; 0 error posts) BEST today with numbers: TikTok health guide (07:00) = **547 views / 20 likes / 4 shares @8 h, 12.1 s avg**; best quality signal = money glitch TT 217 @1.5 h with 15.1 s avg + 10.6% like rate. WORST: IG crab lab Reel = 143 / 0 likes / 3 saves @4.7 h. All 4 YT guides of today (health, crab, money glitch, 3 mechanics) still show 0 = Buffer YT not refreshed since 05:09 UTC, not real zeros. The owner-posted slideshows (Bonnie & Clyde 14:30 reminder, Cheetah manual 19:20) are NOT in Buffer yet -> today's real TT winner is unknown. Test `guide_topic_slideshow_vs_video` NOT run (the slot went to the fresher Bonnie & Clyde slideshow) -> dropped; v5 already settles the format question.
   LESSON/RULE: **Buffer is blind for 0-24 h on exactly the posts that matter (owner-posted slideshows, YT).** Judge slideshows from the owner's TikTok numbers: the final message asks for a 1-line TikTok read (views/saves) of the day's slideshows when Buffer has none; never call a day's winner from guide-only data.
   TOMORROW'S TEST `slideshow_slot_time` (one variable = POST TIME, same neon slideshow style, same owner-with-sound posting): BuckMe 11:30 vs Dark Mysteries 14:30 vs Lucia outfits 18:30 (Nov 29) - compare views + saves at ~3 h and ~24 h; winner slot becomes the slot for the strongest slideshow of the day.

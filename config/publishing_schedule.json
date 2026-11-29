@@ -1,0 +1,121 @@
+{
+  "_doc": "ONLY source for slots, daily limits and run times. Skills, playbook and scheduled-task prompts refer here and never name their own slot times. Strategy v7 (2026-11-29). All times Europe/Vienna.",
+  "version": 7,
+  "timezone": "Europe/Vienna",
+  "content_runs": [
+    "05:34",
+    "08:34",
+    "13:34",
+    "18:34"
+  ],
+  "evening_review": "21:41",
+  "run_rules": {
+    "max_new_builds_per_run": 2,
+    "same_day_only": true,
+    "never_schedule_days_ahead": 2,
+    "empty_slot_beats_weak_post": true,
+    "fresh_beats_planned": "a newer/better post takes the earliest open-or-weaker slot today; the older one moves back (swap dueAt with Buffer edit_post) or waits as a draft",
+    "no_posts_between": [
+      "23:00",
+      "07:00"
+    ],
+    "min_gap_between_different_posts_min": 90,
+    "same_video_multi_platform": "a video that goes to several platforms goes out on all of them at the SAME time (no staggering)"
+  },
+  "platforms": {
+    "tiktok": {
+      "max_per_day": 4,
+      "slots": [
+        {
+          "time": "11:30",
+          "series": "LEONIDA FILES",
+          "format": "slideshow",
+          "scheduling": "notification",
+          "required": true
+        },
+        {
+          "time": "14:30",
+          "series": "LEONIDA INTEL",
+          "format": "slideshow",
+          "scheduling": "notification",
+          "required": true
+        },
+        {
+          "time": "18:30",
+          "series": "FILES or INTEL",
+          "format": "slideshow",
+          "scheduling": "notification",
+          "required": false,
+          "note": "only if a genuinely useful, verified topic is in media/slideshow_queue.md - otherwise leave empty"
+        },
+        {
+          "time": "22:00",
+          "series": "LEONIDA AFTER DARK",
+          "format": "edit",
+          "scheduling": "automatic",
+          "required": false,
+          "days": [
+            "Wed",
+            "Fri",
+            "Sat"
+          ],
+          "note": "/edit vibe edit, 3 per week; other days empty"
+        }
+      ]
+    },
+    "youtube_shorts": {
+      "max_per_day": 2,
+      "slots": [
+        {
+          "time": "07:00",
+          "format": "guide_video",
+          "scheduling": "automatic",
+          "required": true,
+          "note": "strongest available guide / secret quest"
+        },
+        {
+          "time": "20:00",
+          "format": "guide_video or own video",
+          "scheduling": "automatic",
+          "required": false,
+          "note": "only with a distinct topic and full quality"
+        }
+      ],
+      "also": "AFTER DARK edits of OWN footage go to YT at the same time as on TikTok (counts toward max_per_day)"
+    },
+    "instagram": {
+      "max_per_day": 1,
+      "target_per_week": "3-4 Reels + INTEL carousels",
+      "slots": [
+        {
+          "time": "20:00",
+          "format": "reel",
+          "scheduling": "automatic",
+          "note": "best own guide or creative video of the day"
+        },
+        {
+          "time": "14:30",
+          "format": "carousel",
+          "scheduling": "automatic",
+          "required": false,
+          "note": "INTEL slideshow as IG carousel (30-day test); counts toward max_per_day"
+        }
+      ]
+    },
+    "x": {
+      "max_per_day": null,
+      "slots": [],
+      "note": "no fixed slots; only breaking OFFICIAL news with mode shareNow"
+    }
+  },
+  "weekly_focus": {
+    "_doc": "focus for the day's slideshow topics, not a restriction; official news always wins",
+    "Mon": "Mysteries",
+    "Tue": "Secret locations",
+    "Wed": "Easter eggs",
+    "Thu": "Utility / guides",
+    "Fri": "Mysteries",
+    "Sat": "Supercut / vibe edit",
+    "Sun": "Best-of / community questions"
+  }
+}

@@ -3,7 +3,7 @@ name: story-clip
 description: >-
   Turn the owner's own 16:9 GTA 6 gameplay capture into a full-screen 9:16 "story clip" like @toastergta's SWAT-stash
   video (2.0M views on X): the in-game dialogue tells the story with one-word subtitles, punch-in zooms with cinematic
-  bars, a red arrow, an understated hook line, original game audio, payoff at the end. Use when the owner sends own
+  bars, an understated hook line, original game audio, payoff at the end. Use when the owner sends own
   clips/captures and says "bau sowas nach", "story clip", "wie toaster", or sends a long own gameplay scene with NPC dialogue.
 ---
 
@@ -54,10 +54,10 @@ Length is NOT the problem: 115 s worked because every few seconds a new dialogue
 6. **Words**: `"words": "auto"` (Scribe on the cut audio); drop non-dialogue tags (builder skips `[...]`).
    Check the words json for mishearings and fix before the final build.
 7. **Build + check**: `python3 tools/story_build.py media/configs/<date>_story_<slug>.json`; look at frames at 0.5 s,
-   the arrow, each zoom, the payoff, the last frame (subject inside the crop, nothing cut off in the phone safe zone, bright start).
+   each zoom, the payoff, the last frame (subject inside the crop, nothing cut off in the phone safe zone, bright start).
 8. **Caption**: ironic tease of the ending + question, e.g. "All that SWAT backup just for it to end like this 💀
    Would you have risked it? 👇" + max 5 hashtags. Own capture -> no credit line needed.
-9. **Publish**: TikTok automatic (it is a video, our sound = game audio) in the next slot (CONTENT PLAN v4),
+9. **Publish**: TikTok automatic (it is a video, our sound = game audio) in the next open TikTok slot (config/publishing_schedule.json),
    YouTube Shorts at the same time (own-made = YT rule; Shorts allow up to 3 min), IG Reel if it is the day's strongest.
    X: the reference went viral ON X - suggest posting this format on X too (ask the owner first; X stories are off).
    Log in log.md + scoreboard.csv (format 'Story clip', test_name story_clip).
@@ -66,7 +66,7 @@ Length is NOT the problem: 115 s worked because every few seconds a new dialogue
 - No black-on-white title box (#7): the hook is the dark translucent TikTok-classic box from the reference.
 - No music bed (#4): original game audio only - the dialogue IS the content.
 - Word captions are white one-word subtitles of the game dialogue (not yellow/red).
-- Faint `ne0nleonida` watermark (anti-repost + recognition, like the reference's `toaster.gta`); `"watermark": ""` turns it off.
+- Faint `ne0nleonida` watermark (anti-repost + recognition, like the reference's `toaster.gta`); always on (config/brand_rules.json).
 - Still applies: bright start, phone safe zone, no 'fan page / not affiliated' line, look at 3+ frames.
 
 Tool: tools/story_build.py (docstring = full config reference). Test render: built on a 16:9 YouTube section, 17.5 s, ~45 s build.

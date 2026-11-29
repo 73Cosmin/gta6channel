@@ -1,16 +1,16 @@
 # Slideshow queue (TikTok REMINDER drafts in Buffer)
-Owner 2026-11-28 ~19:30: built 8 slideshows from X refs (neon style, official artwork cover, no picture frames).
-**OWNER 2026-11-28 ~19:15: 2-3 SLIDESHOWS PER DAY** so the infos don't go stale. Content runs: each day put the TOP
-drafts of this list on **11:30, 14:30, 18:30** as TikTok schedulingType **notification** (edit_post: saveToDraft false,
-mode customScheduled, dueAt <day>T..+01:00), then strike them here. Never 2+ days ahead. Fresher owner requests still go first (FRESH BEATS PLANNED).
+Slots + count: config/publishing_schedule.json (FILES slot, INTEL slot, optional 3rd). Each content run puts the top fitting
+draft of this list on the open slot as TikTok schedulingType **notification** (edit_post: saveToDraft false, mode customScheduled,
+dueAt <day>T..+01:00), then strikes it here. Never 2+ days ahead. Fresher owner requests still go first.
+
+## Series numbering (strategy v7, 2026-11-29)
+Every new slideshow = the next number of its series; record it in knowledge/leonida_db.csv. Drafts below that were built before v7
+carry no series tag - post them as they are (owner: keep as built) and count them from the next new build on.
+- LEONIDA FILES (easter eggs, mysteries, hidden details): next = FILE #001
+- LEONIDA INTEL (locations, cars, weapons, money, how-tos): next = INTEL #001
 
 Posted manually by owner Nov 28 ~19:15: Grotti Cheetah (Buffer draft 6b0b1f3f... stays unused)
 Scheduled Nov 29: 11:30 BuckMe (6b0b274d...), 14:30 Dark Mysteries (6b0b1607...), 18:30 Lucia outfits (6b0b2754...)
-
-v6 (2026-11-28): new slideshows are SERIES ('Part n', last slide 'FOLLOW FOR PART n+1'). Planned series:
-- 'Every GTA 6 easter egg' - Part 1 = 8 insane Easter eggs (queue #8) -> build Part 2 from new sources.
-- 'Secret weapon locations' - Part 1 = Bonnie & Clyde guns (posted) / Lucia's gun (queue #7) -> Part 2 = gold guns.
-22:00 slot = /edit vibe edit (or 3rd slideshow).
 
 Order (strongest reference first):
 ~~1. Free Grotti Cheetah + garage (ref GameRant 975K, missable!) - 6b0b1f3f5d4376bde3cc1049 - media/edits/2026-11-29_slides_cheetah~~ POSTED

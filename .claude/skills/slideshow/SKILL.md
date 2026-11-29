@@ -9,9 +9,9 @@ description: >-
 
 # slideshow
 
-> **CONTENT PLAN v5 (owner 2026-11-28): slideshows are THE TikTok utility format** - guide topics (cars, weapons, money,
-> secret quests) go to TikTok as list or step slideshows (Hurricane = step slideshow 38K; supercars list 9.8K overnight),
-> the video version only to YouTube. Default: 1 per day as owner reminder at 14:30.
+> **Slideshows are THE TikTok format** (strategy/current_strategy.md): every slideshow belongs to the series
+> **LEONIDA FILES** (easter eggs, mysteries, hidden details) or **LEONIDA INTEL** (locations, cars, weapons, money, how-tos).
+> Slots + count: config/publishing_schedule.json. Series tag, numbering, CTA, watermark, cover: config/brand_rules.json.
 
 Our biggest posts are slideshows: Platinum checklist 412K, Hurricane how-to 30K (re-upload, 498 saves @8.5 h),
 Collectibles 5.7K, "10 hidden controls" 3.6K. Reference account @gta6clips114 ('CARS AND THEIR LOCATIONS' 4.9M /
@@ -25,7 +25,8 @@ Collectibles 5.7K, "10 hidden controls" 3.6K. Reference account @gta6clips114 ('
 2. **Every fact real and checked** (own capture or credited guide/stream; read menus/maps from frames, never guess).
    No invented cheat codes/dates (CLAUDE.md hard rule 2).
 3. **Branding on EVERY slide** (owner 2026-11-26: "das ist unser Wiedererkennungswert" / "man muss merken dass es von
-   meinem account ist"): see 2. DESIGN. Slide 1 is ALWAYS the card-style cover.
+   meinem account ist"): see 2. DESIGN. Slide 1 is always a branded cover with official artwork (card cover, or the neon builder's cover)
+   carrying the series tag + number ('▍LEONIDA FILES #004').
 4. **No "Fan page / not affiliated with Rockstar" line** anywhere (hard rule 2026-11-26). Source only TINY bottom-left
    (18 px grey, builders do this). Caption keeps `📋 Source: @creator`.
 5. **TikTok = Buffer REMINDER (schedulingType notification), NEVER automatic**: photo posts via Buffer go out with
@@ -36,12 +37,15 @@ Collectibles 5.7K, "10 hidden controls" 3.6K. Reference account @gta6clips114 ('
    neon builder cover `"art"` + `"art_y"`. Pick a mood that fits (Robbery = masked/dark topics, Lock_And_Load/Rooftop = weapons,
    Beach/01 = cars/lifestyle, Official_Cover_Art = big lists, postcards = locations). Gameplay frames stay on the BODY slides.
 6. Bright, clean images only: real in-game frames, no dark/blurry stream shots, no facecam/HUD junk where avoidable.
-   Cover = real frame (an AI-looking cover did 543 views vs 10.1K for the same slides with a real frame = 18x).
+   Never an AI-looking cover (one did 543 views vs 10.1K for the same slides with a real image = 18x).
 
-## 0b. CONTENT PLAN v6 (owner 2026-11-28, analytics: 0.03% follow rate, comments 0.06%)
-- Build SERIES: 'Part 1/5' in the cover h1/sub + caption; **'FOLLOW FOR PART n+1' = SLIDE 3-4** (owner 2026-11-28: almost
-  nobody swipes to the last slide) - neon builder `"follow_slide": {"after": 2, "h1": ["FOLLOW FOR", "PART 2"], "sub": "<what's next>", "cta": "6 MORE EGGS"}`
-  (= slide 4, with a 'keep swiping' arrow); the end slide = correctable question + 'FOLLOW FOR PART 2' again.
+## 0b. SERIES + FOLLOW CTA (strategy v7; analytics: 0.03% follow rate, 0.2% profile visits)
+- Every slideshow = one numbered entry of FILES or INTEL (number = next free entry in media/slideshow_queue.md; record the
+  entry in knowledge/leonida_db.csv). Cover tag `▍LEONIDA FILES #004` (card `tag` / neon pill text).
+- **Follow CTA = SLIDE 3-4** (almost nobody swipes to the last slide), with the SERIES VALUE, not a fake 'Part 2':
+  neon builder `"follow_slide": {"after": 2, "h1": ["FOLLOW", "THE FILES"], "sub": "We're documenting every GTA 6 secret", "cta": "KEEP SWIPING"}`
+  (INTEL: "FOLLOW FOR EVERY HIDDEN LOCATION IN LEONIDA"); the end slide = correctable question + the same CTA again.
+  Announce a 'Part 2' only if it exists or is concretely queued.
 - Cover + first caption words = the exact search phrase ('GTA 6 SECRET GOLD GUN LOCATIONS').
 - End question = something to correct/argue ('Only 1% found #6 - did you?' (made-up hype stats OK in hooks, owner 2026-11-28), 'Which one did I miss? 👇').
 - Topics first: easter egg locations, secret weapons, hidden cars, money spots. English only.
@@ -86,7 +90,7 @@ tiny source bottom-left. Example: `media/configs/2026-11-26_slides_free_cars_v3_
 - **How-to steps / checklists** -> `tools/slides_card_build.py` all the way (cover + `"step"` slides: image top half,
   teal 'STEP 1', white head, teal bar, body text; `"list"` slides: teal key/value card rows; `"full"` = whole map
   screenshot on a card). Example: `media/configs/2026-11-26_slides_hurricane_reupload.json`.
-- **NEON style (owner 2026-11-28: 'in den Farben und Stil hiervon', ref x.com/mtshojib420 528K / 14.7K bookmarks)** ->
+- **NEON style (owner 2026-11-28: 'in den Farben und Stil hiervon', ref x.com/mtshojib420 528K / 14.7K bookmarks; cover with `"art"`)** ->
   `tools/slides_neon_build.py`: synthwave blurred trailer background (purple/pink), big cream Barlow Condensed titles with
   shadow, slanted colour stripe, ONE accent colour per item, dark info cards (WHERE / WHAT / WHEN + icon), bottom nav row of
   all items with the current one highlighted; our pill + counter on every slide; cover = 6 item circles. Best for 4-8 item
@@ -102,7 +106,7 @@ python3 tools/slides_card_build.py media/configs/<date>_slides_<topic>_cover.jso
 python3 tools/slides_v2_build.py  media/configs/<date>_slides_<topic>.json          # list body (with "brand")
 cp media/edits/<cover_dir>/01.jpg media/edits/<slides_dir>/01.jpg
 ```
-Read a contact strip of cover + 2 body slides + end (`ffmpeg -i 01.jpg -i 02.jpg ... -filter_complex hstack=N`) and check:
+Run `python3 tools/qa_check.py media/edits/<slides_dir>` (size, count, brightness, contact strip) and read the strip; check:
 bright images, every name/price/location readable and correct, pill + counter + teal on every slide, nothing cut off,
 counter total = real slide count, no disclaimer, credit tiny bottom-left. New design or new topic type -> show the
 owner a preview first.
@@ -117,17 +121,20 @@ Which one are you grabbing first? 👇 / 📋 Source: @subscribefortacos (YouTub
 ## 5. Publish
 - Commit slides + configs to `main`, confirm each raw URL returns 200
   (`https://raw.githubusercontent.com/73Cosmin/gta6channel/main/media/edits/<dir>/NN.jpg`).
-- Buffer TikTok channel `create_post` with all images in order, `schedulingType: "notification"` (REMINDER), at the slot
-  (07:00 slot = the day's strongest how-to; day-by-day rule). Never automatic.
+- Buffer TikTok channel `create_post` with all images in order, `schedulingType: "notification"` (REMINDER), at the next open
+  slideshow slot from config/publishing_schedule.json (FILES slot or INTEL slot; day-by-day rule). Never automatic.
 - In the run's final message tell the owner: slot time, **sound suggestion** (default: official GTA VI soundtrack
   'Flower In A Hurricane'; or a trending GTA sound), and that the caption is in the Buffer reminder.
 - If the owner wants to post manually right away: send the slides with SendUserFile (display "attach") + the caption.
-- IG: optional carousel of the same slides (automatic is fine there; IG adds no sound either -> only if the owner asks).
+- IG (30-day test, config/platform_rules.json): the day's INTEL slideshow also goes out as an IG carousel (automatic) with its
+  OWN caption (hook + value + credit + 3-5 hashtags), unless IG already has its 1 post today.
+- MP4 variant (test TT-MP4-004 in analytics/experiments.csv): `python3 tools/slides_to_mp4.py <slides_dir> <out.mp4>` -> automatic
+  TikTok video; only as part of that test, never the same slideshow twice in a row.
 - Log in `log.md`, row in `scoreboard.csv` (format 'Utility slideshow').
 
 ## 6. Read + iterate
-- Slideshows start slow (Collectibles 137 @30 min -> 3.9K @11.5 h) and grow in waves -> judge at **6-10 h and 24-36 h**,
-  never delete before. Key metrics: saves, shares, "photos viewed" (Platinum 5.1/10 = good; 3.2/14 = list too long).
+- Slideshows start slow (Collectibles 137 @30 min -> 3.9K @11.5 h) and grow in waves -> verdict at **72 h**
+  (strategy/analytics_rules.md), never delete before. Ask the owner for the 24 h / 72 h TikTok read (Buffer is blind). Key metrics: saves, shares, "photos viewed" (Platinum 5.1/10 = good; 3.2/14 = list too long).
 - A flopped slideshow gets ONE re-upload with a new real-frame cover (Hurricane: 543 -> 13.5K with only the cover changed).
 - A same-theme "part 2" next to a viral post does not inherit its reach - give it its own strong promise.
 - Note wins/losses in `learning.md`; update this skill when the owner changes the look.

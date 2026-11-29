@@ -72,7 +72,7 @@ but 8 saves (36% of likes) and **47.5% of views from TikTok SEARCH**. Completion
 5. **End**: last VO line or caption = save prompt ("Save this before you forget 📌") + a question viewers can answer/correct.
 6. **Caption = the exact search phrase** people type ("how to get the free hypercar in GTA 6", "gta 6 secret car location")
    + item name + save prompt + question + credit + **max 5 hashtags** (2 broad #gta6 #fyp + 2-3 niche #gta6cars #gta6secrets #gta6tips).
-7. **Read at ~3 h** (owner Studio): <30% avg watch -> hook problem (fix 1-2); >40% watched but shares+saves <1% -> payoff problem;
+7. **Read at 24 h** (strategy/analytics_rules.md; YT Studio / owner): <30% avg watch -> hook problem (fix 1-2); >40% watched but shares+saves <1% -> payoff problem;
    high Search share -> keep it up, guides grow for days via search, never delete early.
 
 8. **NO JUMP CUTS (owner 2026-11-26: "komische Jumpcuts ganz random" in the Emerus guide - stop it).** A jump cut = the
@@ -142,7 +142,7 @@ Prints VO sentences with start/end times (one ElevenLabs generation - never re-r
 ## 3. Config `media/configs/<YYYY-MM-DD>_guide_<slug>_v2.json` (builder tools/guide_build_v2.py)
 ```json
 {
- "footage": "media/raw/yt/<name>/section.mp4",
+ "footage": "media/raw/yt/<name>/src.mkv", "footage_offset": <section start s>,
  "vo": "media/raw/yt/<name>/vo.mp3",
  "words": "media/raw/yt/<name>/vo_words.json",
  "cuts": [[0.0, 36.0, 1.15], [6.06, 4.0, 1.0, 0.5], [6.96, 8.0, 1.0, 0.8], [9.96, 18.0, 1.2]],
@@ -172,7 +172,7 @@ Prints VO sentences with start/end times (one ElevenLabs generation - never re-r
 ```bash
 python3 tools/guide_build_v2.py media/configs/<file>.json
 ```
-Measure luma of 0-3 s (ALGORITHM CHECK #1, >= 90) and check phone-crop frames (crop=883:1920:98:0) at 0.03 s, ~2 s (card in), the end of the hook, one frame per
+Run `python3 tools/qa_check.py <out.mp4>` (luma 0-3 s >= 90, black/frozen frames, audio, size), then check phone-crop frames (crop=883:1920:98:0) at 0.03 s, ~2 s (card in), the end of the hook, one frame per
 sentence and the last frame -> Read them: first frame bright + moving gameplay, card centred and not covering the
 logo or captions, captions readable, each cut matches its sentence, nothing black/cut off. Fix -> rebuild (~1 min).
 When replacing an already scheduled file, publish it under a NEW filename (raw.githubusercontent caches ~5 min)
@@ -182,8 +182,8 @@ Old builder tools/guide_build.py (blurred band + black/white title box) = legacy
 ## 5. Publish
 GitHub rejects files >100 MB: long guides (60 s+) at maxrate 16M get too big -> re-encode before committing:
 `ffmpeg -i in.mp4 -c:v libx264 -preset slow -crf 18 -maxrate 8M -bufsize 16M -pix_fmt yuv420p -c:a copy -movflags +faststart out.mp4` (83 s -> 74 MB).
-Commit config + mp4 to `main`, confirm the raw URL returns 200, then Buffer per playbook slots/caps
-(CONTENT PLAN v5, owner 2026-11-28: guide videos go to YOUTUBE SHORTS only - slots 07:00/10:00/20:00 - + IG Reel for the day's strongest; NEVER TikTok - TT guides were dead (181-1.4K) while slideshows did 9.8K-38K; on TikTok the same topic goes out as a /slideshow). Caption (ALGORITHM CHECK #6): search phrase + save prompt + question + `🎥 Footage: @creator` +
+Commit config + mp4 to `main`, confirm the raw URL returns 200, then Buffer at the YouTube guide slot from
+config/publishing_schedule.json + IG Reel for the day's strongest (config/platform_rules.json); NEVER TikTok - TT guides were dead (181-1.4K) while slideshows did 9.8K-38K; on TikTok the same topic goes out as a /slideshow. Caption (ALGORITHM CHECK #6): search phrase + save prompt + question + `🎥 Footage: @creator` +
 max 5 hashtags (NO "fan page / not affiliated" line). Story/side-quest twist → caption starts
 with "SPOILER". Log in `log.md` + `scoreboard.csv`.
 

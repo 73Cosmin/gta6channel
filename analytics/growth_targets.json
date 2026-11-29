@@ -1,0 +1,12 @@
+{
+  "_doc": "Internal 30-day test targets (2026-11-29 -> 2026-12-28), not forecasts. Baseline = TikTok analytics Oct 31 - Nov 27.",
+  "tiktok": {
+    "profile_visits_per_view_pct": {"baseline": 0.20, "target": 0.35},
+    "follows_per_view_pct": {"baseline": 0.03, "target": 0.05},
+    "follows_per_profile_visit_pct": {"baseline": 15, "target": 20},
+    "shares_saves_per_view": "do not get worse",
+    "followers": {"baseline": 273, "milestones": [1000, 5000, 10000]}
+  },
+  "instagram": {"measure": "follows per 1,000 accounts reached + saves", "baseline": "most Reels 130-164 views; best 504 views / 36 saves"},
+  "review": "evening review checks these weekly (Sundays) from the owner's TikTok analytics read"
+}

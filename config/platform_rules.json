@@ -1,0 +1,35 @@
+{
+  "_doc": "ONLY source for WHAT may go to which platform and HOW it is scheduled. Times live in config/publishing_schedule.json. Strategy v7 (2026-11-29).",
+  "version": 7,
+  "buffer": {
+    "organization": "My organization",
+    "channel_ids": "playbook.md -> Buffer channels",
+    "timezone": "Europe/Vienna (get_account currentTime for the offset)",
+    "media": "public permanent HTTPS URL: commit + push to main, https://raw.githubusercontent.com/73Cosmin/gta6channel/main/media/edits/<file>, confirm 200 before scheduling. Replacing a scheduled file -> NEW filename (raw cache ~5 min) + edit_post.",
+    "ai_label": "isAiGenerated true when visuals are AI-made; real footage, AI-upscaled footage and official artwork = false"
+  },
+  "tiktok": {
+    "allowed": ["slideshow (FILES / INTEL)", "/edit vibe edit (AFTER DARK)", "own captures with a clear payoff", "proven-creator banger clip (rare, credited)", "quote cut (rare)"],
+    "never": ["guide videos (TikTok guides got 181-1.4K vs slideshows 9.8K-38K)"],
+    "videos": "schedulingType automatic; our sound is baked in",
+    "slideshows": "schedulingType notification (REMINDER): Buffer/TikTok API cannot attach a sound to photo posts (2026-11-26 an automatic photo post went out silent). The owner posts in-app with the sound; the run's final message names slot + sound suggestion (default: official GTA VI soundtrack 'Flower In A Hurricane' or a trending GTA sound). Never automatic.",
+    "language": "English for own content; German streamer re-cuts only for a clear banger",
+    "caption": "exact search phrase first + promise + save prompt + correctable question + credit line + 3-5 hashtags incl. one search-style tag (#gta6easteregg / #gta6secrets / #gta6cars)"
+  },
+  "youtube_shorts": {
+    "allowed": ["guide videos", "own captures", "AFTER DARK edits of own footage / official artwork"],
+    "never": ["streamer re-cuts", "creator clips", "compilations (they got 0-5 views)", "slideshow mirrors"],
+    "title": "search phrase + #gta6, categoryId 20",
+    "note": "Fortnite SFX can get Content ID claims - prefer meme/NCSE sounds on YT"
+  },
+  "instagram": {
+    "allowed": ["own guide Reels", "own creative videos", "INTEL slideshow as carousel (30-day test, automatic)"],
+    "never": ["single streamer re-cuts (originality warning 2026-11-20)", "files with a TikTok watermark"],
+    "caption": "own caption (not a TikTok copy): hook, 1-2 lines of value, credit, 3-5 hashtags",
+    "measure": "follows per 1,000 accounts reached + saves, not only views"
+  },
+  "x": {
+    "allowed": ["breaking OFFICIAL GTA 6 news (Rockstar, Take-Two, PlayStation, Xbox), WebSearch last 6 h, source added to facts.md, mode shareNow"],
+    "never": ["story tweets / threads (0-21 impressions)", "daily quota posts", "clip mirrors"]
+  }
+}
