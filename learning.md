@@ -351,3 +351,9 @@ Older entries may name slots, voices or formats that are no longer current - the
 - Viewers 75% male (followers 61/39). Active peak Sat 00-01h; daily views peaked Nov 22 (19.2K).
 - Our viewers also watch: Overtime, Typical Gamer, SpectreX Gaming, DarkFire; their top posts = EASTER EGG LOCATIONS (TMNT 8.8M, 4 secret gold guns 8M, Scarface 3.4M) and VIBE EDITS with music ('the reason is you #gta6 #miami' 8.3M/2.8M).
 - Actions: series + 'Part 2' CTA, pin the 3 best posts, one consistent identity (English, same cover look), search keywords on the cover + caption, easter-egg location lists, /edit vibe edits, a late slot ~21:30-23:00.
+
+- (2026-11-29 05:34, buffer) OBSERVATION: IG crab guide Reel 144 views / reach 134 / 3 saves / 8.6 s avg @14.6 h, vs 143 @4.7 h = no growth after the first hours (IG read, not a 24 h verdict yet).
+  HYPOTHESIS: IG still caps our Reels at the ~130-150 floor (SWAT 131, Lucia 131, crab 144); serial killer (504 / 36 saves) is the only one above it.
+  EVIDENCE: 4 Reels (Lucia, SWAT, crab, serial killer); 3 of 4 at the floor.
+  ACTION: keep IG to the IG 30-day test in config (own Reels 3-4/week + INTEL carousels), measure follows per 1,000 reached + saves; no new test.
+  APPROVAL: no (hypothesis)
