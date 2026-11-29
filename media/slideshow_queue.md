@@ -12,6 +12,15 @@ carry no series tag - post them as they are (owner: keep as built) and count the
 Posted manually by owner Nov 28 ~19:15: Grotti Cheetah (Buffer draft 6b0b1f3f... stays unused)
 Scheduled Nov 29: 11:30 BuckMe (6b0b274d...), 14:30 Dark Mysteries (6b0b1607...), 18:30 Lucia outfits (6b0b2754...)
 
+
+## A/B TEST card vs neon layout (owner 2026-11-30 00:00: "die nächsten 3 Tage ... a/b test") - Nov 30, Dec 1, Dec 2
+Same slots, alternate the layout; judge each post at 24 h (views, saves, shares, follows); scoreboard test_name = ab_card / ab_neon.
+- Nov 30: 11:30 Side Missions [NEON] (6b0b1f7f...), 14:30 Collectible Cards [CARD] (media/edits/2026-11-30_slides_cards_card), 18:30 Easter Eggs Part 1 [NEON] (6b0b275c...)
+- Dec 1: 11:30 Tallaloko knife [CARD] (media/edits/2026-11-30_slides_tallaloko_knife_card, create post), 14:30 Lucia's gun [NEON] (6b0b26a8...), 18:30 NEW slideshow [CARD]
+- Dec 2: 11:30 NEW [NEON], 14:30 NEW [CARD], 18:30 NEW [NEON]
+Unused variants (don't post): cards NEON draft 6b0b1f79..., knife NEON draft 6b0b2758..., lucia gun CARD build.
+After Dec 2 (judge Dec 3 evening): write the result in learning.md, keep the winning layout as default in the slideshow skill.
+
 Order (strongest reference first):
 ~~1. Free Grotti Cheetah + garage (ref GameRant 975K, missable!) - 6b0b1f3f5d4376bde3cc1049 - media/edits/2026-11-29_slides_cheetah~~ POSTED
 ~~2. BuckMe explained (ref kiminino72 919K) - 6b0b274d64285fb3372d8107 - media/edits/2026-11-29_slides_buckme~~ Nov 29 11:30

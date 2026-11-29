@@ -44,7 +44,9 @@ for i, sl in enumerate(C["slides"], C.get("start", 1)):
     src = Image.open(sl["img"]).convert("RGB") if sl.get("img") else grab(sl["t"])
     if sl.get("cover") or sl.get("end"):
         im = Image.new("RGB", (W, H), BG); im.paste(top_image(src, 820, sl.get('crop_x')), (0, 0)); im = fade(im, 560, 860); d = ImageDraw.Draw(im); pill(d, i)
-        y = 830; d.text((L, y), sl["h1"], font=f8(116), fill=WHITE, anchor="lt"); y += 132
+        f1 = f8(116)
+        while d.textlength(sl["h1"], font=f1) > R - L: f1 = f8(f1.size - 4)   # never cut the headline off
+        y = 830; d.text((L, y), sl["h1"], font=f1, fill=WHITE, anchor="lt"); y += 132
         fh = f8(116)
         while d.textlength(sl["h2"], font=fh) > R - L: fh = f8(fh.size - 4)
         d.text((L, y), sl["h2"], font=fh, fill=TEAL, anchor="lt"); y += fh.size + 40

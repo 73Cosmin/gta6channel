@@ -1,0 +1,68 @@
+{
+ "out_dir": "media/edits/2026-11-30_slides_lucia_gun_card",
+ "tag": "GTA VI  /  EASTER EGG",
+ "credit": "SOURCE: @KIMININO72 (X)",
+ "save": "SAVE THIS SPOT",
+ "slides": [
+  {
+   "cover": true,
+   "img": "brand/artwork/Jason_Lucia_Lock_And_Load.jpg",
+   "crop_x": 0.5,
+   "h1": "LUCIA'S GUN IS",
+   "h2": "STILL ON THE ROOF",
+   "sub": "GTA 6 secret weapon locations Part 1: from the opening of the game.",
+   "swipe": "SWIPE FOR THE SPOT →"
+  },
+  {
+   "img": "media/raw/yt/cardab/lucia_gun_0.png",
+   "step": "01 · VICE CITY",
+   "head": "GO TO THIS SPOT",
+   "body": "Where: Open your map: Rosita's Cuban Cafe in Vice City."
+  },
+  {
+   "img": "media/raw/yt/cardab/lucia_gun_1.png",
+   "step": "02 · THE CAFE",
+   "head": "ROSITA'S CUBAN CAFE",
+   "body": "Why: It's the same cafe Lucia sat in at the very beginning of the game."
+  },
+  {
+   "end": true,
+   "img": "brand/artwork/Jason_Lucia_Rooftop.jpg",
+   "h1": "FOLLOW FOR",
+   "h2": "PART 2",
+   "sub": "Part 2: the gold gun locations.",
+   "swipe": "KEEP SWIPING →"
+  },
+  {
+   "img": "media/raw/yt/cardab/lucia_gun_2.png",
+   "step": "03 · ACROSS THE STREET",
+   "head": "PAYDAY LOAN STORE",
+   "body": "What: Checks cashed, get cash now. The store Lucia robbed before she left Tomas there. It didn't end well."
+  },
+  {
+   "img": "media/raw/yt/cardab/lucia_gun_3.png",
+   "step": "04 · THE ESCAPE",
+   "head": "SHE THREW HER GUN",
+   "body": "What: During her escape, Lucia throws her gun onto a rooftop."
+  },
+  {
+   "img": "media/raw/yt/cardab/lucia_gun_4.png",
+   "step": "05 · THE ROOFTOP",
+   "head": "CLIMB ACROSS",
+   "body": "How: From Rosita's Cuban Cafe, climb across to the payday loan store rooftop."
+  },
+  {
+   "img": "media/raw/yt/cardab/lucia_gun_5.png",
+   "step": "06 · LUCIA'S GUN",
+   "head": "IT'S STILL THERE",
+   "body": "Grab it: The gun has been lying there since the opening of the game. Bonus: Rob the store again for an achievement."
+  },
+  {
+   "end": true,
+   "img": "brand/artwork/Jason_and_Lucia_01.jpg",
+   "h1": "DID YOU",
+   "h2": "FIND IT?",
+   "sub": "99% walked right past it. Follow for Part 2."
+  }
+ ]
+}

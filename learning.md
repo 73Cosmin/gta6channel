@@ -384,3 +384,4 @@ Older entries may name slots, voices or formats that are no longer current - the
   EVIDENCE: 42 posts across 4 platforms (slideshow n4 is small and hit-driven: Platinum is an outlier, not a norm).
   ACTION: keep to experiments.csv (TT-SERIES-001, TT-COVER-003 running). PROPOSAL for owner (not applied): consider a 07:00 slideshow slot as the main slideshow start (all 3 top slideshows started 07:00-07:21); this is a schedule change and needs an approved owner_feedback block.
   APPROVAL: no (hypothesis / proposal)
+- 2026-11-30 OWNER: hybrid (card cover + neon body) rejected ('gefällt mir nicht'). Running a 3-day A/B test card vs neon (plan in media/slideshow_queue.md). Early read Nov 29: BuckMe neon 7.0K @12h, Mysteries neon 4.4K @8h, Cheetah neon 2.1K @28h vs card Supercars 9.8K @16h, Collectibles 3.9K @11.5h.
