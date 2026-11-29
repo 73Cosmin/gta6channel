@@ -357,3 +357,9 @@ Older entries may name slots, voices or formats that are no longer current - the
   EVIDENCE: 4 Reels (Lucia, SWAT, crab, serial killer); 3 of 4 at the floor.
   ACTION: keep IG to the IG 30-day test in config (own Reels 3-4/week + INTEL carousels), measure follows per 1,000 reached + saves; no new test.
   APPROVAL: no (hypothesis)
+
+- (2026-11-29 08:37, buffer) OBSERVATION: YT refresh 05:00 UTC Nov 29. 3 money mechanics list guide (52 s, specific last-point tease, bank-app card) = 3,372 views / 81 likes @12.0 h, the fastest YT guide since serial killer (18,495 @47 h). Same day: money glitch 1,919 @16.5 h, crab lab 1,637 @20 h, health 1,319 @23 h. TikTok copies of the same files: 3 mechanics n/a, money glitch 217 @1.5 h, health 547 @8 h.
+  HYPOTHESIS: on YT a list guide with a concrete money payoff + specific tease beats single-item quests of the same day (2-2.5x at comparable or earlier windows).
+  EVIDENCE: 1 list guide vs 3 single guides on one day (one post, different windows: needs the 24 h reads to compare).
+  ACTION: compare all four at their 24 h/7 d YT reads; next YT guide picks prefer a list/money angle when the source offers one. No new test.
+  APPROVAL: no (hypothesis)
