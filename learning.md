@@ -369,3 +369,18 @@ Older entries may name slots, voices or formats that are no longer current - the
   EVIDENCE: 5 TT guides vs their YT copies (serial killer, pink Porsche, health, money glitch, Rolls Royce); 2 slideshows at 3 h only (no verdict before 72 h).
   ACTION: no new test; compare BuckMe vs Dark Mysteries vs Lucia outfits at 72 h (Dec 2) for the series/cover tests.
   APPROVAL: no (hypothesis)
+
+- (2026-11-29 21:45, buffer) OBSERVATION: daily read (evening review). Best by window: Hurricane re-upload slideshow (real-frame cover) 40,539 views / 534 shares / 2,189 likes @78.8 h (closest read to 72 h; 37,412 @32.8 h = still growing slowly). Weakest 24 h video read today: money glitch TT guide 671 @24.5 h. New late reads: Lucia roast YT 16,946 / 774 likes @85 h (TT copy 548 @97.8 h = 31x), owner-posted mysteries Part 1/3 TT 5,154 @103.6 h. Today's posts (BuckMe 3,028 @2.4 h, Dark Mysteries 1,130 @3.0 h, 3 mechanics TT 300 @7 h, Urus YT, IG 3 mechanics, Lucia outfits, owner YT Short) have no window read yet.
+  HYPOTHESIS: on YouTube even non-guide own-gameplay Shorts with a character hook can break out late (Lucia: 2,004 @11 h -> 16,946 @85 h), so YT reads before 72 h understate winners.
+  EVIDENCE: 2 YT late climbers (Lucia roast, serial killer 18,495 @47 h) vs flat YT copies (SWAT 1,218 @61 h, cashier 1,170 @109 h).
+  ACTION: no new test; read YT at 7 d as well before calling a YT loser.
+  APPROVAL: no (hypothesis)
+
+- (2026-11-29 21:45, buffer, WEEKLY REVIEW Nov 22-29) OBSERVATION: views_24h column, 42 posts with a number (some cells are 24-33 h reads, YT send-time zeros excluded from verdicts).
+  TOP 3: Platinum slideshow 278,299 (TT, Nov 23) · Hurricane re-upload slideshow 37,412 (TT, Nov 26) · serial killer guide 17,803 (YT, Nov 27). BOTTOM 3 (real reads): X story threads 2 / 3 / 4 impressions (Kai Cenat runs, Kai vs Speed, Monte Hebel); worst non-X: IG Reels ~131-133 (Lucia, SWAT) and Monte vs Papaplatte versus TT 263.
+  MEDIANS (24 h): by platform TikTok 671 (n17) · YouTube 1,218 (n6) · Instagram 208 (n6) · X 8 (n13). By format: TT slideshows ~23.7K (n4: Platinum, Hurricane, Supercars, Collectibles) · guides 915 (n10) · own gameplay 373 (n6) · creator clips 291 (n6) · versus 263 (n3) · X story 9 (n12). By slot: 07:00-07:21 starts lead (07:00 median 1,319 n5 + Platinum/Hurricane/Collectibles); 10:00 88 (n6, mostly X/IG); 16:45 + 22:45 = X only (10 / 7). Series: none yet (v7 started today, 0 series-tagged posts).
+  GROWTH TARGETS: profile visits/views and follows/views can't be read from Buffer -> owner's TikTok analytics read needed (baseline 0.20 % / 0.03 %, targets 0.35 % / 0.05 %).
+  HYPOTHESIS: the v7 split holds: TT slideshows ~25x TT guides, guides belong on YT (median 1.8x TT), X story threads and IG Reels add almost no reach.
+  EVIDENCE: 42 posts across 4 platforms (slideshow n4 is small and hit-driven: Platinum is an outlier, not a norm).
+  ACTION: keep to experiments.csv (TT-SERIES-001, TT-COVER-003 running). PROPOSAL for owner (not applied): consider a 07:00 slideshow slot as the main slideshow start (all 3 top slideshows started 07:00-07:21); this is a schedule change and needs an approved owner_feedback block.
+  APPROVAL: no (hypothesis / proposal)
