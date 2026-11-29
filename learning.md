@@ -363,3 +363,9 @@ Older entries may name slots, voices or formats that are no longer current - the
   EVIDENCE: 1 list guide vs 3 single guides on one day (one post, different windows: needs the 24 h reads to compare).
   ACTION: compare all four at their 24 h/7 d YT reads; next YT guide picks prefer a list/money angle when the source offers one. No new test.
   APPROVAL: no (hypothesis)
+
+- (2026-11-29 18:37, buffer) OBSERVATION: first TikTok 24 h guide read under v7: money glitch guide (83 s, glitch, step by step) = 671 views / 40 likes / 10 shares / 16.5 s avg @24.5 h; same file on YT 1,919 @16.5 h. Other TT guides at later windows stay low: health 859 @31 h, Rolls Royce 408 @42 h, pink Porsche 495 @52 h, serial killer 2,027 @55 h (YT 18,495). Owner-posted neon slideshows at the 3 h check: BuckMe 3,028 @2.4 h (22.1 s avg), Dark Mysteries 1,130 @3.0 h (18.7 s avg).
+  HYPOTHESIS: on TikTok guides stay 3-10x below their YouTube copies even when shares are good, so the v7 split (guides on YT, slideshows on TT) fits the data; slideshows reach guide 24 h numbers within 3 h.
+  EVIDENCE: 5 TT guides vs their YT copies (serial killer, pink Porsche, health, money glitch, Rolls Royce); 2 slideshows at 3 h only (no verdict before 72 h).
+  ACTION: no new test; compare BuckMe vs Dark Mysteries vs Lucia outfits at 72 h (Dec 2) for the series/cover tests.
+  APPROVAL: no (hypothesis)
