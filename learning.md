@@ -433,3 +433,9 @@ HYPOTHESIS: the account's audience graph is GTA 6 guide/location savers; streame
 EVIDENCE: ~20 posts over 12 days, consistent. Strong enough to propose a change, owner decides.
 ACTION: proposed to owner: no more streamer clips on the main account after the inbox test; a separate clip account instead.
 APPROVAL: pending owner.
+
+- (2026-11-30 22:50, buffer evening review) OBSERVATION: Buffer metrics unchanged since the 12:02 UTC TT / 05:52 UTC YT refresh (no newer numbers, so no new window cells). Best slideshow so far: owner-posted "9 FREE cars" 72,957 views / 458 shares @18.0 h (no 72 h read until Dec 2). Best video by 24 h: money-list guide 3 mechanics YT 14,064 @36.8 h (3,372 @12 h). Weakest 24 h video reads: Urus YT 1,436 @23.9 h; IG Reels flat at ~130-147 views (IG 3 mechanics 132 @16.7 h). Today's new posts (BWE YT 07:00, $37.5K NPC YT 20:00, Urus IG 20:00, 7 side missions TT 4,134 @1.2 h, NickEh30 clips) have no 24 h read yet; Buffer YT shows send-time zeros only (blind).
+  HYPOTHESIS: unchanged: list/money topics beat single-item guides on YT; car/money lists beat explainers on TT slideshows.
+  EVIDENCE: no new evidence tonight; windows not reached.
+  ACTION: 72 h reads due Dec 1-2 (Cheetah, BuckMe, Dark Mysteries, Lucia, free cars Dec 2) for TT-COVER-003; TT-SERIES-001 still 0/6 v7 posts (INTEL #001 slot 18:30 is the first). No test changes.
+  APPROVAL: no (hypothesis)
