@@ -385,3 +385,9 @@ Older entries may name slots, voices or formats that are no longer current - the
   ACTION: keep to experiments.csv (TT-SERIES-001, TT-COVER-003 running). PROPOSAL for owner (not applied): consider a 07:00 slideshow slot as the main slideshow start (all 3 top slideshows started 07:00-07:21); this is a schedule change and needs an approved owner_feedback block.
   APPROVAL: no (hypothesis / proposal)
 - 2026-11-30 OWNER: hybrid (card cover + neon body) rejected ('gefällt mir nicht'). Running a 3-day A/B test card vs neon (plan in media/slideshow_queue.md). Early read Nov 29: BuckMe neon 7.0K @12h, Mysteries neon 4.4K @8h, Cheetah neon 2.1K @28h vs card Supercars 9.8K @16h, Collectibles 3.9K @11.5h.
+
+- (2026-11-30 05:40, buffer) OBSERVATION: owner-posted "9 FREE cars" slideshow (old free-cars v4 file, card style, no series tag) = 13,931 views / 774 likes / 69 shares / 14.7 s avg @5.1 h, the fastest slideshow start since Hurricane. Neon slideshows at similar early windows: BuckMe 3,028 @2.4 h, Dark Mysteries 1,130 @3.0 h. IG 3-mechanics Reel 131 views / 4 saves @4.6 h (same IG floor ~130).
+  HYPOTHESIS: concrete "free car / where to find" lists pull harder on TikTok than explainer/mystery topics, independent of layout (supercars 11K, free cars 13.9K @5 h vs BuckMe/mysteries 1-3K early).
+  EVIDENCE: 3 car-list slideshows (supercars, free cars, Cheetah 2.1K @28 h = weaker) vs 2 explainer/mystery slideshows; windows differ, no verdict before 72 h.
+  ACTION: compare at 72 h (Dec 2); A/B card vs neon keeps running as planned; prefer car/money list topics for new INTEL builds.
+  APPROVAL: no (hypothesis)
