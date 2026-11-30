@@ -1,0 +1,236 @@
+{
+ "out_dir": "media/edits/2026-11-30_slides_lucia_haircuts",
+ "tag": "LEONIDA INTEL #002",
+ "credit": "SOURCE: VYCHANTV VIA @ADNAANJNR (X)",
+ "bg": [
+  "media/official/trailer2_landscape_clean.mp4",
+  152
+ ],
+ "cover": {
+  "art": "brand/artwork/Jason_and_Lucia_Beach.jpg",
+  "art_y": 0.3,
+  "h1": [
+   "LUCIA'S SECRET",
+   "HAIRCUTS"
+  ],
+  "sub": "7 HIDDEN MAGAZINE LOCATIONS IN GTA 6",
+  "swipe": "SWIPE"
+ },
+ "items": [
+  {
+   "img": [
+    "media/raw/yt/x_adnaanjnr_2127420212/c2.png",
+    0,
+    0,
+    940,
+    410
+   ],
+   "color": "#F7C948",
+   "kicker": "WASHINGTON BEACH",
+   "title": "PIXIE CUT",
+   "cards": [
+    [
+     "Where:",
+     "Albany Hotel: lowest roof, beside the hot tub.",
+     "pin"
+    ],
+    [
+     "Colour:",
+     "Warm Platinum",
+     "eye"
+    ],
+    [
+     "How:",
+     "Scan the magazine cover with WAiNK, then Salon > Hairstyle > Magazine Styles.",
+     "check"
+    ]
+   ]
+  },
+  {
+   "img": [
+    "media/raw/yt/x_adnaanjnr_2127420212/c3.png",
+    0,
+    0,
+    940,
+    410
+   ],
+   "color": "#B48CF5",
+   "kicker": "OCEAN BEACH",
+   "title": "SPIKY BUN & FRAMING",
+   "cards": [
+    [
+     "Where:",
+     "Annabelle Hotel & Suites: rooftop table between the benches.",
+     "pin"
+    ],
+    [
+     "Colour:",
+     "Lilac Blue",
+     "eye"
+    ],
+    [
+     "How:",
+     "Scan the magazine cover with WAiNK, then Salon > Hairstyle > Magazine Styles.",
+     "check"
+    ]
+   ]
+  },
+  {
+   "img": [
+    "media/raw/yt/x_adnaanjnr_2127420212/c5.png",
+    0,
+    0,
+    940,
+    410
+   ],
+   "color": "#F7924A",
+   "kicker": "DECOR DISTRICT",
+   "title": "FLORAL BUN & WAVY FRAMING",
+   "cards": [
+    [
+     "Where:",
+     "In House studio: storage-room floor beside the studio light.",
+     "pin"
+    ],
+    [
+     "Colour:",
+     "Pastel Peach Blonde",
+     "eye"
+    ],
+    [
+     "How:",
+     "Scan the magazine cover with WAiNK, then Salon > Hairstyle > Magazine Styles.",
+     "check"
+    ]
+   ]
+  },
+  {
+   "img": [
+    "media/raw/yt/x_adnaanjnr_2127420212/c4.png",
+    0,
+    0,
+    940,
+    410
+   ],
+   "color": "#F06EB4",
+   "kicker": "LA PERLE",
+   "title": "ROSE HIGH TWIN BUNS",
+   "cards": [
+    [
+     "Where:",
+     "Yellow complex on Mirimar Dr: on the bed in Apt. 05.",
+     "pin"
+    ],
+    [
+     "Colour:",
+     "Dusty Pink & Brown",
+     "eye"
+    ],
+    [
+     "How:",
+     "Scan the magazine cover with WAiNK, then Salon > Hairstyle > Magazine Styles.",
+     "check"
+    ]
+   ]
+  },
+  {
+   "img": [
+    "media/raw/yt/x_adnaanjnr_2127420212/c6.png",
+    0,
+    0,
+    940,
+    410
+   ],
+   "color": "#6EC6F0",
+   "kicker": "CAPRI",
+   "title": "HIGH BUN & MYMY CLIP",
+   "cards": [
+    [
+     "Where:",
+     "Coconut Cove Ct mansion: upstairs, on the stool.",
+     "pin"
+    ],
+    [
+     "Colour:",
+     "Ash Blonde",
+     "eye"
+    ],
+    [
+     "How:",
+     "Scan the magazine cover with WAiNK, then Salon > Hairstyle > Magazine Styles.",
+     "check"
+    ]
+   ]
+  },
+  {
+   "img": [
+    "media/raw/yt/x_adnaanjnr_2127420212/c1.png",
+    0,
+    0,
+    940,
+    410
+   ],
+   "color": "#F0566A",
+   "kicker": "HAMLET",
+   "title": "EAR WEB BUZZ CUT",
+   "cards": [
+    [
+     "Where:",
+     "West of Righto Cash & Carry: on the glass table in the living room.",
+     "pin"
+    ],
+    [
+     "Colour:",
+     "Intense Orange",
+     "eye"
+    ],
+    [
+     "How:",
+     "Scan the magazine cover with WAiNK, then Salon > Hairstyle > Magazine Styles.",
+     "check"
+    ]
+   ]
+  },
+  {
+   "img": [
+    "media/raw/yt/x_adnaanjnr_2127420212/c7.png",
+    0,
+    0,
+    940,
+    410
+   ],
+   "color": "#5EE6C8",
+   "kicker": "PORT GELLHORN",
+   "title": "LILAC-BROWN 90S BEACHY WAVES",
+   "cards": [
+    [
+     "Where:",
+     "Starlet Motel: under a blue folding chair by the pool.",
+     "pin"
+    ],
+    [
+     "How:",
+     "Scan the magazine cover with WAiNK, then Salon > Hairstyle > Magazine Styles.",
+     "check"
+    ]
+   ]
+  }
+ ],
+ "end": {
+  "h1": [
+   "WHICH LOOK",
+   "IS LUCIA'S BEST?"
+  ],
+  "sub": "Scan each cover with WAiNK, then Salon > Hairstyle > Magazine Styles. Only 1% found all 7.",
+  "cta": "FOLLOW FOR EVERY HIDDEN LOCATION"
+ },
+ "follow_slide": {
+  "after": 2,
+  "h1": [
+   "FOLLOW",
+   "LEONIDA INTEL"
+  ],
+  "sub": "Follow for every hidden location in Leonida",
+  "cta": "KEEP SWIPING"
+ }
+}
