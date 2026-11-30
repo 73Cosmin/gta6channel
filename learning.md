@@ -391,3 +391,9 @@ Older entries may name slots, voices or formats that are no longer current - the
   EVIDENCE: 3 car-list slideshows (supercars, free cars, Cheetah 2.1K @28 h = weaker) vs 2 explainer/mystery slideshows; windows differ, no verdict before 72 h.
   ACTION: compare at 72 h (Dec 2); A/B card vs neon keeps running as planned; prefer car/money list topics for new INTEL builds.
   APPROVAL: no (hypothesis)
+
+- (2026-11-30 08:37, buffer) OBSERVATION: YT refresh 05:52 UTC Nov 30. First clean 24 h YT guide read: Urus (single free car, 24 s) 1,436 views / 23 likes @23.9 h. Money list guide (3 mechanics) 14,064 / 323 likes @36.8 h (3,372 @12 h). Serial killer quest 18,586 @71.9 h (views_72h). Same-period single-item guides: money glitch 2,095 @41 h, crab 1,752 @45 h, health 1,346 @48 h, Rolls Royce 2,809 @59 h. Owner-posted Short yAqBu5TtSP4 1,596 @11.3 h.
+  HYPOTHESIS: on YT, list/money guides and story quests break out (14-18K) while single free-car/item guides plateau at ~1.3-2.8K.
+  EVIDENCE: 2 breakouts (3 mechanics, serial killer) vs 6 single-item guides; windows differ (24-72 h), topics differ -> hypothesis only.
+  ACTION: today's YT 20:00 guide picked a money payout angle ($37,500 NPC encounter); compare its 24 h read with Urus/BWE. No new test.
+  APPROVAL: no (hypothesis)
