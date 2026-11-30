@@ -1,0 +1,30 @@
+{
+ "out_dir": "media/edits/2026-11-30_slides_prison_tunnel_card",
+ "tag": "LEONIDA INTEL #003",
+ "credit": "SOURCE: @_ALFONSOCERDA (X) / GTABOOM",
+ "save": "SAVE THIS GUIDE",
+ "slides": [
+  {"cover": true, "img": "brand/artwork/Jason_Lucia_Lock_And_Load.jpg", "crop_x": 0.5,
+   "h1": "SECRET PRISON TUNNEL", "h2": "FREE GUN + FREE CAR",
+   "sub": "GTA 6: the hidden escape tunnel, the garage code and what's inside.",
+   "swipe": "SWIPE FOR THE STEPS →"},
+  {"img": "media/raw/yt/x_alfonsocerda_2127402283/p1.jpg", "step": "STEP 1 · PORT GELLHORN", "head": "GO TO THE PRISON",
+   "body": "Where: Leonida State Prison. The secret is just NORTH of it."},
+  {"img": "media/raw/yt/x_alfonsocerda_2127402283/p4.jpg", "step": "STEP 2 · THE ESCAPE ROUTE", "head": "FIND THE HIDDEN TUNNEL",
+   "body": "What: A hidden prison-break tunnel north of the prison. Climb down."},
+  {"end": true, "img": "brand/artwork/Jason_and_Lucia_Robbery.jpg", "h1": "FOLLOW FOR", "h2": "EVERY SECRET",
+   "sub": "Follow for every hidden location in Leonida.", "swipe": "KEEP SWIPING →"},
+  {"img": "media/raw/yt/x_alfonsocerda_2127402283/p7.jpg", "step": "STEP 3 · IN THE TUNNEL", "head": "GRAB THE KALINGA .50",
+   "body": "Loot: The Convict Kalinga .50 pistol is lying in the tunnel."},
+  {"img": "media/raw/yt/x_alfonsocerda_2127402283/p6.jpg", "step": "STEP 4 · THE CARD", "head": "GARAGE CODE: 120113",
+   "body": "Read it: A card in the tunnel prints the code. Write it down."},
+  {"img": "media/raw/yt/x_alfonsocerda_2127402283/p8.jpg", "step": "STEP 5 · FROGSWATER", "head": "DRIVE TO THE GARAGE",
+   "body": "Where: A house on the loop road west of Ambrosia."},
+  {"img": "media/raw/yt/x_alfonsocerda_2127402283/p10.jpg", "step": "STEP 6 · THE KEYPAD", "head": "TYPE 120113",
+   "body": "How: Enter the code on the garage keypad."},
+  {"img": "media/raw/yt/x_alfonsocerda_2127402283/p11.jpg", "step": "STEP 7 · THE REWARD", "head": "THE CAR IS YOURS",
+   "body": "Inside: The Classique Emancipator Stallion. Drive it out, it's free."},
+  {"end": true, "img": "brand/artwork/Jason_and_Lucia_01.jpg", "h1": "DID YOU", "h2": "FIND IT?",
+   "sub": "99% drove right past the prison. Follow for every hidden location."}
+ ]
+}
