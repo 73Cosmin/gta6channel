@@ -1,0 +1,206 @@
+{
+ "out_dir": "media/edits/2026-11-30_slides_hidden_settings",
+ "tag": "LEONIDA INTEL #007",
+ "credit": "SOURCE: @MISTEREBEN1 (X)",
+ "bg": [
+  "media/official/trailer2_landscape_clean.mp4",
+  152
+ ],
+ "cover": {
+  "art": "brand/artwork/Jason_and_Lucia_Beach.jpg",
+  "art_y": 0.3,
+  "h1": [
+   "7 SETTINGS",
+   "GTA 6 HID FROM YOU"
+  ],
+  "sub": "CHANGE THESE BEFORE YOU PLAY",
+  "swipe": "SWIPE"
+ },
+ "items": [
+  {
+   "img": [
+    "media/raw/yt/x_mistereben1_2127449180/c2.png",
+    0,
+    0,
+    940,
+    410
+   ],
+   "color": "#5EE6C8",
+   "kicker": "CONTROLS · PS5",
+   "title": "ADAPTIVE SPEED LIMITER",
+   "cards": [
+    [
+     "What it does:",
+     "Keeps the car at a reasonable speed when you hold R2 to the resistance point.",
+     "eye"
+    ],
+    [
+     "Creator's pick:",
+     "Off, or push R2 past the resistance.",
+     "check"
+    ]
+   ]
+  },
+  {
+   "img": [
+    "media/raw/yt/x_mistereben1_2127449180/c3.png",
+    0,
+    0,
+    940,
+    410
+   ],
+   "color": "#F0566A",
+   "kicker": "AIMING",
+   "title": "AIM ASSIST STRENGTH",
+   "cards": [
+    [
+     "What it does:",
+     "Slows the reticle while aiming at a target. Default is 4/4 (max).",
+     "eye"
+    ],
+    [
+     "Creator's pick:",
+     "Down to 2.",
+     "check"
+    ]
+   ]
+  },
+  {
+   "img": [
+    "media/raw/yt/x_mistereben1_2127449180/c4.png",
+    0,
+    0,
+    940,
+    410
+   ],
+   "color": "#F7C948",
+   "kicker": "MOVEMENT",
+   "title": "MOVEMENT SPEED",
+   "cards": [
+    [
+     "What it does:",
+     "Walk: your max speed is a walk when L is fully pushed. Default: Walk.",
+     "eye"
+    ],
+    [
+     "Creator's pick:",
+     "A faster option.",
+     "check"
+    ]
+   ]
+  },
+  {
+   "img": [
+    "media/raw/yt/x_mistereben1_2127449180/c5.png",
+    0,
+    0,
+    940,
+    410
+   ],
+   "color": "#B48CF5",
+   "kicker": "AIMING",
+   "title": "WEAPON SWAY",
+   "cards": [
+    [
+     "What it does:",
+     "Sways your weapon while aiming for a more realistic feel. Default: On.",
+     "eye"
+    ],
+    [
+     "Creator's pick:",
+     "Off.",
+     "check"
+    ]
+   ]
+  },
+  {
+   "img": [
+    "media/raw/yt/x_mistereben1_2127449180/c6.png",
+    0,
+    0,
+    940,
+    410
+   ],
+   "color": "#F7924A",
+   "kicker": "DRIVING",
+   "title": "VEHICLE RADIO",
+   "cards": [
+    [
+     "What it does:",
+     "If the previous driver was listening to the radio, it resumes automatically.",
+     "eye"
+    ],
+    [
+     "Creator's pick:",
+     "On.",
+     "check"
+    ]
+   ]
+  },
+  {
+   "img": [
+    "media/raw/yt/x_mistereben1_2127449180/c7.png",
+    0,
+    0,
+    940,
+    410
+   ],
+   "color": "#6EC6F0",
+   "kicker": "CONTROLS",
+   "title": "TAP ASSIST",
+   "cards": [
+    [
+     "What it does:",
+     "A single press can register as 2, 3 or 4 presses, or be swapped to a hold. Default: Off.",
+     "eye"
+    ],
+    [
+     "Creator's pick:",
+     "On.",
+     "check"
+    ]
+   ]
+  },
+  {
+   "img": [
+    "media/raw/yt/x_mistereben1_2127449180/c8.png",
+    0,
+    0,
+    940,
+    410
+   ],
+   "color": "#F06EB4",
+   "kicker": "EASY MODE",
+   "title": "ACCESSIBLE COMBAT",
+   "cards": [
+    [
+     "What it does:",
+     "Reduces enemy health and damage taken by your character. It changes the balance of the game.",
+     "eye"
+    ],
+    [
+     "Creator's pick:",
+     "Only if you're stuck.",
+     "check"
+    ]
+   ]
+  }
+ ],
+ "end": {
+  "h1": [
+   "WHICH SETTING",
+   "DID YOU CHANGE?"
+  ],
+  "sub": "Only 1% turned off weapon sway - did you?",
+  "cta": "FOLLOW FOR EVERY HIDDEN LOCATION"
+ },
+ "follow_slide": {
+  "after": 2,
+  "h1": [
+   "FOLLOW",
+   "LEONIDA INTEL"
+  ],
+  "sub": "Follow for every hidden location in Leonida",
+  "cta": "KEEP SWIPING"
+ }
+}
