@@ -1,0 +1,6 @@
+{"src": "media/streamer_inbox/used/2026-11-30_nickeh30_broke-the-game.mp4",
+ "out": "media/streamer_inbox/used/2026-11-30_nickeh30_broke-the-game_remix.mp4",
+ "start": 2.2, "end": 18.6, "face": [90, 20, 620], "game_y": 740,
+ "hook": ["WE JUST", "BROKE GTA 6"], "hook_red": "BROKE",
+ "words": "media/streamer_inbox/words/broke-the-game.words.json",
+ "punch": [[5.4, 6.6], [12.4, 13.6]], "replay": [5.0, 7.0], "replay_sfx": "media/sfx/omg.wav", "credit": "@nickeh30"}

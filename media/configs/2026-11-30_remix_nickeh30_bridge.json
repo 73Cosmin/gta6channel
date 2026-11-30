@@ -1,0 +1,6 @@
+{"src": "media/streamer_inbox/used/2026-11-30_nickeh30_bridge-jump.mp4",
+ "out": "media/streamer_inbox/used/2026-11-30_nickeh30_bridge-jump_remix.mp4",
+ "start": 1.7, "end": 16.7, "face": [140, 20, 640], "game_y": 740,
+ "hook": ["HE JUMPED THE", "OPEN BRIDGE"], "hook_red": "JUMPED",
+ "words": "media/streamer_inbox/words/bridge-jump.words.json",
+ "punch": [[6.9, 8.4]], "replay": [6.6, 8.6], "replay_sfx": "media/sfx/wow.wav", "credit": "@nickeh30"}
