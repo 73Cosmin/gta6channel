@@ -1,0 +1,60 @@
+{
+ "out_dir": "media/edits/2026-11-30_slides_chapter4_missables",
+ "tag": "LEONIDA INTEL #001",
+ "credit": "SOURCE: @MISTEREBEN1 (X)",
+ "bg": ["media/official/trailer2_landscape_clean.mp4", 152],
+ "cover": {
+  "art": "brand/artwork/Official_Cover_Art.jpg",
+  "art_y": 0.45,
+  "h1": ["DO THIS BEFORE", "CHAPTER 4 ENDS"],
+  "sub": "8 THINGS YOU CAN LOSE FOREVER IN GTA 6",
+  "swipe": "SWIPE"
+ },
+ "items": [
+  {"img": ["media/raw/yt/x_mistereben1/p1.jpg", 160, 410, 1290, 900], "color": "#F0566A",
+   "kicker": "GONE FOREVER", "title": "THE OLD CREW JOB",
+   "cards": [["What:", "A side job: hunt down an old crew member.", "eye"],
+             ["Warning:", "Start the next big story mission first and it's gone for good.", "warn"],
+             ["Reward:", "$20K cash - or spare him and take his car (sells for $2,450).", "check"]]},
+  {"img": ["media/raw/yt/x_mistereben1/p2.jpg", 0, 180, 1290, 740], "color": "#F7C948",
+   "kicker": "ONE CHANCE", "title": "FREE MACHINE GUN",
+   "cards": [["Where:", "A heist's final shootout - a unique LMG lies on the ground by the getaway van.", "pin"],
+             ["How:", "Pick it up BEFORE you jump in the van. One chance only.", "check"]]},
+  {"img": ["media/raw/yt/x_mistereben1/p3.jpg", 0, 250, 1290, 810], "color": "#6EC6F0",
+   "kicker": "IT EXPIRES", "title": "LUCIA'S HOURGLASS JOB",
+   "cards": [["What:", "As Lucia, a pickup job with an hourglass icon: her friend gets out of prison.", "eye"],
+             ["Warning:", "It runs on a timer. Wait too long and it's gone - no replay.", "warn"]]},
+  {"img": ["media/raw/yt/x_mistereben1/p4_bright.jpg", 0, 130, 1290, 690], "color": "#A6E36B",
+   "kicker": "DON'T WALK PAST", "title": "PETE'S KZ-59 RIFLE",
+   "cards": [["Where:", "First pilot job - the hangar's back room, on the table.", "pin"],
+             ["What:", "A unique assault rifle. Most players walk right past it.", "eye"]]},
+  {"img": ["media/raw/yt/x_mistereben1/p5.jpg", 0, 60, 1290, 620], "color": "#B48CF5",
+   "kicker": "PERMANENT", "title": "THE GYM CHOICE",
+   "cards": [["What:", "At the gym someone offers Lucia steroids.", "eye"],
+             ["Warning:", "Say yes: muscle maxes out permanently. Gym gets easier, but her look changes for the rest of the game.", "warn"]]},
+  {"img": ["media/raw/yt/x_mistereben1/p6.jpg", 0, 220, 1290, 780], "color": "#F06EB4",
+   "kicker": "FREE CAR", "title": "THE VALET SUPERCAR",
+   "cards": [["When:", "Around 7-8am a rude guest yells at the valet outside your hotel.", "pin"],
+             ["What:", "Take his car: a unique supercar worth $25-30K.", "check"],
+             ["Missed it?", "Sleep in your room and check again.", "dot"]]},
+  {"img": ["media/raw/yt/x_mistereben1/p7.jpg", 0, 40, 1290, 600], "color": "#5EE6C8",
+   "kicker": "CHECKING FREEZES", "title": "FILL FAMILY SAVINGS",
+   "cards": [["Why:", "Near the chapter's end your checking account freezes.", "warn"],
+             ["Do:", "Move cash to Family Savings (safe + pays interest). Stock up on ammo and armor.", "check"]]},
+  {"img": ["media/raw/yt/x_mistereben1/p8_bright.jpg", 0, 200, 1290, 760], "color": "#F7924A",
+   "kicker": "NO REPLAY", "title": "SAVE BEFORE THE DESK",
+   "cards": [["Why:", "A note at the hotel front desk ends the chapter.", "pin"],
+             ["Warning:", "No mission replay, no free roam for 6-7 missions. Manual save in a NEW slot first.", "warn"]]}
+ ],
+ "end": {
+  "h1": ["HOW MANY", "DID YOU MISS?"],
+  "sub": "Only 1% got all 8 before Chapter 5 - be honest",
+  "cta": "FOLLOW FOR EVERY HIDDEN LOCATION"
+ },
+ "follow_slide": {
+  "after": 2,
+  "h1": ["FOLLOW", "LEONIDA INTEL"],
+  "sub": "Follow for every hidden location in Leonida",
+  "cta": "KEEP SWIPING"
+ }
+}
