@@ -17,7 +17,7 @@ Scheduled Nov 29: 11:30 BuckMe (6b0b274d...), 14:30 Dark Mysteries (6b0b1607...)
 Same slots, alternate the layout; judge each post at 24 h (views, saves, shares, follows); scoreboard test_name = ab_card / ab_neon.
 - Nov 30: 11:30 Side Missions [NEON] (6b0b1f7f...), 14:30 Collectible Cards [CARD] (media/edits/2026-11-30_slides_cards_card), ~~18:30 Easter Eggs Part 1 [NEON] (6b0b275c...)~~ -> back to draft (fresh owner request); 18:30 = Chapter 4 missables [NEON] INTEL #001 (media/edits/2026-11-30_slides_chapter4_missables)
 - Dec 1: 11:30 Tallaloko knife [CARD] (media/edits/2026-11-30_slides_tallaloko_knife_card, create post), 14:30 Lucia's gun [NEON] (6b0b26a8...), 18:30 FILES #001 '5 mysteries nobody has solved' [CARD] (Buffer DRAFT 6b0d92d26b7f3b043ac88e58, media/edits/2026-11-30_slides_mysteries_card; schedule in the Dec 1 morning run)
-- Dec 2: 11:30 NEW [NEON], 14:30 NEW [CARD], 18:30 INTEL #002 'Lucia's 7 secret haircut magazines' [NEON] (Buffer DRAFT, media/edits/2026-11-30_slides_lucia_haircuts; schedule in the Dec 2 morning run)
+- Dec 2: 11:30 NEW [NEON], 14:30 NEW [CARD], 18:30 INTEL #002 'Lucia's 7 secret haircut magazines' [NEON] (Buffer DRAFT 6b0da95d9393b3be95c8be2b, media/edits/2026-11-30_slides_lucia_haircuts; schedule in the Dec 2 morning run)
 Unused variants (don't post): cards NEON draft 6b0b1f79..., knife NEON draft 6b0b2758..., lucia gun CARD build.
 After Dec 2 (judge Dec 3 evening): write the result in learning.md, keep the winning layout as default in the slideshow skill.
 
