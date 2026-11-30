@@ -424,3 +424,12 @@ EVIDENCE: 1 flagged post (first flag on the account per log). Not a rule yet.
 ACTION: the 2 other same-stream clips (20:00, 22:00) moved to drafts. Streamer clips need visible own work before posting: own hook title box,
 @ne0nleonida watermark, zoom/replay of the key moment, reframed layout (not the 1:1 stream layout). Owner decides whether the inbox test continues.
 APPROVAL: pending owner.
+
+## 2026-11-30 - streamer clips on @ne0nleonida (owner screenshot 21:21)
+OBSERVATION: NickEh30 fire-circle REMIX (own layout, not restricted) = 121 views @1.3 h, avg watch 7.6 s of 33.8 s, 4.8% full, 0 follows.
+All ~20 creator/streamer clips since Nov 18: 24 h views mostly 130-900 (one outlier Monte dolphin 75K, Monte Vice City 3.4K),
+vs utility slideshows 5K-87K.
+HYPOTHESIS: the account's audience graph is GTA 6 guide/location savers; streamer reaction clips reach the wrong viewers and get no push.
+EVIDENCE: ~20 posts over 12 days, consistent. Strong enough to propose a change, owner decides.
+ACTION: proposed to owner: no more streamer clips on the main account after the inbox test; a separate clip account instead.
+APPROVAL: pending owner.
