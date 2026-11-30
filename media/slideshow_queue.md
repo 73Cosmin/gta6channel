@@ -34,3 +34,6 @@ Order (strongest reference first):
 7. Lucia's gun on the rooftop (SPOILER, ref kiminino72) - 6b0b26a864285fb3372d186a - media/edits/2026-11-29_slides_lucia_gun
 8. 8 insane Easter eggs (ref AdnaanJnr; back to DRAFT Nov 30, next open NEON slot) - 6b0b275c1a50ad40505dc090 - media/edits/2026-11-29_slides_easter_eggs
 Free cars v4 (older) - 6b08acbc82b7c4bc1654ed99 - only if nothing else is left.
+
+## Scheduled by owner request Nov 30 ~22:00 (TT reminders)
+Dec 1: 11:30 outfits #006, 14:30 weapons #005, 18:30 mysteries FILES #001. Dec 2: 11:30 side jobs #004, 14:30 prison tunnel #003, 18:30 haircuts #002. Dec 3: 11:30 easter eggs P1, 14:30 secret room + knife; 18:30 open. All video drafts deleted.
