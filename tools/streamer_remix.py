@@ -25,20 +25,25 @@ sys.path.insert(0, os.path.dirname(__file__))
 from brandmark import video_mark
 
 W, H, FPS = 1080, 1920, 30
-PANEL_Y, PANEL_H = 600, 1180
+PANEL_Y, PANEL_H = 700, 1180   # facecam 420 (owner 2026-11-30: 'Facecam bisschen groesser')
 FONT = "brand/fonts/TikTokSans-800.ttf"
 TEAL = (94, 230, 200)
 
 
-def hook_png(lines, red, path):
-    f = ImageFont.truetype(FONT, 64)
-    lw = [ImageDraw.Draw(Image.new("RGB", (1, 1))).textlength(l, font=f) for l in lines]
-    bw, bh = int(max(lw)) + 70, 82 * len(lines) + 40
+def hook_png(lines, red, path, maxw=480):
+    sz = 64
+    while True:
+        f = ImageFont.truetype(FONT, sz)
+        lw = [ImageDraw.Draw(Image.new("RGB", (1, 1))).textlength(l, font=f) for l in lines]
+        if max(lw) + 70 <= maxw or sz <= 40:
+            break
+        sz -= 2
+    lh = int(sz * 1.28); bw, bh = int(max(lw)) + 70, lh * len(lines) + 40
     im = Image.new("RGBA", (bw + 12, bh + 12), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
     d.rounded_rectangle((8, 8, bw + 8, bh + 8), 22, fill=(0, 0, 0, 200))            # shadow
     d.rounded_rectangle((0, 0, bw, bh), 22, fill=(255, 255, 255, 255))
     for i, l in enumerate(lines):
-        x = (bw - lw[i]) / 2; y = 20 + i * 82
+        x = (bw - lw[i]) / 2; y = 20 + i * lh
         for tok in l.split(" "):
             col = (230, 30, 45) if tok == red else (10, 10, 10)
             d.text((x, y), tok, font=f, fill=col)
@@ -73,8 +78,8 @@ def main(cfg_path):
     C = json.load(open(cfg_path))
     tmp = tempfile.mkdtemp()
     s0, s1 = C["start"], C["end"]; T = s1 - s0
-    fx, fy, fs = C["face"]; gy = C.get("game_y", 740); FACE = 330
-    hw, hh = hook_png(C["hook"], C.get("hook_red", ""), f"{tmp}/hook.png")
+    fx, fy, fs = C["face"]; gy = C.get("game_y", 740); FACE = C.get("face_px", 420)
+    hw, hh = hook_png(C["hook"], C.get("hook_red", ""), f"{tmp}/hook.png", maxw=W - FACE - 48 - 120 - 24)
     circle_pngs(FACE, tmp)
     label_png("INSTANT REPLAY", f"{tmp}/replay.png")
     words = json.load(open(C["words"])) if C.get("words") else []
@@ -85,6 +90,7 @@ def main(cfg_path):
     grade = "eq=contrast=1.06:saturation=1.15:brightness=0.02"
 
     def layout(trim_a, trim_b, z, speed, extra):
+        fy0 = PANEL_Y - FACE - 22
         pts = f"setpts=(PTS-STARTPTS)*{speed}"
         return (
             f"[0:v]trim={trim_a}:{trim_b},{pts},fps={FPS},split=3[g0][g1][fc];"
@@ -93,8 +99,8 @@ def main(cfg_path):
             f"zoompan=z='{z}':x='iw/2-iw/zoom/2':y='ih/2-ih/zoom/2':d=1:s={W}x{PANEL_H}:fps={FPS}[pn];"
             f"[fc]crop={fs}:{fs}:{fx}:{fy},scale={FACE}:{FACE},format=rgba[fc1];[fc1][2:v]alphamerge[face];"
             f"[bg][pn]overlay=0:{PANEL_Y}[a1];"
-            f"[a1][face]overlay={W - FACE - 48}:{258}[a2];[a2][3:v]overlay={W - FACE - 56}:{250}[a3];"
-            f"[a3][1:v]overlay=120:{258 + (FACE - hh) // 2}[a4];{extra}"
+            f"[a1][face]overlay={W - FACE - 48}:{fy0}[a2];[a2][3:v]overlay={W - FACE - 56}:{fy0 - 8}[a3];"
+            f"[a3][1:v]overlay=120:{fy0 + (FACE - hh) // 2}[a4];{extra}"
         )
 
     # --- main part ---
