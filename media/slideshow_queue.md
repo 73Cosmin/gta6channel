@@ -20,7 +20,7 @@ Same slots, alternate the layout; judge each post at 24 h (views, saves, shares,
 - Dec 2: 11:30 INTEL #004 '3 side jobs with permanent rewards' [NEON] (Buffer DRAFT 6b0daa4f93e23bc197d6ae98, media/edits/2026-11-30_slides_side_jobs_rewards; schedule in the Dec 2 morning run), 14:30 INTEL #003 'Secret prison tunnel: free gun + free car' [CARD] (Buffer DRAFT 6b0da9d4cb5091d594509d2e, media/edits/2026-11-30_slides_prison_tunnel_card; ref images look AI-made -> owner sets TikTok AI label; schedule in the Dec 2 morning run), 18:30 INTEL #002 'Lucia's 7 secret haircut magazines' [NEON] (Buffer DRAFT 6b0da95d9393b3be95c8be2b, media/edits/2026-11-30_slides_lucia_haircuts; schedule in the Dec 2 morning run)
 Unused variants (don't post): cards NEON draft 6b0b1f79..., knife NEON draft 6b0b2758..., lucia gun CARD build.
 - Dec 3 (after the test, layout = winner; built NEON): 14:30 INTEL #005 '6 secret weapons you get for free' (Buffer DRAFT 6b0dc56d9c86623073f03e8b, media/edits/2026-11-30_slides_free_weapons; schedule in the Dec 3 morning run)
-- Dec 3 18:30: INTEL #006 'Secret outfits + rare masks' [CARD + full-bleed outfit slides, owner request] (Buffer DRAFT, media/edits/2026-11-30_slides_outfits_masks)
+- Dec 3 18:30: INTEL #006 'Secret outfits + rare masks' [CARD + full-bleed outfit slides, owner request] (Buffer DRAFT 6b0dc623c1a4aa87877616f9, media/edits/2026-11-30_slides_outfits_masks)
 After Dec 2 (judge Dec 3 evening): write the result in learning.md, keep the winning layout as default in the slideshow skill.
 
 Order (strongest reference first):
