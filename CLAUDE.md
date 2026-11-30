@@ -39,7 +39,7 @@ If two current files disagree, don't guess. Skip the affected task, run `python3
 - Publish autonomously within `config/publishing_schedule.json` and `config/platform_rules.json`. Never go over a daily limit. An empty slot beats a weak post.
 - Day by day: max 2 new builds per run, same day only, never 2+ days ahead. Finished older posts wait as Buffer drafts. Fresh beats planned (rule in the schedule file).
 - Before scheduling: Vienna time from Buffer `get_account`, check scheduled posts and drafts, no duplicate slots or topics (`media/guides_used.csv`, `media/slideshow_queue.md`).
-- Never publish an export that failed `tools/qa_check.py`, or a factual claim you couldn't verify.
+- Never publish an export that failed `tools/qa_check.py`, or a factual claim you couldn't verify. Only exception: the owner's streamer-inbox test (`streamer_inbox_test` in `config/quality_standards.json`, while its dates run).
 
 ## 5. Tools
 - **Buffer**: publishing and metrics for all 4 channels (IDs in `playbook.md`).

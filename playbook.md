@@ -24,6 +24,7 @@ This file covers production processes for formats without their own skill, plus 
 | Story clip | skill `/story-clip` (on hold: the owner rejected the first build) | story_build.py |
 | Sound effects | skill `/sfx` | sfx.py |
 | Streamer / creator clip | below | info_build.py + replay_extend.py |
+| Streamer clip from the local clip chat | below (streamer inbox) | built locally; tools/streamer_inbox.py |
 | Quote cut | below | quote_cut.py |
 | Top-5 / supercut / versus | below | top5_build.py |
 | Mentality edit | below | mentality_build.py |
@@ -40,6 +41,9 @@ This file covers production processes for formats without their own skill, plus 
 - Quiet music bed (`media/music/`, ducked); TikTok may add a trending sound in-app. Credit `🎥 @creator` on its own line.
 - German re-cut captions get a keyword line in natural German ("GTA 6 MontanaBlack Krokodil | GTA 6 deutsch lustige Momente") + #gta6 #gta6deutsch #<creator> #fyp. TikTok's in-app "Manage keywords" can't be set through Buffer.
 - Look for: funny fails, rage, wholesome reactions, jaw-drop moments, the game reacting to the player. No rewinside clips.
+
+## Streamer inbox (clips from the owner's local clip chat)
+The owner runs a second Claude chat on their PC that builds streamer clips automatically and pushes finished ones to `media/streamer_inbox/ready/` (MP4 + JSON; format in media/streamer_inbox/README.md). Every content run: `python3 tools/streamer_inbox.py`, look at the preview frames, then fill the TikTok streamer-clip slots from config/publishing_schedule.json with READY clips (priority order, max 1 per creator per day, only clear bangers; while `streamer_inbox_test` in config/quality_standards.json runs, its waivers apply instead). Move the clip to `used/` and push before the Buffer post (raw URL), or to `rejected/` with a reason. The rules above (credit, 15-30 s, no AI voice, transformed, TikTok only) apply to these clips too.
 
 ## Quote cut (low effort, TikTok only, rare)
 Facecam on top, gameplay below, ONE caption = the streamer's own ironic line in „quotes“ + emoji. The video ends HARD on the dumb moment (5-12 s). `python3 tools/quote_cut.py <cfg>` (ref media/references/quote_cut_eli.mp4). Only for scenes where a confident line comes right BEFORE something stupid happens. Exempt from word captions, replay, music and the hook box; the tiny bottom-left credit stays. Max one SFX (`/sfx`).

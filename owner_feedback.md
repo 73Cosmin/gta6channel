@@ -21,3 +21,19 @@ ACTION: new config/strategy structure, v7 schedule, three series, measuring wind
 SCOPE: everything from now on. The risk proposals (remove the hype-stats permission, add a fan-page line, licence register, source-permission gate) were NOT adopted.
 APPROVED: YES
 APPLIED: 2026-11-29 (see history/changelog.md)
+
+DATE: 2026-11-29
+CONTENT: streamer clips from the owner's local clip chat (PC, Documents folder)
+FEEDBACK: "wenn da fertige streamer clips sind du die auch automatisch in den Upload Plan für Tiktok mitreinnimmst" + chose "several per day"
+ACTION: TikTok streamer-clip slots (2 optional per day, max_per_day 4 -> 6), hand-off folder media/streamer_inbox/, tools/streamer_inbox.py, playbook section
+SCOPE: TikTok only (YouTube/Instagram rules unchanged)
+APPROVED: YES
+APPLIED: 2026-11-29 (see history/changelog.md)
+
+DATE: 2026-11-30
+CONTENT: streamer inbox clips (local clip chat)
+FEEDBACK: "Lass beide clips drinnen. Wir testen jetzt mal 3 Tage ohne die Regeln bzgl. zu dunkel etc. Nimm erstmal das meiste was der agent dir gibt, außer du denkst eins geht garnicht. Benachrichtige mich dann und ich prüfe es"
+ACTION: streamer_inbox_test in config/quality_standards.json (2026-11-30..12-02): QA FAIL reported not blocking, 1-per-creator limit waived; CLAUDE.md §4 names the exception; tools/streamer_inbox.py honours it; every run tells the owner about each scheduled/rejected inbox clip
+SCOPE: streamer inbox clips only, 3 days
+APPROVED: YES
+APPLIED: 2026-11-30 (see history/changelog.md)

@@ -397,3 +397,20 @@ EVIDENCE: 1 strong post + 3 comparisons, different ages (20/3/23/28 h) -> not a 
 ACTION: A/B test (neon vs card) keeps running as the owner asked, but the NEW slots (Dec 1 18:30, Dec 2) get LOCATION topics with real
 gameplay frame + map per item; Free Cars Part 2 has priority while Part 1 is still climbing.
 APPROVAL: owner informed 2026-11-30.
+- (2026-11-30 05:40, buffer) OBSERVATION: owner-posted "9 FREE cars" slideshow (old free-cars v4 file, card style, no series tag) = 13,931 views / 774 likes / 69 shares / 14.7 s avg @5.1 h, the fastest slideshow start since Hurricane. Neon slideshows at similar early windows: BuckMe 3,028 @2.4 h, Dark Mysteries 1,130 @3.0 h. IG 3-mechanics Reel 131 views / 4 saves @4.6 h (same IG floor ~130).
+  HYPOTHESIS: concrete "free car / where to find" lists pull harder on TikTok than explainer/mystery topics, independent of layout (supercars 11K, free cars 13.9K @5 h vs BuckMe/mysteries 1-3K early).
+  EVIDENCE: 3 car-list slideshows (supercars, free cars, Cheetah 2.1K @28 h = weaker) vs 2 explainer/mystery slideshows; windows differ, no verdict before 72 h.
+  ACTION: compare at 72 h (Dec 2); A/B card vs neon keeps running as planned; prefer car/money list topics for new INTEL builds.
+  APPROVAL: no (hypothesis)
+
+- (2026-11-30 08:37, buffer) OBSERVATION: YT refresh 05:52 UTC Nov 30. First clean 24 h YT guide read: Urus (single free car, 24 s) 1,436 views / 23 likes @23.9 h. Money list guide (3 mechanics) 14,064 / 323 likes @36.8 h (3,372 @12 h). Serial killer quest 18,586 @71.9 h (views_72h). Same-period single-item guides: money glitch 2,095 @41 h, crab 1,752 @45 h, health 1,346 @48 h, Rolls Royce 2,809 @59 h. Owner-posted Short yAqBu5TtSP4 1,596 @11.3 h.
+  HYPOTHESIS: on YT, list/money guides and story quests break out (14-18K) while single free-car/item guides plateau at ~1.3-2.8K.
+  EVIDENCE: 2 breakouts (3 mechanics, serial killer) vs 6 single-item guides; windows differ (24-72 h), topics differ -> hypothesis only.
+  ACTION: today's YT 20:00 guide picked a money payout angle ($37,500 NPC encounter); compare its 24 h read with Urus/BWE. No new test.
+  APPROVAL: no (hypothesis)
+
+- (2026-11-30 13:40, buffer) OBSERVATION: TT refresh 12:02 UTC Nov 30. Owner-posted "9 FREE cars" slideshow (card style, no series tag) = 72,957 views / 4,913 likes / 458 shares / 16.2 s avg @18.0 h (13,931 @5.1 h), 2nd-biggest slideshow ever after Platinum and already above Hurricane's 41,823 @101.8 h. Supercars card list 11,679 @70.5 h (views_72h). Neon explainers at ~2 days: BuckMe 7,370 @49.5 h, Dark Mysteries 5,462 @45.3 h. Side Missions neon (today, A/B) 4,134 @1.2 h = fastest neon start so far.
+  HYPOTHESIS: "FREE car + where to find" lists are the strongest TikTok slideshow topic we have (shares/views 0.63 % vs BuckMe 0.05 %); layout is secondary to topic.
+  EVIDENCE: 2 car-list slideshows (free cars, supercars) vs 2 neon explainers (BuckMe, mysteries); windows differ, card-vs-neon A/B mixes layout and topic -> hypothesis.
+  ACTION: free cars 72 h read Dec 2; next INTEL picks from the queue prefer car/money lists (a FREE cars Part 2 / "more free cars" list if verified sources exist). No new test.
+  APPROVAL: no (hypothesis)
