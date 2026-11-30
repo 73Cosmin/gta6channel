@@ -24,5 +24,14 @@
     "visual_by_agent": ["text not cut off, inside the safe zone", "watermark visible", "captions readable", "each cut matches its sentence", "no black/dark opening"],
     "owner_only": ["new layouts / new formats (send a 10-15 s preview first)"],
     "rule": "a FAIL from tools/qa_check.py blocks publishing; fix and rebuild"
+  },
+  "streamer_inbox_test": {
+    "_doc": "Owner test 2026-11-30: clips from the local clip chat (media/streamer_inbox/) are taken as delivered for 3 days.",
+    "from": "2026-11-30", "until": "2026-12-02",
+    "qa_fail_blocks": false,
+    "waived": ["qa_check FAIL (dark opening, length etc.) - reported, not blocking", "1 clip per creator per day", "off-topic / non-GTA moments the owner kept"],
+    "still_blocks": ["file won't play / no video stream", "creator in takedowns.md", "missing credit line", "agent judges a clip as 'geht gar nicht' (illegal, hateful, doxxing, sexual) -> rejected/ with reason"],
+    "notify": "every run's final message lists each streamer clip scheduled (slot, file, QA result) and each one rejected, under OWNER, so the owner can check it",
+    "after": "from 2026-12-03 the normal QA rule applies again unless the owner extends it; compare the clips' 24 h views with the other TikTok posts"
   }
 }

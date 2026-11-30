@@ -15,6 +15,9 @@ Changed:
 - Contradictions fixed: Instagram carousels allowed (30-day test); the slideshow cover is official artwork; the Neon cover counts as a branded cover; the guide config template uses src.mkv + footage_offset; the story clip has no arrow and its watermark is always on; the voice is Cosmin everywhere (Roman Voss and Nicholas are gone); X story tweets are no longer in the playbook.
 Not adopted (owner excluded "Punkt 7 Risiken"): removing the made-up hype-stats permission, a fan-page/not-affiliated line, a sound licence register, a source-permission gate before publishing.
 
+## 2026-11-30: Streamer-inbox test (3 days)
+- Owner: take what the local clip chat delivers, QA (dark start, length) not blocking until 2026-12-02; owner is told about every clip. `streamer_inbox_test` in config/quality_standards.json.
+
 ## 2026-11-29: Streamer inbox (owner: local clip chat → TikTok plan)
 - Two optional TikTok streamer-clip slots per day (times in config/publishing_schedule.json), TikTok max_per_day 4 → 6.
 - Hand-off folder media/streamer_inbox/ (ready / used / rejected) + tools/streamer_inbox.py (sidecar check, takedowns, qa_check). Playbook section "Streamer inbox".

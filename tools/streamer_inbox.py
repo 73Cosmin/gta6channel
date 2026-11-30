@@ -8,12 +8,19 @@
 
 Exit code 0 always for listing; the per-clip verdict is printed (READY / FIX / FAIL).
 """
-import glob, json, os, re, shutil, subprocess, sys
+import datetime, glob, json, os, re, shutil, subprocess, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 INBOX = os.path.join(ROOT, "media", "streamer_inbox")
 REQUIRED = ["creator", "creator_handle", "source_url"]
 BLOCKED = {"rewinside"}  # playbook: no rewinside clips
+
+
+def test_active():
+    """Owner's streamer-inbox test (config/quality_standards.json): QA FAIL is reported, not blocking."""
+    t = json.load(open(os.path.join(ROOT, "config", "quality_standards.json"))).get("streamer_inbox_test") or {}
+    today = datetime.date.today().isoformat()
+    return bool(t) and not t.get("qa_fail_blocks", True) and t.get("from", "9999") <= today <= t.get("until", "0000")
 
 
 def takedown_names():
@@ -58,7 +65,10 @@ def check(mp4, run_qa):
                            capture_output=True, text=True)
         qa = "PASS" if r.returncode == 0 else "FAIL"
         tail = (r.stdout + r.stderr).strip().splitlines()[-6:]
-        if qa == "FAIL":
+        if qa == "FAIL" and test_active():
+            print("    ~ qa_check FAIL waived (streamer_inbox_test): " + " | ".join(tail))
+            qa = "FAIL (waived)"
+        elif qa == "FAIL":
             issues.append("qa_check FAIL: " + " | ".join(tail))
         else:
             print("    qa: " + " | ".join(tail))
@@ -93,6 +103,8 @@ def main():
             sys.exit(__doc__)
         return move(a[1], a[2], a[3] if len(a) > 3 else None)
     run_qa = "--no-qa" not in a
+    if test_active():
+        print("streamer_inbox_test ACTIVE: QA failures are reported, not blocking; tell the owner about every clip")
     clips = sorted(glob.glob(os.path.join(INBOX, "ready", "*.mp4")))
     if not clips:
         print("STREAMER INBOX: empty (no clips in media/streamer_inbox/ready/)")
@@ -104,7 +116,7 @@ def main():
         rows.append((meta.get("priority", 9), os.path.basename(mp4), verdict, meta, issues))
         for i in issues:
             print(f"    ! {i}")
-        print(f"    => {verdict} (creator {meta.get('creator_handle', '?')}, priority {meta.get('priority', '-')})")
+        print(f"    => {verdict} (creator {meta.get('creator_handle', '?')}, priority {meta.get('priority', '-')}, qa {qa})")
     ready = [r for r in sorted(rows, key=lambda r: (r[0], r[1])) if r[2] == "READY"]
     print(f"STREAMER INBOX: {len(clips)} clip(s), {len(ready)} READY"
           + (": " + ", ".join(r[1] for r in ready) if ready else ""))
