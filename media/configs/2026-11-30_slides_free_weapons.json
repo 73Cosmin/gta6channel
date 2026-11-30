@@ -1,0 +1,212 @@
+{
+ "out_dir": "media/edits/2026-11-30_slides_free_weapons",
+ "tag": "LEONIDA INTEL #005",
+ "credit": "SOURCE: @KIMININO72 (X)",
+ "bg": [
+  "media/official/trailer2_landscape_clean.mp4",
+  152
+ ],
+ "cover": {
+  "art": "brand/artwork/Jason_Lucia_Lock_And_Load.jpg",
+  "art_y": 0.35,
+  "h1": [
+   "6 SECRET WEAPONS",
+   "YOU GET FOR FREE"
+  ],
+  "sub": "GTA 6 LEGENDARY GUN LOCATIONS",
+  "swipe": "SWIPE"
+ },
+ "items": [
+  {
+   "img": [
+    "media/raw/yt/x_kiminino72_2127289071/c1.png",
+    0,
+    0,
+    940,
+    410
+   ],
+   "color": "#F7C948",
+   "kicker": "WATSON BAY",
+   "title": "LA POLILLA NEGRA VF-G1",
+   "cards": [
+    [
+     "What:",
+     "Assault rifle.",
+     "eye"
+    ],
+    [
+     "Where:",
+     "Watson Bay. Robbery opportunity: the isolated house. It's in the case.",
+     "pin"
+    ],
+    [
+     "Cost:",
+     "Free - just walk up and grab it.",
+     "check"
+    ]
+   ]
+  },
+  {
+   "img": [
+    "media/raw/yt/x_kiminino72_2127289071/c2.png",
+    0,
+    0,
+    940,
+    410
+   ],
+   "color": "#6EC6F0",
+   "kicker": "VESPUCCI ISLAND",
+   "title": "KINGPIN HEATHEN",
+   "cards": [
+    [
+     "What:",
+     "Assault rifle.",
+     "eye"
+    ],
+    [
+     "Where:",
+     "Vespucci Island. On the garage wall.",
+     "pin"
+    ],
+    [
+     "Cost:",
+     "Free - just walk up and grab it.",
+     "check"
+    ]
+   ]
+  },
+  {
+   "img": [
+    "media/raw/yt/x_kiminino72_2127289071/c3.png",
+    0,
+    0,
+    940,
+    410
+   ],
+   "color": "#A6E36B",
+   "kicker": "TEQUESTA",
+   "title": "COCKROACH XTREME 556",
+   "cards": [
+    [
+     "What:",
+     "Assault rifle.",
+     "eye"
+    ],
+    [
+     "Where:",
+     "Tequesta. In the storage room.",
+     "pin"
+    ],
+    [
+     "Cost:",
+     "Free - just walk up and grab it.",
+     "check"
+    ]
+   ]
+  },
+  {
+   "img": [
+    "media/raw/yt/x_kiminino72_2127289071/c4.png",
+    0,
+    0,
+    940,
+    410
+   ],
+   "color": "#F0566A",
+   "kicker": "BALSERO",
+   "title": "BLACK EAGLE IMPORT M306 TMR",
+   "cards": [
+    [
+     "What:",
+     "Rifle.",
+     "eye"
+    ],
+    [
+     "Where:",
+     "Balsero. In the warehouse case.",
+     "pin"
+    ],
+    [
+     "Cost:",
+     "Free - just walk up and grab it.",
+     "check"
+    ]
+   ]
+  },
+  {
+   "img": [
+    "media/raw/yt/x_kiminino72_2127289071/c5.png",
+    0,
+    0,
+    940,
+    410
+   ],
+   "color": "#B48CF5",
+   "kicker": "BALSERO",
+   "title": "BLACK EAGLE KALINGA .50",
+   "cards": [
+    [
+     "What:",
+     "Pistol.",
+     "eye"
+    ],
+    [
+     "Where:",
+     "Balsero. Inside the office safe.",
+     "pin"
+    ],
+    [
+     "Cost:",
+     "Free - just walk up and grab it.",
+     "check"
+    ]
+   ]
+  },
+  {
+   "img": [
+    "media/raw/yt/x_kiminino72_2127289071/c6.png",
+    0,
+    0,
+    940,
+    410
+   ],
+   "color": "#F06EB4",
+   "kicker": "BALSERO",
+   "title": "CONSPIRACIST TYPE 9",
+   "cards": [
+    [
+     "What:",
+     "SMG.",
+     "eye"
+    ],
+    [
+     "Where:",
+     "Balsero. On the workshop bench.",
+     "pin"
+    ],
+    [
+     "Cost:",
+     "Free - just walk up and grab it.",
+     "check"
+    ]
+   ]
+  }
+ ],
+ "end": {
+  "h1": [
+   "WHICH ONE",
+   "ARE YOU GRABBING?"
+  ],
+  "sub": "3 of them are in Balsero. Only 1% found all 6.",
+  "cta": "FOLLOW FOR EVERY HIDDEN LOCATION"
+ },
+ "follow_slide": {
+  "after": 2,
+  "h1": [
+   "FOLLOW",
+   "LEONIDA INTEL"
+  ],
+  "sub": "Follow for every hidden location in Leonida",
+  "cta": "KEEP SWIPING"
+ }
+}
