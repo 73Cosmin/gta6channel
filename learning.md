@@ -414,3 +414,13 @@ APPROVAL: owner informed 2026-11-30.
   EVIDENCE: 2 car-list slideshows (free cars, supercars) vs 2 neon explainers (BuckMe, mysteries); windows differ, card-vs-neon A/B mixes layout and topic -> hypothesis.
   ACTION: free cars 72 h read Dec 2; next INTEL picks from the queue prefer car/money lists (a FREE cars Part 2 / "more free cars" list if verified sources exist). No new test.
   APPROVAL: no (hypothesis)
+
+## 2026-11-30 - TikTok "unoriginal" restriction on a streamer clip
+OBSERVATION: NickEh30 fire-circle (stacked Twitch facecam + gameplay, word captions, 36.6 s, posted 16:30) was marked "Visibility restricted:
+Unoriginal, low-quality" within 20 min (no For You). TikTok: "copied from other sources without new, creative edits".
+HYPOTHESIS: raw stream cuts of a big streamer get fingerprinted as duplicates (his clip channels post the same moments); captions alone do not count as
+transformation. Repeated flags can lower account-level reach.
+EVIDENCE: 1 flagged post (first flag on the account per log). Not a rule yet.
+ACTION: the 2 other same-stream clips (20:00, 22:00) moved to drafts. Streamer clips need visible own work before posting: own hook title box,
+@ne0nleonida watermark, zoom/replay of the key moment, reframed layout (not the 1:1 stream layout). Owner decides whether the inbox test continues.
+APPROVAL: pending owner.
