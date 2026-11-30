@@ -1,0 +1,25 @@
+{
+ "out_dir": "media/edits/2026-11-30_slides_outfits_masks",
+ "tag": "LEONIDA INTEL #006",
+ "credit": "SOURCE: @HALT_ADDICTED (X)",
+ "save": "SAVE THIS GUIDE",
+ "slides": [
+  {"cover": true, "img": "brand/artwork/Jason_and_Lucia_Beach.jpg", "crop_x": 0.5,
+   "h1": "SECRET OUTFITS", "h2": "+ RARE MASKS",
+   "sub": "GTA 6: Lucia's best looks, skull masks + balaclavas and exactly which store has them.",
+   "swipe": "SWIPE FOR THE LOOKS →"},
+  {"bleed": true, "img": "media/raw/yt/x_halt_addicted_2127462305/p2.jpg", "step": "01 · VICE BEACH", "head": "SWIMWEAR + SUN HATS", "body": "Clothing store in Vice Beach (pin on the map, top left)."},
+  {"bleed": true, "img": "media/raw/yt/x_halt_addicted_2127462305/p3.jpg", "step": "02 · DECOR DISTRICT", "head": "BODYSUITS + LACE", "body": "Clothing store in the Decor District."},
+  {"end": true, "img": "brand/artwork/Jason_and_Lucia_Motel.jpg", "h1": "FOLLOW FOR", "h2": "EVERY SECRET",
+   "sub": "Follow for every hidden location in Leonida.", "swipe": "KEEP SWIPING →"},
+  {"bleed": true, "img": "media/raw/yt/x_halt_addicted_2127462305/p5.jpg", "step": "03 · DECOR DISTRICT (NORTH)", "head": "HOT PINK SETS", "body": "Second store in the Decor District, next to Stockyard."},
+  {"bleed": true, "img": "media/raw/yt/x_halt_addicted_2127462305/p6.jpg", "step": "04 · OCEAN BEACH", "head": "FLARES + CROP TOPS", "body": "Clothing store in Ocean Beach."},
+  {"bleed": true, "img": "media/raw/yt/x_halt_addicted_2127462305/p8.jpg", "step": "05 · STOCKYARD", "head": "LEOPARD + BUCKET HATS", "body": "Clothing store in Stockyard."},
+  {"bleed": true, "img": "media/raw/yt/x_halt_addicted_2127462305/p9.jpg", "step": "06 · HAMLET", "head": "PINK STREETWEAR", "body": "Clothing store in Hamlet, South Vice Dale County."},
+  {"bleed": true, "img": "media/raw/yt/x_halt_addicted_2127462305/p11.jpg", "step": "07 · ALINE'S THRIFT STORE", "head": "SKULL BALACLAVAS", "body": "Vice Dale County - Lucia's smiley, skull + more balaclavas."},
+  {"bleed": true, "img": "media/raw/yt/x_halt_addicted_2127462305/p14.jpg", "step": "08 · BARGAIN WORLD", "head": "HOCKEY MASKS", "body": "Kelly County - starred + cracked hockey masks for Jason."},
+  {"bleed": true, "img": "media/raw/yt/x_halt_addicted_2127462305/p17.jpg", "crop_y": 0.35, "step": "09 · BONUS · HOSPITAL", "head": "FREE MEDICAL MASK", "body": "Hospital locker room - press the 'Mask' prompt."},
+  {"end": true, "img": "brand/artwork/Jason_and_Lucia_01.jpg", "h1": "WHICH LOOK", "h2": "IS YOUR FAVOURITE?",
+   "sub": "Drop the number. Only 1% found the hospital mask."}
+ ]
+}

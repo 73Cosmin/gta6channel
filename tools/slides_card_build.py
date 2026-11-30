@@ -53,6 +53,21 @@ for i, sl in enumerate(C["slides"], C.get("start", 1)):
         for ln in wrap(d, sl["sub"], f7(40), R - L): d.text((L, y), ln, font=f7(40), fill=WHITE, anchor="lt"); y += 52
         if sl.get("swipe"): d.text((L, y + 30), sl["swipe"], font=f8(32), fill=TEAL, anchor="lt")
         footer(d); slide_mark(im, W // 2, 1288); im.save(f"{out}/{i:02d}.jpg", quality=97, subsampling=0); print(i); continue
+    if sl.get("bleed"):  # owner 2026-11-30: outfits must be clearly visible -> image fills the whole slide, text only in a bottom band
+        s = max(W / src.width, H / src.height); im = src.resize((round(src.width * s) + 1, round(src.height * s) + 1), Image.LANCZOS)
+        x = (im.width - W) // 2; y = int((im.height - H) * sl.get("crop_y", 0.0)); im = im.crop((x, y, x + W, y + H))
+        sh = Image.new("RGB", (W, H), BG); m = Image.new("L", (W, H), 0); dm = ImageDraw.Draw(m)
+        for yy in range(0, 150): dm.line((0, yy, W, yy), fill=int(150 * (1 - yy / 150)))          # soft top shade for the pill
+        y0 = H - sl.get("band", 300)
+        for yy in range(y0 - 120, H): dm.line((0, yy, W, yy), fill=min(235, int(235 * (yy - y0 + 120) / 160)))
+        im = Image.composite(sh, im, m); d = ImageDraw.Draw(im); pill(d, i)
+        y = y0 + 4
+        d.text((L, y), sl["step"], font=f8(40), fill=TEAL, anchor="lt"); y += 56
+        hf = f8(64)
+        while d.textlength(sl["head"], font=hf) > R - L: hf = f8(hf.size - 4)
+        d.text((L, y), sl["head"], font=hf, fill=WHITE, anchor="lt"); y += hf.size + 14
+        for ln in wrap(d, sl["body"], f7(32), R - L)[:1]: d.text((L, y), ln, font=f7(32), fill=WHITE, anchor="lt"); y += 42
+        footer(d); slide_mark(im, W // 2, 1288); im.save(f"{out}/{i:02d}.jpg", quality=97, subsampling=0); print(i); continue
     if sl.get("full"):  # whole screenshot/map on a card (owner 2026-11-23: map slideshow), fit into y 132-1240
         im = Image.new("RGB", (W, H), BG); d = ImageDraw.Draw(im); pill(d, i)
         bh = 1240 - 132; s = min((R - L) / src.width, bh / src.height); w, h = int(src.width * s), int(src.height * s)

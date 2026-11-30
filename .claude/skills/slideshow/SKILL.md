@@ -36,6 +36,9 @@ Collectibles 5.7K, "10 hidden controls" 3.6K. Reference account @gta6clips114 ('
    Rockstar artworks in `brand/artwork/` (portrait 1215x2160, from rockstargames.com/VI/downloads): card builder cover `"img"`,
    neon builder cover `"art"` + `"art_y"`. Pick a mood that fits (Robbery = masked/dark topics, Lock_And_Load/Rooftop = weapons,
    Beach/01 = cars/lifestyle, Official_Cover_Art = big lists, postcards = locations). Gameplay frames stay on the BODY slides.
+6c. **OUTFITS / LOOKS MUST BE FULLY VISIBLE (owner 2026-11-30: 'beim letzten Outfit video hat man die nicht gut gesehen')**: never squeeze
+   outfits into the NEON 940x410 box (Nov 29 Lucia outfits showed only heads). Use card builder `"bleed": true` slides (image fills
+   the whole slide, step/head/1 body line in a bottom band; `crop_y` for tall sources). Example: media/configs/2026-11-30_slides_outfits_masks.json.
 6. Bright, clean images only: real in-game frames, no dark/blurry stream shots, no facecam/HUD junk where avoidable.
    Never an AI-looking cover (one did 543 views vs 10.1K for the same slides with a real image = 18x).
 

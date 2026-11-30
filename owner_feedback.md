@@ -37,3 +37,10 @@ ACTION: streamer_inbox_test in config/quality_standards.json (2026-11-30..12-02)
 SCOPE: streamer inbox clips only, 3 days
 APPROVED: YES
 APPLIED: 2026-11-30 (see history/changelog.md)
+
+DATE: 2026-11-30
+FEEDBACK: "achte darauf dass die Outfits gut sichtbar sind, beim letzten Outfit video hat man die nicht gut gesehen" (Nov 29 Lucia outfits slideshow: outfits cropped into a short 940x410 NEON box, only heads/shoulders visible)
+ACTION: slides_card_build.py new slide type "bleed" (image fills the whole 1080x1350 slide, text only in a bottom band); slideshow skill rule: outfits/hairstyles/characters (anything where the whole look matters) = full-bleed slides, never wide cropped boxes
+SCOPE: slideshows showing outfits/looks
+APPROVED: YES
+APPLIED: 2026-11-30 (see history/changelog.md)
