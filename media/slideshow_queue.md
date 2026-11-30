@@ -6,8 +6,8 @@ dueAt <day>T..+01:00), then strikes it here. Never 2+ days ahead. Fresher owner 
 ## Series numbering (strategy v7, 2026-11-29)
 Every new slideshow = the next number of its series; record it in knowledge/leonida_db.csv. Drafts below that were built before v7
 carry no series tag - post them as they are (owner: keep as built) and count them from the next new build on.
-- LEONIDA FILES (easter eggs, mysteries, hidden details): next = FILE #001
-- LEONIDA INTEL (locations, cars, weapons, money, how-tos): next = INTEL #001
+- LEONIDA FILES (easter eggs, mysteries, hidden details): next = FILE #002 (#001 = 5 unsolved mysteries, built Nov 30)
+- LEONIDA INTEL (locations, cars, weapons, money, how-tos): next = INTEL #002 (#001 = Chapter 4 missables, Nov 30)
 
 Posted manually by owner Nov 28 ~19:15: Grotti Cheetah (Buffer draft 6b0b1f3f... stays unused)
 Scheduled Nov 29: 11:30 BuckMe (6b0b274d...), 14:30 Dark Mysteries (6b0b1607...), 18:30 Lucia outfits (6b0b2754...)
@@ -15,8 +15,8 @@ Scheduled Nov 29: 11:30 BuckMe (6b0b274d...), 14:30 Dark Mysteries (6b0b1607...)
 
 ## A/B TEST card vs neon layout (owner 2026-11-30 00:00: "die nächsten 3 Tage ... a/b test") - Nov 30, Dec 1, Dec 2
 Same slots, alternate the layout; judge each post at 24 h (views, saves, shares, follows); scoreboard test_name = ab_card / ab_neon.
-- Nov 30: 11:30 Side Missions [NEON] (6b0b1f7f...), 14:30 Collectible Cards [CARD] (media/edits/2026-11-30_slides_cards_card), 18:30 Easter Eggs Part 1 [NEON] (6b0b275c...)
-- Dec 1: 11:30 Tallaloko knife [CARD] (media/edits/2026-11-30_slides_tallaloko_knife_card, create post), 14:30 Lucia's gun [NEON] (6b0b26a8...), 18:30 NEW slideshow [CARD]
+- Nov 30: 11:30 Side Missions [NEON] (6b0b1f7f...), 14:30 Collectible Cards [CARD] (media/edits/2026-11-30_slides_cards_card), ~~18:30 Easter Eggs Part 1 [NEON] (6b0b275c...)~~ -> back to draft (fresh owner request); 18:30 = Chapter 4 missables [NEON] INTEL #001 (media/edits/2026-11-30_slides_chapter4_missables)
+- Dec 1: 11:30 Tallaloko knife [CARD] (media/edits/2026-11-30_slides_tallaloko_knife_card, create post), 14:30 Lucia's gun [NEON] (6b0b26a8...), 18:30 FILES #001 '5 mysteries nobody has solved' [CARD] (Buffer DRAFT 6b0d92d26b7f3b043ac88e58, media/edits/2026-11-30_slides_mysteries_card; schedule in the Dec 1 morning run)
 - Dec 2: 11:30 NEW [NEON], 14:30 NEW [CARD], 18:30 NEW [NEON]
 Unused variants (don't post): cards NEON draft 6b0b1f79..., knife NEON draft 6b0b2758..., lucia gun CARD build.
 After Dec 2 (judge Dec 3 evening): write the result in learning.md, keep the winning layout as default in the slideshow skill.
@@ -29,5 +29,5 @@ Order (strongest reference first):
 5. 480 collectible cards (ref halt_addicted 51K / 1.2K bookmarks) - 6b0b1f791a50ad40505a4919 - media/edits/2026-11-29_slides_cards
 6. $67,200 secret room + Tallaloko Knife (ref GTA6NewsHub) - 6b0b27581a50ad40505dba7b - media/edits/2026-11-29_slides_tallaloko_knife
 7. Lucia's gun on the rooftop (SPOILER, ref kiminino72) - 6b0b26a864285fb3372d186a - media/edits/2026-11-29_slides_lucia_gun
-8. 8 insane Easter eggs (ref AdnaanJnr) - 6b0b275c1a50ad40505dc090 - media/edits/2026-11-29_slides_easter_eggs
+8. 8 insane Easter eggs (ref AdnaanJnr; back to DRAFT Nov 30, next open NEON slot) - 6b0b275c1a50ad40505dc090 - media/edits/2026-11-29_slides_easter_eggs
 Free cars v4 (older) - 6b08acbc82b7c4bc1654ed99 - only if nothing else is left.

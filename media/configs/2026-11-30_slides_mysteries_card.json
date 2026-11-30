@@ -1,0 +1,26 @@
+{
+ "out_dir": "media/edits/2026-11-30_slides_mysteries_card",
+ "tag": "LEONIDA FILES #001",
+ "credit": "SOURCE: @KIMININO72 (X)",
+ "save": "SAVE THIS LIST",
+ "slides": [
+  {"cover": true, "img": "brand/artwork/Jason_and_Lucia_Robbery.jpg", "crop_x": 0.5,
+   "h1": "GTA 6 MYSTERIES", "h2": "NOBODY HAS SOLVED",
+   "sub": "A werewolf, a mineshaft nest, a psychic who sees YOU + 2 more.",
+   "swipe": "SWIPE IF YOU DARE →"},
+  {"img": "media/raw/yt/x_kiminino72_2127073909/b1.png", "step": "01 · MOUNT KALAGA", "head": "A WEREWOLF IN LEONIDA?",
+   "body": "Where: A poster in a firewatch tower. What: A power company's nuclear work may have created 'a hybrid species. A Wolfman!' Nobody has found him yet."},
+  {"img": "media/raw/yt/x_kiminino72_2127073909/b2.png", "step": "02 · MACALISTER GOLD MINE", "head": "THE MINESHAFT NEST",
+   "body": "Where: A ledge deep above the shaft. What: Bones, a skull, straw bedding and a dozen pineapples. The ladder up is broken. Something lives up there."},
+  {"end": true, "img": "brand/artwork/Jason_and_Lucia_Motel.jpg", "h1": "FOLLOW", "h2": "THE FILES",
+   "sub": "We're documenting every GTA 6 secret.", "swipe": "KEEP SWIPING →"},
+  {"img": "media/raw/yt/x_kiminino72_2127073909/b3.png", "step": "03 · LAKE BONNER", "head": "THE KAREN NEXT DOOR",
+   "body": "What: Four neighbours broke the homeowners' association rules. All four ended up dead, a message painted on the wall. Follow the notes to the woman who did it."},
+  {"img": "media/raw/yt/x_kiminino72_2127073909/b4.png", "step": "04 · GRAYSON", "head": "THE PSYCHIC WHO SEES YOU",
+   "body": "Who: Scarlet Sun reads auras at a roadside stand. Visit twice: she texts 'Over your shoulder!! Eyes!! You're not real!' She means you, holding the controller."},
+  {"img": "media/raw/yt/x_kiminino72_2127073909/b5.png", "step": "05 · NEAR MOREAU", "head": "THE CONSPIRACY RV",
+   "body": "What: An RV covered in 'I see you' warnings. Scan its QR code with your real phone: it opens a page on Rockstar's own website, seized by the FIB."},
+  {"end": true, "img": "brand/artwork/Jason_and_Lucia_02.jpg", "h1": "WHICH ONE", "h2": "CREEPED YOU OUT?",
+   "sub": "Only 1% found all 5. Follow the Files for more."}
+ ]
+}
