@@ -1,0 +1,28 @@
+{
+ "out_dir": "media/edits/2026-11-30_slides_side_jobs_rewards",
+ "tag": "LEONIDA INTEL #004",
+ "credit": "SOURCE: @KIMININO72 (X) / POWERPYX",
+ "bg": ["media/official/trailer2_landscape_clean.mp4", 152],
+ "cover": {"art": "brand/artwork/Jason_and_Lucia_Motel.jpg", "art_y": 0.35,
+  "h1": ["3 SIDE JOBS", "WITH PERMANENT REWARDS"], "sub": "A FREE RIFLE, $12K + A PERMANENT BOOST IN GTA 6", "swipe": "SWIPE"},
+ "items": [
+  {"img": ["media/raw/yt/x_kiminino72_2127137078/c2.png", 0, 0, 940, 410], "color": "#5EE6C8", "kicker": "CAL · CHAPTER 1", "title": "FISH FOR FOCUS",
+   "cards": [["Job:", "Catch a stoplight parrotfish over 2 lbs.", "check"],
+             ["Reward:", "A PERMANENT focus boost + a trophy.", "eye"],
+             ["Where:", "Gambit Bay. Jason only.", "pin"]]},
+  {"img": ["media/raw/yt/x_kiminino72_2127137078/c3.png", 0, 0, 940, 410], "color": "#F7924A", "kicker": "BRET · CHAPTER 2", "title": "UNLOCK HUNTING",
+   "cards": [["Where:", "Meet Bret near Mount Kalaga. Jason only.", "pin"],
+             ["Job:", "One clean shot on a deer.", "check"],
+             ["Reward:", "$500 + the Killtelligence SM-69 rifle. 15 target decks lead to the Fair Game trophy.", "eye"]]},
+  {"img": ["media/raw/yt/x_kiminino72_2127137078/c4.png", 0, 0, 940, 410], "color": "#F7C948", "kicker": "BILLY · CHAPTER 2-3", "title": "THE $12K JOB",
+   "cards": [["Who:", "Billy, the dirt racer from the mud club. Either character can play.", "pin"],
+             ["Reward:", "$12K for Mall Rats - one of the biggest single side-mission payouts.", "check"],
+             ["Bonus:", "5 jobs - the last one unlocks a trophy.", "eye"]]},
+  {"img": ["media/raw/yt/x_kiminino72_2127137078/c1.png", 0, 0, 1179, 680], "color": "#F06EB4", "kicker": "HOW TO FIND THEM", "title": "READ THE MAP",
+   "cards": [["Pins:", "Side missions show as portrait pins with initials, like BD or BV.", "pin"],
+             ["J or L:", "A J badge = Jason only. Switch if it won't start. Some jobs only run at night.", "warn"],
+             ["Trophy:", "Finish 8 stranger strands for Strangers & Freaks.", "check"]]}
+ ],
+ "end": {"h1": ["BEST SIDE", "MISSION SO FAR?"], "sub": "Fishing, hunting or Billy's crew - drop your pick", "cta": "FOLLOW FOR EVERY HIDDEN LOCATION"},
+ "follow_slide": {"after": 2, "h1": ["FOLLOW", "LEONIDA INTEL"], "sub": "Follow for every hidden location in Leonida", "cta": "KEEP SWIPING"}
+}
