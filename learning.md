@@ -385,3 +385,15 @@ Older entries may name slots, voices or formats that are no longer current - the
   ACTION: keep to experiments.csv (TT-SERIES-001, TT-COVER-003 running). PROPOSAL for owner (not applied): consider a 07:00 slideshow slot as the main slideshow start (all 3 top slideshows started 07:00-07:21); this is a schedule change and needs an approved owner_feedback block.
   APPROVAL: no (hypothesis / proposal)
 - 2026-11-30 OWNER: hybrid (card cover + neon body) rejected ('gefällt mir nicht'). Running a 3-day A/B test card vs neon (plan in media/slideshow_queue.md). Early read Nov 29: BuckMe neon 7.0K @12h, Mysteries neon 4.4K @8h, Cheetah neon 2.1K @28h vs card Supercars 9.8K @16h, Collectibles 3.9K @11.5h.
+
+## 2026-11-30 - TikTok slideshow read (owner screenshots, 14:35)
+OBSERVATION: 9 FREE CARS (card cover + every car = gameplay frame + MAP 'HEAD HERE', 11 slides) = 87.5K views in ~20 h, still rising
+(peak ~10K/h at h18), save rate 7.5%, like 7.0%, shares 576, +43 followers. NEON posts: Side Missions 8.2K at 3 h (save 3.6%),
+Darkest Mysteries 5.6K at 23 h (save 3.2%, +7), BuckMe 7.4K at 28 h (save 0.6%, +1, dead after 6 h). Photos viewed ~50% of the deck on ALL
+of them (3.4-5.5 slides) -> layout does not change swipe depth; slide 4 follow slide is seen by about half.
+HYPOTHESIS: the push comes from SAVES, and saves come from usable LOCATION utility (real screenshot + map = 'I will need this in-game'),
+not from the layout skin. Text explainers (BuckMe) get no saves and die. Lore/mysteries spike then stop.
+EVIDENCE: 1 strong post + 3 comparisons, different ages (20/3/23/28 h) -> not a rule yet.
+ACTION: A/B test (neon vs card) keeps running as the owner asked, but the NEW slots (Dec 1 18:30, Dec 2) get LOCATION topics with real
+gameplay frame + map per item; Free Cars Part 2 has priority while Part 1 is still climbing.
+APPROVAL: owner informed 2026-11-30.
