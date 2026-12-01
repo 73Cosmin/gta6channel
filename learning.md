@@ -447,3 +447,10 @@ APPROVAL: none needed (inside the running IG 30-day test).
   EVIDENCE: money/quest group 3 mechanics, burned man, money glitch (and serial killer 18.6K) vs car group Urus, BWE, Emerus mirror (1.5-1.7K); topics differ, n small.
   ACTION: prefer money / secret-quest chapters for the next YT 07:00 guide; compare burned man at 24 h (next run).
   APPROVAL: no (hypothesis).
+
+## 2026-12-01 13:34 run - TikTok slideshow reads (Buffer refresh 11:04 UTC)
+- (2026-12-01 13:34, buffer) OBSERVATION: owner-posted "7 side missions you shouldn't skip" (NEON, 9 slides) 139,148 TT views @24.3 h (views_24h; 7,946 likes, 352 shares, 92 comments, avg 20.8 s). Free cars (pre-v7) 492,243 @41.1 h. Same-age-ish smaller ones: hidden settings INTEL #007 5,297 @14.0 h, Chapter 4 INTEL #001 1,934 @17.5 h, darkest mysteries 6,773 @44.4 h, BuckMe 8,013 @48.5 h, supercars 12,576 @93.5 h.
+  HYPOTHESIS: "you're missing out" lists of rewards/content the viewer can still go and get (free cars, side missions) break out; explainers/settings/mysteries stay at 2-13K. Spoiler-heavy "before Chapter 4" lists reach fewer people than spoiler-light lists.
+  EVIDENCE: 2 breakouts vs 5 mid posts, all neon/owner-posted with sound; topics differ, windows differ (no verdict before 72 h for slideshows).
+  ACTION: when picking queue drafts for the next open FILES/INTEL slot, prefer "free / don't miss / get it now" reward lists; re-read side missions + settings at 72 h.
+  APPROVAL: no (hypothesis).
