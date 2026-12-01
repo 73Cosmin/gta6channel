@@ -433,3 +433,10 @@ HYPOTHESIS: the account's audience graph is GTA 6 guide/location savers; streame
 EVIDENCE: ~20 posts over 12 days, consistent. Strong enough to propose a change, owner decides.
 ACTION: proposed to owner: no more streamer clips on the main account after the inbox test; a separate clip account instead.
 APPROVAL: pending owner.
+
+## 2026-12-01 05:34 run - Instagram 72 h reads + Chapter 4 INTEL #001 early read
+OBSERVATION: IG refresh 23:37 UTC Nov 30: serial killer Reel 595 views @89.6 h (504 @24 h, +18 % late, 36 saves); crab/machine-gun 147 @86.6 h, Porsche 167 @86.6 h, 3 mechanics 132 @28.6 h (flat since 4.6 h), Urus 131 @4.6 h with avg watch 4.5 s (3 saves). Owner-posted Chapter 4 missables slideshow (INTEL #001, NEON) 1,618 TT views @10.6 h, 16.6 s avg.
+HYPOTHESIS: IG Reels plateau at ~130-170 within 5 h unless the topic is a secret QUEST (serial killer keeps growing via saves); car-location Reels don't travel on IG.
+EVIDENCE: 6 IG Reels, 1 outlier; n is small, no rule.
+ACTION: keep IG Reel slot for secret quests / high-save guides when one is available; today's 20:00 IG = Black Widow Emerus (car) because no unused quest guide exists - compare at 24 h.
+APPROVAL: none needed (inside the running IG 30-day test).
