@@ -454,3 +454,10 @@ APPROVAL: none needed (inside the running IG 30-day test).
   EVIDENCE: 2 breakouts vs 5 mid posts, all neon/owner-posted with sound; topics differ, windows differ (no verdict before 72 h for slideshows).
   ACTION: when picking queue drafts for the next open FILES/INTEL slot, prefer "free / don't miss / get it now" reward lists; re-read side missions + settings at 72 h.
   APPROVAL: no (hypothesis).
+
+## 2026-12-01 evening review - first 72 h slideshow reads + breakout growth (Buffer TT refresh 19:46 UTC)
+- (2026-12-01 21:50, buffer) OBSERVATION: 72 h window: Grotti Cheetah (neon, official-artwork cover, 6 slides) 2,813 TT views @72.5 h, avg 7.4 s, 3 shares = best of today's window; Bonnie & Clyde (card style, gameplay cover, 10 slides) 2,242 @75.5 h, avg 17.2 s, 6 shares = weakest. Outside windows: free cars 593,094 @49.8 h (4,426 shares, +20 % in 8.7 h), side missions 143,562 @33.0 h (+3 % since 24 h = flattening), hidden settings INTEL #007 6,506 @22.7 h, today's outfits #006 7,798 @7.9 h (fastest start of the day), weapons #005 1,072 @5.8 h, mysteries FILES #001 516 @2.0 h.
+  HYPOTHESIS: a 2-3K floor is normal for single-item "how to get X" slideshows; the cover type changes little at that level (artwork +25 % views but less than half the watch time). Breakouts come from multi-item "free / don't miss" lists, not from the cover.
+  EVIDENCE: 1 artwork vs 1 gameplay cover at 72 h (TT-COVER-003, 1/6 per group, different topics); 2 list breakouts (free cars, side missions) vs ~8 single-topic posts at 1-13K. Hypothesis only.
+  ACTION: keep TT-COVER-003 and TT-SERIES-001 running (BuckMe / Dark Mysteries / Lucia 72 h reads Dec 2; series variant 5/6); free cars 72 h read Dec 2 ~19:00 Vienna; outfits #006 is the one to watch at 72 h (Dec 4).
+  APPROVAL: no (hypothesis).
