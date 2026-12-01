@@ -32,3 +32,4 @@ Not adopted (owner excluded "Punkt 7 Risiken"): removing the made-up hype-stats 
 - 11-27: v4 (TikTok max 4), YouTube = every own video, X story tweets off, quality rule (max resolution), story clip (rejected).
 - 11-28: v5 (no guide videos on TikTok, guides → YT), 2-3 slideshow reminders a day, official artwork covers, watermark, own voice clone Cosmin, glitches allowed, v6 (series, one identity, easter eggs/locations, search, comment bait, 22:00 slot), made-up hype stats allowed in hooks.
 - 11-30: owner: outfits must be fully visible -> card builder 'bleed' slide type + slideshow skill rule 6c (owner_feedback.md).
+- 12-01: owner relayed free-cars comments: location slides need city names + readable, equal-effort maps -> slideshow skill rule 6d (owner_feedback.md).

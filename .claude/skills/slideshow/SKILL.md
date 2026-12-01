@@ -39,6 +39,16 @@ Collectibles 5.7K, "10 hidden controls" 3.6K. Reference account @gta6clips114 ('
 6c. **OUTFITS / LOOKS MUST BE FULLY VISIBLE (owner 2026-11-30: 'beim letzten Outfit video hat man die nicht gut gesehen')**: never squeeze
    outfits into the NEON 940x410 box (Nov 29 Lucia outfits showed only heads). Use card builder `"bleed": true` slides (image fills
    the whole slide, step/head/1 body line in a bottom band; `crop_y` for tall sources). Example: media/configs/2026-11-30_slides_outfits_masks.json.
+6d. **LOCATION SLIDES MUST ACTUALLY SHOW THE WAY (owner 2026-12-01, TikTok comments on '9 FREE CARS', 569K views / 195 comments)**:
+   viewers complained: "Wish there was better pics of locations", "You don't describe what cities they're in. You just say location.
+   I can't just tell from the highway", "The one truck I'm interested in you put zero effort on the map", and (42 likes, sarcastic)
+   "'Head here' and you zoomed in as much as humanly possible. Thanks!". Rules for every list-with-locations slideshow:
+   (1) Name the CITY / area in text on every location slide ('LEONIDA KEYS - near the airport'), not only 'HEAD HERE' or a road;
+   (2) the map crop must show context: zoomed OUT enough that coast, city name and main roads are readable, waypoint clearly marked,
+   never zoomed in on a blank patch of road; if needed add a second, wider map frame or a small legend line ('~2 min south of X');
+   (3) EVERY item gets the same map effort - no item with a weak/missing map (check the item people care most about, e.g. the truck);
+   (4) if no clean map frame exists for an item, find one (other source video/chapter) or drop the item - never a placeholder.
+   QA check for location slideshows: read each map slide cold - could a stranger find the spot from the slide alone?
 6. Bright, clean images only: real in-game frames, no dark/blurry stream shots, no facecam/HUD junk where avoidable.
    Never an AI-looking cover (one did 543 views vs 10.1K for the same slides with a real image = 18x).
 

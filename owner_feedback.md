@@ -44,3 +44,11 @@ ACTION: slides_card_build.py new slide type "bleed" (image fills the whole 1080x
 SCOPE: slideshows showing outfits/looks
 APPROVED: YES
 APPLIED: 2026-11-30 (see history/changelog.md)
+
+DATE: 2026-12-01
+CONTENT: TikTok slideshow '9 FREE CARS' (569K views, 195 comments, 49K likes) - owner relayed viewer comments (screenshot)
+FEEDBACK: viewers: "Wish there was better pics of locations smh" / "You don't describe what cities they're in. You just say location. I can't just tell from the highway." / "The one truck I'm interested in you put zero effort on the map lol" / "'Head here' and you zoomed in as much as humanly possible. Thanks!" (42 likes; owner replied)
+ACTION: slideshow skill rule 6d: city/area named in text on every location slide, map crops zoomed out with readable context, same map effort for every item, no weak/missing map
+SCOPE: all slideshows with locations (cars, collectibles, secrets)
+APPROVED: YES (owner asked to pass it to the slideshow agent)
+APPLIED: 2026-12-01 (see history/changelog.md)
