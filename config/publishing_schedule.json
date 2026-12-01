@@ -99,7 +99,17 @@
           "note": "only with a distinct topic and full quality"
         }
       ],
-      "also": "AFTER DARK edits of OWN footage go to YT at the same time as on TikTok (counts toward max_per_day)"
+      "also": "AFTER DARK edits of OWN footage go to YT at the same time as on TikTok (counts toward max_per_day)",
+      "slideshow_test": {
+        "_doc": "OWNER TEST 2026-12-01 .. 2026-12-03: TikTok slideshows are ALSO posted by the owner by hand in the YouTube app (Buffer cannot take images on YouTube, not even as reminders) at the same time as the TikTok slot. Max_per_day is lifted to 5 for these 3 days. Judge at 72 h; after Dec 3 the normal limit applies again.",
+        "dates": [
+          "2026-12-01",
+          "2026-12-02",
+          "2026-12-03"
+        ],
+        "max_per_day_during_test": 5,
+        "scheduling": "manual by owner (no Buffer post)"
+      }
     },
     "instagram": {
       "max_per_day": 1,
