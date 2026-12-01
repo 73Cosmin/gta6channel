@@ -440,3 +440,10 @@ HYPOTHESIS: IG Reels plateau at ~130-170 within 5 h unless the topic is a secret
 EVIDENCE: 6 IG Reels, 1 outlier; n is small, no rule.
 ACTION: keep IG Reel slot for secret quests / high-save guides when one is available; today's 20:00 IG = Black Widow Emerus (car) because no unused quest guide exists - compare at 24 h.
 APPROVAL: none needed (inside the running IG 30-day test).
+
+## 2026-12-01 08:34 run - YouTube guide reads (Buffer refresh 06:57 UTC)
+- (2026-12-01 08:34, buffer) OBSERVATION: $37.5K burned-man NPC payout guide 1,245 YT views @11.9 h (38 likes, 2 comments) vs Black Widow Emerus car guide 853 @25.0 h (11 likes). Older YT: 3 mechanics 15,221 @61.9 h, money glitch 2,113 @66.5 h, crab VF5 1,791 @70 h, hell health 1,358 @73 h, Urus 1,487 @48.9 h; owner Short yAqBu5TtSP4 2,651 @36.4 h.
+  HYPOTHESIS: on YouTube, money / secret-encounter guides beat "free car sitting somewhere" guides (car guides cluster at 850-1,700).
+  EVIDENCE: money/quest group 3 mechanics, burned man, money glitch (and serial killer 18.6K) vs car group Urus, BWE, Emerus mirror (1.5-1.7K); topics differ, n small.
+  ACTION: prefer money / secret-quest chapters for the next YT 07:00 guide; compare burned man at 24 h (next run).
+  APPROVAL: no (hypothesis).
