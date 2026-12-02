@@ -41,3 +41,16 @@ Dec 1: 11:30 outfits #006, 14:30 weapons #005, 18:30 mysteries FILES #001. Dec 2
 INTEL #008 'Every Lucia hairstyle' (ref hxa_rsha31 3.3M views / 53K bookmarks, owner request Dec 2) - media/edits/2026-12-02_slides_lucia_hairstyles - handed to the Upload-Änderungen agent: plan for Dec 3 first free slot (owner)
 
 INTEL #009 'Port Gellhorn: everything to do' (owner request via Chrome agent, GTABase map screenshots, CARD + bleed maps, 12 slides) - media/edits/2026-12-02_slides_port_gellhorn - handed to the Upload-Änderungen agent. NOTE: Chrome called it #008, but #008 = Lucia hairstyles -> this is #009.
+
+GTABase 'everything to do' town series (owner request Dec 2 via Chrome agent, CARD + bleed maps, handed to Upload-Änderungen; raw screenshots: branch claude/port-gellhorn-maps media/raw/gtabase_places):
+- INTEL #010 Vice Beach: media/edits/2026-12-02_slides_vice_beach_everything (12 slides, 9 map categories)
+- INTEL #011 Hamlet: media/edits/2026-12-02_slides_hamlet_everything (12 slides, 9 map categories)
+- INTEL #012 Key Lento: media/edits/2026-12-02_slides_key_lento_everything (12 slides, 9 map categories)
+- INTEL #013 Capri: media/edits/2026-12-02_slides_capri_everything (11 slides, 8 map categories)
+- INTEL #014 Watson Bay: media/edits/2026-12-02_slides_watson_bay_everything (12 slides, 9 map categories)
+- INTEL #015 Ambrosia: media/edits/2026-12-02_slides_ambrosia_everything (12 slides, 9 map categories)
+- INTEL #016 Belville: media/edits/2026-12-02_slides_belville_everything (12 slides, 9 map categories)
+- INTEL #017 Catalan Key: media/edits/2026-12-02_slides_catalan_key_everything (12 slides, 9 map categories)
+- INTEL #018 Waning Sands: media/edits/2026-12-02_slides_waning_sands_everything (11 slides, 8 map categories)
+- INTEL #019 Millport: media/edits/2026-12-02_slides_millport_everything (10 slides, 7 map categories)
+- INTEL #020 Dalton Island: media/edits/2026-12-02_slides_dalton_island_everything (11 slides, 8 map categories)

@@ -1,0 +1,96 @@
+{
+ "out_dir": "media/edits/2026-12-02_slides_capri_everything",
+ "tag": "LEONIDA INTEL #013",
+ "credit": "SOURCE: GTABASE.COM MAP",
+ "save": "SAVE THIS LIST",
+ "slides": [
+  {
+   "cover": true,
+   "img": "brand/artwork/Jason_and_Lucia_01.jpg",
+   "crop_x": 0.5,
+   "h1": "CAPRI",
+   "h2": "EVERYTHING TO DO",
+   "sub": "Every safe, robbery and secret in Capri, on one map.",
+   "swipe": "SWIPE FOR THE MAP \u2192"
+  },
+  {
+   "bleed": true,
+   "img": "media/raw/yt/gtabase_places/media/raw/gtabase_places/capri/01_safes.jpg",
+   "band": 300,
+   "step": "01 \u00b7 CRACK THEM FOR CASH",
+   "head": "SAFES",
+   "body": "Every safe around Capri."
+  },
+  {
+   "bleed": true,
+   "img": "media/raw/yt/gtabase_places/media/raw/gtabase_places/capri/03_collectible_cards.jpg",
+   "band": 300,
+   "step": "02 \u00b7 ALL CARD SETS",
+   "head": "COLLECTIBLE CARDS",
+   "body": "Every collectible card set on one map."
+  },
+  {
+   "end": true,
+   "img": "brand/artwork/Vice_City_Postcard.jpg",
+   "h1": "FOLLOW FOR",
+   "h2": "EVERY SECRET",
+   "sub": "Follow for every hidden location in Leonida.",
+   "swipe": "KEEP SWIPING \u2192"
+  },
+  {
+   "bleed": true,
+   "img": "media/raw/yt/gtabase_places/media/raw/gtabase_places/capri/04_cocaine_flamingos.jpg",
+   "band": 300,
+   "step": "03 \u00b7 DRUG FLAMINGOS",
+   "head": "COCAINE FLAMINGOS",
+   "body": "Find the cocaine flamingos around Capri."
+  },
+  {
+   "bleed": true,
+   "img": "media/raw/yt/gtabase_places/media/raw/gtabase_places/capri/05_hidden_loot_collectibles.jpg",
+   "band": 300,
+   "step": "04 \u00b7 HIDDEN LOOT",
+   "head": "TREASURES & COLLECTIBLES",
+   "body": "Chests, watches, comics, meteorites, magazines and murals."
+  },
+  {
+   "bleed": true,
+   "img": "media/raw/yt/gtabase_places/media/raw/gtabase_places/capri/06_vehicles.jpg",
+   "band": 300,
+   "step": "05 \u00b7 SPECIAL RIDES",
+   "head": "VEHICLES",
+   "body": "Special vehicles, vehicle jobs, classic cars and rentals."
+  },
+  {
+   "bleed": true,
+   "img": "media/raw/yt/gtabase_places/media/raw/gtabase_places/capri/07_weapons.jpg",
+   "band": 300,
+   "step": "06 \u00b7 FREE GUNS",
+   "head": "WEAPONS",
+   "body": "Unique weapons, floor pickups, Ammu-Nation and parachutes."
+  },
+  {
+   "bleed": true,
+   "img": "media/raw/yt/gtabase_places/media/raw/gtabase_places/capri/08_stunt_jumps_races.jpg",
+   "band": 300,
+   "step": "07 \u00b7 AIR TIME",
+   "head": "STUNT JUMPS + RACES",
+   "body": "Stunt jumps, races and drone races."
+  },
+  {
+   "bleed": true,
+   "img": "media/raw/yt/gtabase_places/media/raw/gtabase_places/capri/09_activities.jpg",
+   "band": 300,
+   "step": "08 \u00b7 KILL TIME",
+   "head": "ACTIVITIES",
+   "body": "Basketball, gym, golf, fishing, hunting, slots and car meets."
+  },
+  {
+   "end": true,
+   "img": "brand/artwork/Leonida_Keys_Postcard.jpg",
+   "h1": "HOW MANY",
+   "h2": "HAVE YOU FOUND?",
+   "sub": "Only 1% found everything in Capri. Which place should be next?"
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "out_dir": "media/edits/2026-12-02_slides_vice_beach_everything",
+ "tag": "LEONIDA INTEL #010",
+ "credit": "SOURCE: GTABASE.COM MAP",
+ "save": "SAVE THIS LIST",
+ "slides": [
+  {
+   "cover": true,
+   "img": "brand/artwork/Jason_and_Lucia_Beach.jpg",
+   "crop_x": 0.5,
+   "h1": "VICE BEACH",
+   "h2": "EVERYTHING TO DO",
+   "sub": "Every safe, robbery and secret in Vice Beach, on one map.",
+   "swipe": "SWIPE FOR THE MAP \u2192"
+  },
+  {
+   "bleed": true,
+   "img": "media/raw/yt/gtabase_places/media/raw/gtabase_places/vice_beach/01_safes.jpg",
+   "band": 300,
+   "step": "01 \u00b7 CRACK THEM FOR CASH",
+   "head": "SAFES",
+   "body": "Every safe around Vice Beach."
+  },
+  {
+   "bleed": true,
+   "img": "media/raw/yt/gtabase_places/media/raw/gtabase_places/vice_beach/02_robberies.jpg",
+   "band": 300,
+   "step": "02 \u00b7 BANKS, STORES, LOAN SHARKS",
+   "head": "ROBBERIES",
+   "body": "Banks, smash 'n' grabs, payday loans, fences and labs."
+  },
+  {
+   "end": true,
+   "img": "brand/artwork/Vice_City_Postcard.jpg",
+   "h1": "FOLLOW FOR",
+   "h2": "EVERY SECRET",
+   "sub": "Follow for every hidden location in Leonida.",
+   "swipe": "KEEP SWIPING \u2192"
+  },
+  {
+   "bleed": true,
+   "img": "media/raw/yt/gtabase_places/media/raw/gtabase_places/vice_beach/03_collectible_cards.jpg",
+   "band": 300,
+   "step": "03 \u00b7 ALL CARD SETS",
+   "head": "COLLECTIBLE CARDS",
+   "body": "Every collectible card set on one map."
+  },
+  {
+   "bleed": true,
+   "img": "media/raw/yt/gtabase_places/media/raw/gtabase_places/vice_beach/04_cocaine_flamingos.jpg",
+   "band": 300,
+   "step": "04 \u00b7 DRUG FLAMINGOS",
+   "head": "COCAINE FLAMINGOS",
+   "body": "Find the cocaine flamingos around Vice Beach."
+  },
+  {
+   "bleed": true,
+   "img": "media/raw/yt/gtabase_places/media/raw/gtabase_places/vice_beach/05_hidden_loot_collectibles.jpg",
+   "band": 300,
+   "step": "05 \u00b7 HIDDEN LOOT",
+   "head": "TREASURES & COLLECTIBLES",
+   "body": "Chests, watches, comics, meteorites, magazines and murals."
+  },
+  {
+   "bleed": true,
+   "img": "media/raw/yt/gtabase_places/media/raw/gtabase_places/vice_beach/06_vehicles.jpg",
+   "band": 300,
+   "step": "06 \u00b7 SPECIAL RIDES",
+   "head": "VEHICLES",
+   "body": "Special vehicles, vehicle jobs, classic cars and rentals."
+  },
+  {
+   "bleed": true,
+   "img": "media/raw/yt/gtabase_places/media/raw/gtabase_places/vice_beach/07_weapons.jpg",
+   "band": 300,
+   "step": "07 \u00b7 FREE GUNS",
+   "head": "WEAPONS",
+   "body": "Unique weapons, floor pickups, Ammu-Nation and parachutes."
+  },
+  {
+   "bleed": true,
+   "img": "media/raw/yt/gtabase_places/media/raw/gtabase_places/vice_beach/08_stunt_jumps_races.jpg",
+   "band": 300,
+   "step": "08 \u00b7 AIR TIME",
+   "head": "STUNT JUMPS + RACES",
+   "body": "Stunt jumps, races and drone races."
+  },
+  {
+   "bleed": true,
+   "img": "media/raw/yt/gtabase_places/media/raw/gtabase_places/vice_beach/09_activities.jpg",
+   "band": 300,
+   "step": "09 \u00b7 KILL TIME",
+   "head": "ACTIVITIES",
+   "body": "Basketball, gym, golf, fishing, hunting, slots and car meets."
+  },
+  {
+   "end": true,
+   "img": "brand/artwork/Leonida_Keys_Postcard.jpg",
+   "h1": "HOW MANY",
+   "h2": "HAVE YOU FOUND?",
+   "sub": "Only 1% found everything in Vice Beach. Which place should be next?"
+  }
+ ]
+}
