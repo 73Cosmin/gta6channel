@@ -1,0 +1,18 @@
+{
+ "out_dir": "/Users/cosmin/Library/Application Support/Claude/scratch-workspaces/3bbd5281-a517-49f8-865d-2eb037ebdf2d/a9ed02d2-5fb9-483b-8f44-5c205252899c/scratch-2026-12-02-334f8a/port_gellhorn_intel008",
+ "tag": "LEONIDA INTEL #008",
+ "credit": "SOURCE: GTABASE.COM MAP",
+ "save": "SAVE THIS LIST",
+ "slides": [
+  {"cover": true, "img": "brand/artwork/Port_Gellhorn_Postcard.jpg", "crop_x": 0.5,
+   "h1": "PORT GELLHORN", "h2": "EVERYTHING TO DO",
+   "sub": "Every safe, robbery and stunt jump in Port Gellhorn, on one map.",
+   "swipe": "SWIPE FOR THE MAP →"},
+  {"bleed": true, "img": "media/raw/gtabase_pg/safes.png", "band": 300,
+   "step": "01 · CRACK THEM FOR CASH", "head": "SAFES", "body": "Every safe in and around Port Gellhorn."},
+  {"bleed": true, "img": "media/raw/gtabase_pg/robberies.png", "band": 300,
+   "step": "02 · BANKS, STORES, LOAN SHARKS", "head": "ROBBERIES", "body": "Banks, smash 'n' grabs, payday loans, fences and more."},
+  {"bleed": true, "img": "media/raw/gtabase_pg/stunts.png", "band": 300,
+   "step": "03 · STUNT JUMPS + RACES", "head": "STUNT JUMPS", "body": "Stunt jumps all over town, plus a race start."}
+ ]
+}
