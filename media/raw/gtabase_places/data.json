@@ -1,0 +1,441 @@
+{
+ "centres": {
+  "VICE CITY": [
+   760.0,
+   -455.35
+  ],
+  "VICE BEACH": [
+   932.3,
+   1622
+  ],
+  "AMBROSIA": [
+   4236,
+   -2895.2
+  ],
+  "MILLPORT": [
+   6484.5,
+   -973.25
+  ],
+  "BELVILLE": [
+   2949.3,
+   -1398
+  ],
+  "WANING SANDS": [
+   3761.6,
+   15.5
+  ],
+  "CAPRI": [
+   261.0,
+   -6883.3
+  ],
+  "WATSON BAY": [
+   -3173.45,
+   -5060.5
+  ],
+  "HAMLET": [
+   -3362,
+   -2589
+  ],
+  "KEY LENTO": [
+   -5851.5,
+   -2323.2
+  ],
+  "GOOSE KEY": [
+   -7264,
+   -7040
+  ],
+  "GLORIANA KEY": [
+   -1751,
+   558
+  ],
+  "DALTON ISLAND": [
+   -889.8,
+   1859.7
+  ],
+  "CATALAN KEY": [
+   -1837.1,
+   -279
+  ],
+  "DOWNTOWN": [
+   414,
+   -749.1
+  ],
+  "LITTLE CUBA": [
+   137.8,
+   -1208.3
+  ],
+  "CROSSTOWN": [
+   1130.9,
+   -674.55
+  ],
+  "LA PERLE": [
+   1378.5,
+   -842.9
+  ],
+  "STOCKYARD": [
+   1798.0,
+   -383.45
+  ],
+  "TEQUESTA": [
+   -1241,
+   -1038.3
+  ],
+  "BAYSIDE": [
+   1200.3,
+   -476.6
+  ],
+  "ROCKRIDGE": [
+   929.9,
+   -1177
+  ],
+  "SALTON": [
+   -589,
+   -1242
+  ],
+  "SOUTHSIDE": [
+   -2041,
+   -1729.3
+  ],
+  "BALSERO": [
+   495,
+   -2016
+  ],
+  "PEACOCK BAY": [
+   -1880.35,
+   -1261.0
+  ],
+  "DECOR DISTRICT": [
+   2029,
+   -327
+  ],
+  "OCEAN BEACH": [
+   570.1,
+   1903.8
+  ],
+  "WASHINGTON BEACH": [
+   2148.3,
+   1798.5
+  ]
+ },
+ "counts": {
+  "VICE CITY": {
+   "01_safes": 117,
+   "02_robberies": 65,
+   "03_collectible_cards": 85,
+   "04_cocaine_flamingos": 20,
+   "05_hidden_loot_collectibles": 73,
+   "06_vehicles": 77,
+   "07_weapons": 64,
+   "08_stunt_jumps_races": 43,
+   "09_activities": 106
+  },
+  "VICE BEACH": {
+   "01_safes": 30,
+   "02_robberies": 14,
+   "03_collectible_cards": 25,
+   "04_cocaine_flamingos": 5,
+   "05_hidden_loot_collectibles": 18,
+   "06_vehicles": 28,
+   "07_weapons": 12,
+   "08_stunt_jumps_races": 19,
+   "09_activities": 26
+  },
+  "AMBROSIA": {
+   "01_safes": 15,
+   "02_robberies": 5,
+   "03_collectible_cards": 12,
+   "04_cocaine_flamingos": 6,
+   "05_hidden_loot_collectibles": 7,
+   "06_vehicles": 28,
+   "07_weapons": 8,
+   "08_stunt_jumps_races": 21,
+   "09_activities": 12
+  },
+  "MILLPORT": {
+   "01_safes": 13,
+   "02_robberies": 1,
+   "03_collectible_cards": 12,
+   "04_cocaine_flamingos": 1,
+   "05_hidden_loot_collectibles": 14,
+   "06_vehicles": 9,
+   "07_weapons": 6,
+   "08_stunt_jumps_races": 9,
+   "09_activities": 8
+  },
+  "BELVILLE": {
+   "01_safes": 16,
+   "02_robberies": 12,
+   "03_collectible_cards": 12,
+   "04_cocaine_flamingos": 5,
+   "05_hidden_loot_collectibles": 8,
+   "06_vehicles": 20,
+   "07_weapons": 9,
+   "08_stunt_jumps_races": 11,
+   "09_activities": 12
+  },
+  "WANING SANDS": {
+   "01_safes": 15,
+   "02_robberies": 3,
+   "03_collectible_cards": 11,
+   "04_cocaine_flamingos": 7,
+   "05_hidden_loot_collectibles": 9,
+   "06_vehicles": 18,
+   "07_weapons": 5,
+   "08_stunt_jumps_races": 8,
+   "09_activities": 12
+  },
+  "CAPRI": {
+   "01_safes": 17,
+   "02_robberies": 2,
+   "03_collectible_cards": 18,
+   "04_cocaine_flamingos": 7,
+   "05_hidden_loot_collectibles": 38,
+   "06_vehicles": 25,
+   "07_weapons": 6,
+   "08_stunt_jumps_races": 5,
+   "09_activities": 5
+  },
+  "WATSON BAY": {
+   "01_safes": 10,
+   "02_robberies": 7,
+   "03_collectible_cards": 18,
+   "04_cocaine_flamingos": 8,
+   "05_hidden_loot_collectibles": 23,
+   "06_vehicles": 15,
+   "07_weapons": 18,
+   "08_stunt_jumps_races": 7,
+   "09_activities": 10
+  },
+  "HAMLET": {
+   "01_safes": 26,
+   "02_robberies": 11,
+   "03_collectible_cards": 14,
+   "04_cocaine_flamingos": 8,
+   "05_hidden_loot_collectibles": 17,
+   "06_vehicles": 10,
+   "07_weapons": 27,
+   "08_stunt_jumps_races": 13,
+   "09_activities": 20
+  },
+  "KEY LENTO": {
+   "01_safes": 10,
+   "02_robberies": 6,
+   "03_collectible_cards": 11,
+   "04_cocaine_flamingos": 6,
+   "05_hidden_loot_collectibles": 83,
+   "06_vehicles": 14,
+   "07_weapons": 34,
+   "08_stunt_jumps_races": 4,
+   "09_activities": 19
+  },
+  "GOOSE KEY": {
+   "01_safes": 3,
+   "02_robberies": 0,
+   "03_collectible_cards": 1,
+   "04_cocaine_flamingos": 3,
+   "05_hidden_loot_collectibles": 9,
+   "06_vehicles": 1,
+   "07_weapons": 4,
+   "08_stunt_jumps_races": 3,
+   "09_activities": 4
+  },
+  "GLORIANA KEY": {
+   "01_safes": 5,
+   "02_robberies": 0,
+   "03_collectible_cards": 5,
+   "04_cocaine_flamingos": 2,
+   "05_hidden_loot_collectibles": 12,
+   "06_vehicles": 5,
+   "07_weapons": 0,
+   "08_stunt_jumps_races": 6,
+   "09_activities": 20
+  },
+  "DALTON ISLAND": {
+   "01_safes": 14,
+   "02_robberies": 5,
+   "03_collectible_cards": 11,
+   "04_cocaine_flamingos": 2,
+   "05_hidden_loot_collectibles": 8,
+   "06_vehicles": 8,
+   "07_weapons": 5,
+   "08_stunt_jumps_races": 10,
+   "09_activities": 8
+  },
+  "CATALAN KEY": {
+   "01_safes": 16,
+   "02_robberies": 6,
+   "03_collectible_cards": 20,
+   "04_cocaine_flamingos": 5,
+   "05_hidden_loot_collectibles": 19,
+   "06_vehicles": 8,
+   "07_weapons": 7,
+   "08_stunt_jumps_races": 11,
+   "09_activities": 50
+  },
+  "DOWNTOWN": {
+   "01_safes": 28,
+   "02_robberies": 18,
+   "03_collectible_cards": 17,
+   "04_cocaine_flamingos": 5,
+   "05_hidden_loot_collectibles": 14,
+   "06_vehicles": 10,
+   "07_weapons": 10,
+   "08_stunt_jumps_races": 1,
+   "09_activities": 22
+  },
+  "LITTLE CUBA": {
+   "01_safes": 26,
+   "02_robberies": 16,
+   "03_collectible_cards": 9,
+   "04_cocaine_flamingos": 2,
+   "05_hidden_loot_collectibles": 13,
+   "06_vehicles": 7,
+   "07_weapons": 15,
+   "08_stunt_jumps_races": 7,
+   "09_activities": 17
+  },
+  "CROSSTOWN": {
+   "01_safes": 28,
+   "02_robberies": 23,
+   "03_collectible_cards": 18,
+   "04_cocaine_flamingos": 6,
+   "05_hidden_loot_collectibles": 23,
+   "06_vehicles": 24,
+   "07_weapons": 13,
+   "08_stunt_jumps_races": 4,
+   "09_activities": 14
+  },
+  "LA PERLE": {
+   "01_safes": 32,
+   "02_robberies": 27,
+   "03_collectible_cards": 20,
+   "04_cocaine_flamingos": 7,
+   "05_hidden_loot_collectibles": 22,
+   "06_vehicles": 24,
+   "07_weapons": 16,
+   "08_stunt_jumps_races": 6,
+   "09_activities": 10
+  },
+  "STOCKYARD": {
+   "01_safes": 19,
+   "02_robberies": 16,
+   "03_collectible_cards": 13,
+   "04_cocaine_flamingos": 4,
+   "05_hidden_loot_collectibles": 17,
+   "06_vehicles": 14,
+   "07_weapons": 14,
+   "08_stunt_jumps_races": 7,
+   "09_activities": 7
+  },
+  "TEQUESTA": {
+   "01_safes": 15,
+   "02_robberies": 11,
+   "03_collectible_cards": 17,
+   "04_cocaine_flamingos": 4,
+   "05_hidden_loot_collectibles": 11,
+   "06_vehicles": 4,
+   "07_weapons": 8,
+   "08_stunt_jumps_races": 4,
+   "09_activities": 21
+  },
+  "BAYSIDE": {
+   "01_safes": 22,
+   "02_robberies": 16,
+   "03_collectible_cards": 15,
+   "04_cocaine_flamingos": 6,
+   "05_hidden_loot_collectibles": 20,
+   "06_vehicles": 20,
+   "07_weapons": 12,
+   "08_stunt_jumps_races": 3,
+   "09_activities": 12
+  },
+  "ROCKRIDGE": {
+   "01_safes": 29,
+   "02_robberies": 24,
+   "03_collectible_cards": 20,
+   "04_cocaine_flamingos": 5,
+   "05_hidden_loot_collectibles": 24,
+   "06_vehicles": 17,
+   "07_weapons": 19,
+   "08_stunt_jumps_races": 2,
+   "09_activities": 7
+  },
+  "SALTON": {
+   "01_safes": 21,
+   "02_robberies": 10,
+   "03_collectible_cards": 20,
+   "04_cocaine_flamingos": 4,
+   "05_hidden_loot_collectibles": 11,
+   "06_vehicles": 2,
+   "07_weapons": 12,
+   "08_stunt_jumps_races": 11,
+   "09_activities": 17
+  },
+  "SOUTHSIDE": {
+   "01_safes": 9,
+   "02_robberies": 9,
+   "03_collectible_cards": 11,
+   "04_cocaine_flamingos": 5,
+   "05_hidden_loot_collectibles": 4,
+   "06_vehicles": 3,
+   "07_weapons": 5,
+   "08_stunt_jumps_races": 4,
+   "09_activities": 11
+  },
+  "BALSERO": {
+   "01_safes": 11,
+   "02_robberies": 5,
+   "03_collectible_cards": 6,
+   "04_cocaine_flamingos": 1,
+   "05_hidden_loot_collectibles": 4,
+   "06_vehicles": 6,
+   "07_weapons": 6,
+   "08_stunt_jumps_races": 2,
+   "09_activities": 1
+  },
+  "PEACOCK BAY": {
+   "01_safes": 14,
+   "02_robberies": 11,
+   "03_collectible_cards": 9,
+   "04_cocaine_flamingos": 3,
+   "05_hidden_loot_collectibles": 7,
+   "06_vehicles": 7,
+   "07_weapons": 5,
+   "08_stunt_jumps_races": 3,
+   "09_activities": 19
+  },
+  "DECOR DISTRICT": {
+   "01_safes": 16,
+   "02_robberies": 12,
+   "03_collectible_cards": 10,
+   "04_cocaine_flamingos": 2,
+   "05_hidden_loot_collectibles": 12,
+   "06_vehicles": 13,
+   "07_weapons": 11,
+   "08_stunt_jumps_races": 6,
+   "09_activities": 4
+  },
+  "OCEAN BEACH": {
+   "01_safes": 15,
+   "02_robberies": 10,
+   "03_collectible_cards": 16,
+   "04_cocaine_flamingos": 3,
+   "05_hidden_loot_collectibles": 5,
+   "06_vehicles": 9,
+   "07_weapons": 3,
+   "08_stunt_jumps_races": 9,
+   "09_activities": 6
+  },
+  "WASHINGTON BEACH": {
+   "01_safes": 4,
+   "02_robberies": 1,
+   "03_collectible_cards": 4,
+   "04_cocaine_flamingos": 1,
+   "05_hidden_loot_collectibles": 4,
+   "06_vehicles": 8,
+   "07_weapons": 5,
+   "08_stunt_jumps_races": 5,
+   "09_activities": 15
+  }
+ }
+}
