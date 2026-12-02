@@ -461,3 +461,10 @@ APPROVAL: none needed (inside the running IG 30-day test).
   EVIDENCE: 1 artwork vs 1 gameplay cover at 72 h (TT-COVER-003, 1/6 per group, different topics); 2 list breakouts (free cars, side missions) vs ~8 single-topic posts at 1-13K. Hypothesis only.
   ACTION: keep TT-COVER-003 and TT-SERIES-001 running (BuckMe / Dark Mysteries / Lucia 72 h reads Dec 2; series variant 5/6); free cars 72 h read Dec 2 ~19:00 Vienna; outfits #006 is the one to watch at 72 h (Dec 4).
   APPROVAL: no (hypothesis).
+
+## 2026-12-02 evening review - 72 h slideshow reads + Dec 2 posts (Buffer TT refresh 10:06 UTC, i.e. stale by ~11 h)
+- (2026-12-02 22:00, buffer) OBSERVATION: valid 72 h read today: BuckMe explained (neon, artwork cover) 8,359 views @71.5 h (reach 7,395, avg 20.6 s, 4 shares) = best; Darkest mysteries (6 + extra, CARD) 7,600 @67.4 h (reach 5,936, avg 17.0 s, 26 shares) = weakest, not fully 72 h. Outside windows: free cars 705,450 @64.1 h (5,177 shares, 72 h read needs a refresh after 18:00 UTC), side missions 148,046 @47.3 h (flat, +3 % since 33 h), outfits #006 14,129 @22.2 h, settings #007 8,585 @37 h, mysteries FILES #001 3,822 @16.3 h (best start of the FILES/INTEL series after outfits), hairstyles #008 1,346 @3.5 h (avg 11.1 s). #009 Port Gellhorn, #004 side jobs and IG burned-man have no metrics yet (blind, not zero).
+  HYPOTHESIS: the mid tier (7-14K) is where "secret / rare / explained" topics land, one tier below the free/don't-miss breakouts; BuckMe has high avg watch (20.6 s) and low shares, mysteries lower watch but 6x the shares.
+  EVIDENCE: 2 posts at ~72 h, 4 more at 16-37 h; topics differ, Buffer data stale; no rule.
+  ACTION: none; keep running tests. Free cars 72 h and Dark Mysteries 72 h to be re-read after the next Buffer TT refresh.
+  APPROVAL: no (hypothesis).
