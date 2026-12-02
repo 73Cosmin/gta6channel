@@ -62,3 +62,5 @@ WAITING (Buffer cap 10 scheduled posts): Ambrosia Dec 5 18:30 | Belville Dec 6 1
 
 Update Dec 2 15:37 (owner): prison tunnel = Dec 3 14:30; haircut magazines #002 DISCARDED (deleted); side jobs reposted Dec 2 18:30 (6b102d02). Remove 'side jobs repost Dec 6' from WAITING above.
 - INTEL #021 Rare cars you can steal (X @6ixcl1ps, 14 cars + maps, 17 slides): media/edits/2026-12-03_slides_rare_cars - handed to Upload-Änderungen for 2026-12-03.
+
+Update Dec 2 ~16:55 (owner): rare cars INTEL #021 Dec 3 14:30 (6b103f71); prison tunnel moved to Dec 6 14:30.
