@@ -59,4 +59,4 @@ Columns 01-09 = categories above.
 - Vice City districts (Downtown, Little Cuba, Crosstown, La Perle, Stockyard, Tequesta, Bayside, Rockridge, Salton, Southside, Balsero, Peacock Bay,
   Decor District, Ocean Beach, Washington Beach) have no visible borders on the map - say the district name on the slide, maybe a 'Vice City part X' series.
 - Official artwork for covers: brand/artwork has postcards for Vice City, Leonida Keys, Grassrivers, Ambrosia, Mt Kalaga, Port Gellhorn; others use a fitting key art.
-- Owner wants these built one by one in the usual slots - do NOT schedule them all at once; queue them in media/slideshow_queue.md and build per the schedule.
+- Scheduling: follow config/publishing_schedule.json as usual; queue the finished ones in media/slideshow_queue.md.
