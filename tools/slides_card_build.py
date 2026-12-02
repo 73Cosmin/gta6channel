@@ -54,8 +54,11 @@ for i, sl in enumerate(C["slides"], C.get("start", 1)):
         if sl.get("swipe"): d.text((L, y + 30), sl["swipe"], font=f8(32), fill=TEAL, anchor="lt")
         footer(d); slide_mark(im, W // 2, 1288); im.save(f"{out}/{i:02d}.jpg", quality=97, subsampling=0); print(i); continue
     if sl.get("bleed"):  # owner 2026-11-30: outfits must be clearly visible -> image fills the whole slide, text only in a bottom band
-        s = max(W / src.width, H / src.height); im = src.resize((round(src.width * s) + 1, round(src.height * s) + 1), Image.LANCZOS)
-        x = (im.width - W) // 2; y = int((im.height - H) * sl.get("crop_y", 0.0)); im = im.crop((x, y, x + W, y + H))
+        if sl.get("fitw"):  # collage/square source: fit the full width at the top, nothing cropped, dark band below
+            w2 = 956; t = src.resize((w2, round(src.height * w2 / src.width)), Image.LANCZOS); im = Image.new("RGB", (W, H), BG); im.paste(t, ((W - w2) // 2, 94))   # below the pill, above the text band
+        else:
+            s = max(W / src.width, H / src.height); im = src.resize((round(src.width * s) + 1, round(src.height * s) + 1), Image.LANCZOS)
+            x = (im.width - W) // 2; y = int((im.height - H) * sl.get("crop_y", 0.0)); im = im.crop((x, y, x + W, y + H))
         sh = Image.new("RGB", (W, H), BG); m = Image.new("L", (W, H), 0); dm = ImageDraw.Draw(m)
         for yy in range(0, 150): dm.line((0, yy, W, yy), fill=int(150 * (1 - yy / 150)))          # soft top shade for the pill
         y0 = H - sl.get("band", 300)
