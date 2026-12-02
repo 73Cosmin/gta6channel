@@ -59,3 +59,5 @@ GTABase 'everything to do' town series (owner request Dec 2 via Chrome agent, CA
 Folders: media/edits/2026-12-02_slides_<place>_everything (port_gellhorn has no suffix). Caption: 'Everything you can do in <Place>, GTA 6 ... Source: GTABase map'.
 Scheduled: Port Gellhorn Dec 2 15:40, Vice Beach Dec 3 11:30, Hamlet Dec 3 18:30, Key Lento Dec 4 11:30, Capri Dec 4 18:30, Watson Bay Dec 5 11:30.
 WAITING (Buffer cap 10 scheduled posts): Ambrosia Dec 5 18:30 | Belville Dec 6 11:30 | side jobs repost Dec 6 14:30 (new post, old one sent) | Catalan Key Dec 6 18:30 | Waning Sands Dec 7 11:30 | Millport Dec 7 18:30 | Dalton Island Dec 8 11:30.
+
+Update Dec 2 15:37 (owner): prison tunnel = Dec 3 14:30; haircut magazines #002 DISCARDED (deleted); side jobs reposted Dec 2 18:30 (6b102d02). Remove 'side jobs repost Dec 6' from WAITING above.
