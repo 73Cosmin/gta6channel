@@ -54,3 +54,8 @@ GTABase 'everything to do' town series (owner request Dec 2 via Chrome agent, CA
 - INTEL #018 Waning Sands: media/edits/2026-12-02_slides_waning_sands_everything (11 slides, 8 map categories)
 - INTEL #019 Millport: media/edits/2026-12-02_slides_millport_everything (10 slides, 7 map categories)
 - INTEL #020 Dalton Island: media/edits/2026-12-02_slides_dalton_island_everything (11 slides, 8 map categories)
+
+## City series 'Everything to do in <place>' (Dec 2 2026, owner: per day slot1 city, slot2 other, slot3 city)
+Folders: media/edits/2026-12-02_slides_<place>_everything (port_gellhorn has no suffix). Caption: 'Everything you can do in <Place>, GTA 6 ... Source: GTABase map'.
+Scheduled: Port Gellhorn Dec 2 15:40, Vice Beach Dec 3 11:30, Hamlet Dec 3 18:30, Key Lento Dec 4 11:30, Capri Dec 4 18:30, Watson Bay Dec 5 11:30.
+WAITING (Buffer cap 10 scheduled posts): Ambrosia Dec 5 18:30 | Belville Dec 6 11:30 | side jobs repost Dec 6 14:30 (new post, old one sent) | Catalan Key Dec 6 18:30 | Waning Sands Dec 7 11:30 | Millport Dec 7 18:30 | Dalton Island Dec 8 11:30.
