@@ -39,3 +39,5 @@ Free cars v4 (older) - 6b08acbc82b7c4bc1654ed99 - only if nothing else is left.
 Dec 1: 11:30 outfits #006, 14:30 weapons #005, 18:30 mysteries FILES #001. Dec 2: 11:30 side jobs #004, 14:30 prison tunnel #003, 18:30 haircuts #002. Dec 3: 11:30 easter eggs P1, 14:30 secret room + knife; 18:30 open. All video drafts deleted.
 
 INTEL #008 'Every Lucia hairstyle' (ref hxa_rsha31 3.3M views / 53K bookmarks, owner request Dec 2) - media/edits/2026-12-02_slides_lucia_hairstyles - handed to the Upload-Änderungen agent: plan for Dec 3 first free slot (owner)
+
+INTEL #009 'Port Gellhorn: everything to do' (owner request via Chrome agent, GTABase map screenshots, CARD + bleed maps, 12 slides) - media/edits/2026-12-02_slides_port_gellhorn - handed to the Upload-Änderungen agent. NOTE: Chrome called it #008, but #008 = Lucia hairstyles -> this is #009.
