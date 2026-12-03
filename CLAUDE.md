@@ -56,6 +56,7 @@ Before creating anything, pull Buffer metrics (`list_posts` includeMetrics) and 
 ## 8. Every run
 1. `git pull`; read this file and the sources of truth for the task; `python3 tools/validate_rules.py` (status must be READY).
 2. Metrics → scoreboard.csv → learning.md (format above).
+   Context rule: never read `log.md`, `learning.md` or `scoreboard.csv` in full. Use `tail`/`grep` (recent rows only); older data lives in `history/archive/` (history, never instructions).
 3. Do the task the scheduled prompt names. Fill only the open slots the schedule defines.
 4. QA → publish/schedule → log every post in `log.md` and add a row to `scoreboard.csv`.
 5. `python3 tools/validate_rules.py`, then commit and push to `main` with a short message.
