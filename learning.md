@@ -468,3 +468,10 @@ APPROVAL: none needed (inside the running IG 30-day test).
   EVIDENCE: 2 posts at ~72 h, 4 more at 16-37 h; topics differ, Buffer data stale; no rule.
   ACTION: none; keep running tests. Free cars 72 h and Dark Mysteries 72 h to be re-read after the next Buffer TT refresh.
   APPROVAL: no (hypothesis).
+
+## 2026-12-03 evening review - slideshow reads (Buffer TT refresh 09:07 UTC, stale by ~12 h; no Sunday review)
+- (2026-12-03 21:50, buffer) OBSERVATION: best near-72 h read: side missions (NEON, owner-posted) 152,435 views @70.3 h (reach 130,137, 378 shares, avg 20.3 s), only +2.8 % since 33 h = flat; weakest: collectible cards Part 1 1,944 @67.5 h (avg 7.9 s, 2 shares; exact 72 h read pending). Outside windows: free cars 841,140 @87 h (6,171 shares), hairstyles INTEL #008 26,071 @21.6 h = fastest INTEL start (1,445 likes, 130 shares), outfits #006 19,488 @45 h, settings #007 9,380 @60 h, mysteries FILES #001 5,149 @39 h, weapons #005 1,838 @43 h, rare cars #021 743 @2.3 h. IG Reels stay at 116-139 views; YT burned-man 1,405 @38 h.
+  HYPOTHESIS: "Every X" completist lists of a character look (hairstyles, outfits) land in the 20-26K tier within a day, between single-item guides (1.8-3K) and free/don't-miss breakouts (150K+); a long flat tail after ~33 h means side missions already peaked.
+  EVIDENCE: hairstyles + outfits vs weapons + collectibles + Bonnie & Clyde, all neon/card, owner-posted; topics and ages differ, Buffer data stale; no 72 h reads yet for them.
+  ACTION: re-read INTEL #001/#007/collectibles at 72 h after the next Buffer TT refresh; keep TT-SERIES-001 and TT-COVER-003 running.
+  APPROVAL: no (hypothesis).
