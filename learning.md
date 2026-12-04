@@ -468,3 +468,10 @@ APPROVAL: none needed (inside the running IG 30-day test).
   EVIDENCE: 2 posts at ~72 h, 4 more at 16-37 h; topics differ, Buffer data stale; no rule.
   ACTION: none; keep running tests. Free cars 72 h and Dark Mysteries 72 h to be re-read after the next Buffer TT refresh.
   APPROVAL: no (hypothesis).
+
+## 2026-12-04 evening review - Dec 1 batch near 72 h + Dec 3-4 posts (Buffer TT refresh 08:08 UTC, stale by ~12 h; partial TT reads 13:59-18:13 UTC)
+- (2026-12-04 22:00, buffer) OBSERVATION: no post has an exact 72 h / 24 h read in Buffer (Dec 4 refresh landed at 08:08 UTC). Nearest 72 h slideshow reads, NOT full windows: outfits INTEL #006 (neon + bleed) 23,241 @68.2 h (reach 14,645, 37 shares, avg 11.5 s) = best; weapons INTEL #005 2,055 @66.2 h (reach 1,502, 1 share, avg ~9 s) = weakest; mysteries FILES #001 5,405 @62.4 h (12 shares). Outside windows: hairstyles INTEL #008 45,035 @44.6 h (227 shares, 2,706 likes), free cars 938,379 @110 h (6,868 shares), side missions 156,252 @141 h, rare cars #021 2,599 @17.9 h (avg 10 s), side jobs #004 961 @48.4 h, Key Lento 624 @2.9 h, easter eggs P1 250 @0.5 h. IG Reels stay at ~120-140 views (hell-health 119 @12.7 h, burned man 117 @36.7 h); YouTube Shorts 0.9-3.6K.
+  HYPOTHESIS: person/look topics (outfits, hairstyles: 23K and 45K) and "free / don't miss" lists beat single-item "secret location" posts (2-5K) by 5-20x; place-guide slideshows (Key Lento start 624 @2.9 h) are tracking in the low tier so far. IG Reels recycled from YouTube guides do not move (~120 views) = 30-day IG test leans negative.
+  EVIDENCE: 4 posts at 62-68 h plus hairstyles @44.6 h; topics differ, Buffer data stale, no 72 h verdict yet (outfits 72 h due Dec 4 11:53 UTC, hairstyles Dec 5 11:30 UTC, rare cars Dec 6 ~14:12 UTC).
+  ACTION: re-read outfits #006 / weapons #005 / FILES #001 at true 72 h after the next TT refresh; hairstyles #008 at 72 h Dec 5 evening; no new test started (TT-SERIES-001 and TT-COVER-003 stay active; profile visits need owner TikTok read).
+  APPROVAL: no (hypothesis).
