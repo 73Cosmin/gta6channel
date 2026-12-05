@@ -475,3 +475,10 @@ APPROVAL: none needed (inside the running IG 30-day test).
   EVIDENCE: 4 posts at 62-68 h plus hairstyles @44.6 h; topics differ, Buffer data stale, no 72 h verdict yet (outfits 72 h due Dec 4 11:53 UTC, hairstyles Dec 5 11:30 UTC, rare cars Dec 6 ~14:12 UTC).
   ACTION: re-read outfits #006 / weapons #005 / FILES #001 at true 72 h after the next TT refresh; hairstyles #008 at 72 h Dec 5 evening; no new test started (TT-SERIES-001 and TT-COVER-003 stay active; profile visits need owner TikTok read).
   APPROVAL: no (hypothesis).
+
+## 2026-12-05 owner read - free cars slideshow @ ~151 h
+- (2026-12-05 02:00, owner TikTok screenshot) OBSERVATION: "9 FREE cars + where to find them" reached 1.0M views, 78K likes, 79K saves (about 8% of views), 7,285 shares, 282 comments, 672 new followers; photos viewed 5.3/11; views peaked ~484K on Nov 30, 198.7K on Dec 1. Account now ~1,100 followers.
+  HYPOTHESIS: "free + where to find" utility lists drive saves and follows far more than other topics; save rate is the strongest signal. Viewers still criticised map quality (no city names, over-zoomed), so a better-mapped version could do even better.
+  EVIDENCE: one post (plus the earlier 87.5K @20 h read); no rule.
+  ACTION: keep "free / no tracker / where to find" lists in the INTEL rotation; apply rule 6d to the next location lists; compare saves per view across slideshows.
+  APPROVAL: no (hypothesis).
