@@ -65,3 +65,5 @@ Update Dec 2 15:37 (owner): prison tunnel = Dec 3 14:30; haircut magazines #002 
 
 Update Dec 2 ~16:55 (owner): rare cars INTEL #021 Dec 3 14:30 (6b103f71); prison tunnel moved to Dec 6 14:30.
 INTEL #016 Belville -> Dec 6 11:30 (6b140531), INTEL #017 Catalan Key -> Dec 6 18:30 (6b140532). Next: Waning Sands Dec 7 11:30, Millport Dec 7 18:30, Dalton Island Dec 8 11:30.
+
+- INTEL #022 GTA 6 patch 1.003: what got killed / still works (X @mistereben1, card design, 9 slides): media/edits/2026-12-05_slides_patch_1003 - owner uploads right away (Dec 5).

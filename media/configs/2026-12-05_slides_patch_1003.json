@@ -1,0 +1,68 @@
+{
+ "out_dir": "media/edits/2026-12-05_slides_patch_1003",
+ "tag": "LEONIDA INTEL #022",
+ "credit": "SOURCE: @MISTEREBEN1 (X)",
+ "save": "SAVE THIS LIST",
+ "slides": [
+  {
+   "cover": true,
+   "img": "brand/artwork/Jason_and_Lucia_Robbery.jpg",
+   "crop_x": 0.5,
+   "h1": "GTA 6 PATCH",
+   "h2": "WHAT GOT KILLED",
+   "sub": "Update 1.003: which glitches still work and what Rockstar fixed.",
+   "swipe": "SWIPE FOR THE LIST \u2192"
+  },
+  {
+   "step": "1 \u00b7 STILL WORKS",
+   "head": "STASH BAG DUPLICATION",
+   "body": "Fill a stash bag, crouch and drop it, pick it back up: the value goes up. Repeat 8-12 times, then sell at a fence.",
+   "img": "media/raw/yt/eben2/crop/02.jpg"
+  },
+  {
+   "step": "2 \u00b7 PATCHED",
+   "head": "WAREHOUSE MONEY LOOP IS DEAD",
+   "body": "The Apollo Aggregates warehouse refill ($8-10K a run) no longer gives loot after the patch.",
+   "img": "media/raw/yt/eben2/crop/03.jpg"
+  },
+  {
+   "end": true,
+   "img": "brand/artwork/Vice_City_Postcard.jpg",
+   "h1": "FOLLOW FOR",
+   "h2": "EVERY SECRET",
+   "sub": "Follow for every GTA 6 glitch, patch and hidden spot.",
+   "swipe": "KEEP SWIPING \u2192"
+  },
+  {
+   "step": "3 \u00b7 PATCHED",
+   "head": "PHONE FIRST-PERSON TRICK",
+   "body": "Pulling out your phone in a car to get stuck in first person is gone. It's in the patch notes.",
+   "img": "media/raw/yt/eben2/crop/04.jpg"
+  },
+  {
+   "step": "4 \u00b7 STILL WORKS",
+   "head": "NEW GARAGE FIRST-PERSON WAY",
+   "body": "Park a car inside your garage, take the other one outside, pull out your phone and drive off. Change outfit to exit.",
+   "img": "media/raw/yt/eben2/crop/05.jpg"
+  },
+  {
+   "step": "5 \u00b7 FIXED",
+   "head": "BUCKME INTEREST BUG",
+   "body": "Interest payments on your BuckMe balance were blocked. The patch fixed it, so your bank money earns again.",
+   "img": "media/raw/yt/eben2/crop/06.jpg"
+  },
+  {
+   "step": "6 \u00b7 FIXED",
+   "head": "STUNT JUMP REWARD",
+   "body": "Jumps that did not count blocked the reward for finishing them all. Fixed in Title Update 930.087.001.",
+   "img": "media/raw/yt/eben2/crop/07.jpg"
+  },
+  {
+   "end": true,
+   "img": "brand/artwork/Official_Cover_Art.jpg",
+   "h1": "STILL WORKS?",
+   "h2": "TELL ME BELOW",
+   "sub": "Only 1% knew #4. Which glitch did you lose? Glitches may get patched too."
+  }
+ ]
+}
