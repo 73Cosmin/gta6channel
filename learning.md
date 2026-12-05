@@ -482,3 +482,10 @@ APPROVAL: none needed (inside the running IG 30-day test).
   EVIDENCE: one post (plus the earlier 87.5K @20 h read); no rule.
   ACTION: keep "free / no tracker / where to find" lists in the INTEL rotation; apply rule 6d to the next location lists; compare saves per view across slideshows.
   APPROVAL: no (hypothesis).
+
+## 2026-12-05 evening review
+- (2026-12-05 22:00, buffer) OBSERVATION: no post has an exact 24 h / 72 h read (latest Buffer TT refresh 10:55 UTC Dec 5). Nearest 72 h slideshow read, NOT a full window: hairstyles INTEL #008 77,613 @71.4 h (reach 34,585, 4,998 likes, 447 shares) = best; weakest at a comparable age: Hamlet city guide 852 @51 h (reach 496, 1 share) and side jobs #004 1,054 @74.8 h (736 reach, 1 share). City "Everything you can do in X" guides sit at 470-1,500 views (Capri 1,003 @27 h, Key Lento 1,250 @33.6 h, Vice Beach 1,245 @57 h, Port Gellhorn 1,494 @78 h); rare cars #021 3,738 @44.7 h; patch 1.003 2,069 @1.9 h and Watson Bay 471 @1.5 h are technical checks only. IG Reels stay ~120-140 views (money glitch, Rolls-Royce no data yet). 0 posts in error status.
+  HYPOTHESIS: person/look topics (hairstyles, outfits) and "free / don't miss" lists beat the city guide template by 20-50x; the city guides form a stable low tier regardless of city.
+  EVIDENCE: hairstyles 77.6K, outfits 24.8K vs 6 city guides at 0.5-1.5K; topics differ, so a hypothesis only.
+  ACTION: take the true 72 h reads (hairstyles Dec 5 ~11:30 UTC refresh, rare cars Dec 6, patch 1.003 / Watson Bay Dec 8); no new test; TT-SERIES-001 and TT-COVER-003 stay active (<6 posts per group with a 72 h read). Proposal for owner (no edit): fewer city-guide slots, more person/look and "free" lists.
+  APPROVAL: no (hypothesis).
