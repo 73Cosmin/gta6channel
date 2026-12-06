@@ -71,3 +71,8 @@ INTEL #016 Belville -> Dec 6 11:30 (6b140531), INTEL #017 Catalan Key -> Dec 6 1
 - INTEL #023 Jason's haircuts (X @gta6newshub 20-slide guide, card 'full' frames, 8 slides: standard, Clip & Fade 1/2+2/2, Bellissima/Salon Belle, Sara's): media/edits/2026-12-06_slides_jason_haircuts - handed to Upload-Änderungen (Dec 6).
 
 - INTEL #024 Lucia's hair PART 2: salons (X @sainivii, 11 tweet images, card bleed, 13 slides): media/edits/2026-12-06_slides_lucia_salons - handed to Upload-Änderungen (Dec 6). Part 1 = #008 lucia hairstyles.
+
+## Update Dec 6 (owner)
+- City series "Everything you can do in <place>" STOPPED: WAITING list (Ambrosia, Waning Sands, Millport, Dalton Island, Belville, Catalan Key) cancelled; Belville + Catalan Key Buffer posts deleted.
+- INTEL #024 Lucia salons Dec 6 11:30, INTEL #023 Jason haircuts Dec 6 18:30. Prison tunnel stays Dec 6 14:30.
+- Standing order: slideshows handed over by the slideshow session are scheduled automatically in the next free slot.
