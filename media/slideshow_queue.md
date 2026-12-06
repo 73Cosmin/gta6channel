@@ -69,3 +69,5 @@ INTEL #016 Belville -> Dec 6 11:30 (6b140531), INTEL #017 Catalan Key -> Dec 6 1
 - INTEL #022 GTA 6 patch 1.003: what got killed / still works (X @mistereben1, card design, 9 slides): media/edits/2026-12-05_slides_patch_1003 - owner uploads right away (Dec 5).
 
 - INTEL #023 Jason's haircuts (X @gta6newshub 20-slide guide, card 'full' frames, 8 slides: standard, Clip & Fade 1/2+2/2, Bellissima/Salon Belle, Sara's): media/edits/2026-12-06_slides_jason_haircuts - handed to Upload-Änderungen (Dec 6).
+
+- INTEL #024 Lucia's hair PART 2: salons (X @sainivii, 11 tweet images, card bleed, 13 slides): media/edits/2026-12-06_slides_lucia_salons - handed to Upload-Änderungen (Dec 6). Part 1 = #008 lucia hairstyles.
