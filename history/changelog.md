@@ -34,3 +34,4 @@ Not adopted (owner excluded "Punkt 7 Risiken"): removing the made-up hype-stats 
 - 11-30: owner: outfits must be fully visible -> card builder 'bleed' slide type + slideshow skill rule 6c (owner_feedback.md).
 - 12-01: owner relayed free-cars comments: location slides need city names + readable, equal-effort maps -> slideshow skill rule 6d (owner_feedback.md).
 - 12-05: owner screenshot: free cars slideshow = best post, 1.0M views / 78K likes / 79K saves / 7.3K shares, +672 followers, account ~1,100 followers (scoreboard.csv).
+- 2026-12-06: slideshow skill 6b: GTA artwork cover no longer mandatory (owner).

@@ -552,3 +552,4 @@
 2026-12-05 slideshow INTEL #022 patch 1.003 built (card design), QA PASS, owner posts now
 - 22:00 evening review (Dec 5, Sat): validate_rules READY (v7). Buffer list_posts (50 newest sent, includeMetrics): 0 error posts. TT refresh 10:55 UTC, IG 06:46, YT 11:48 -> no exact 24 h/72 h reads; late-read notes added to 5 rows, new rows: patch 1.003 (views_3h 2,069), Watson Bay (471), Ambrosia, money glitch Reel (no metrics, blind). Hairstyles 77,613 @71.4 h. OpusClip tool not available in this session. Experiments unchanged.
 2026-12-06 slideshow INTEL #023 Jason haircuts built (card), QA PASS, handed to Upload agent
+2026-12-06 INTEL #023 cover = source tweet image 1 (owner)

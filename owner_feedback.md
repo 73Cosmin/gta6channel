@@ -52,3 +52,5 @@ ACTION: slideshow skill rule 6d: city/area named in text on every location slide
 SCOPE: all slideshows with locations (cars, collectibles, secrets)
 APPROVED: YES (owner asked to pass it to the slideshow agent)
 APPLIED: 2026-12-01 (see history/changelog.md)
+
+2026-12-06 OWNER: official-artwork cover rule dropped (more flexible); use the tweet's own images incl. its first slide as cover. -> SKILL.md 6b updated.

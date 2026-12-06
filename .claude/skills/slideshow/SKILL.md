@@ -31,7 +31,7 @@ Collectibles 5.7K, "10 hidden controls" 3.6K. Reference account @gta6clips114 ('
    (18 px grey, builders do this). Caption keeps `📋 Source: @creator`.
 5. **TikTok = Buffer REMINDER (schedulingType notification), NEVER automatic**: photo posts via Buffer go out with
    NO sound (2026-11-26 cars slideshow, owner took it down). The owner posts in-app and adds the sound.
-6b. **COVER = OFFICIAL GTA VI ARTWORK (owner 2026-11-28: 'haben immer besser performt wenn auf dem 1. Slide ein GTA Artwork war')**:
+6b. **COVER = OFFICIAL GTA VI ARTWORK - NO LONGER MANDATORY (owner 2026-12-06: 'die regel mit einem gta 6 cover art kannst du verwerfen, da werden wir etwas flexibler'; use the source post's own first image / a strong real frame when it fits better; artwork is still a good default) (earlier owner 2026-11-28: 'haben immer besser performt wenn auf dem 1. Slide ein GTA Artwork war')**:
    Platinum (Lucia artwork) 278K, Hurricane (Jason key-art look) 37K vs gameplay/map covers 3.6-10K. Use one of the 22 official
    Rockstar artworks in `brand/artwork/` (portrait 1215x2160, from rockstargames.com/VI/downloads): card builder cover `"img"`,
    neon builder cover `"art"` + `"art_y"`. Pick a mood that fits (Robbery = masked/dark topics, Lock_And_Load/Rooftop = weapons,
