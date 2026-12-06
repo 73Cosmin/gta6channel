@@ -489,3 +489,19 @@ APPROVAL: none needed (inside the running IG 30-day test).
   EVIDENCE: hairstyles 77.6K, outfits 24.8K vs 6 city guides at 0.5-1.5K; topics differ, so a hypothesis only.
   ACTION: take the true 72 h reads (hairstyles Dec 5 ~11:30 UTC refresh, rare cars Dec 6, patch 1.003 / Watson Bay Dec 8); no new test; TT-SERIES-001 and TT-COVER-003 stay active (<6 posts per group with a 72 h read). Proposal for owner (no edit): fewer city-guide slots, more person/look and "free" lists.
   APPROVAL: no (hypothesis).
+
+## 2026-12-06 evening review (Sun) - daily (Buffer TT refresh 06:10 UTC Dec 6, YT 13:16 UTC, IG 05:46 UTC)
+- (2026-12-06 22:00, buffer) OBSERVATION: no exact 24 h / 72 h read today (TT data ~16 h stale). Nearest slideshow 72 h reads: best rare cars INTEL #021 4,108 @64.0 h (13 shares, reach 3,116, avg 10.2 s); weakest Hamlet city guide 948 @60.5 h (1 share, avg 6.2 s); Vice Beach 1,377 @66.6 h. No video has a 24 h read (YT Comet posted 19:00 UTC, blind). Today's 3 TT reminders (Lucia salons #024, prison tunnel #003, Jason haircuts #023) have no owner-posted copy in Buffer yet. Late reads: free cars 1,099,814 @156 h, side missions 162,221 @139 h, hairstyles #008 88,516 @91 h.
+  HYPOTHESIS: "rare/free cars" lists hold a mid tier (4K) that city guides (0.9-1.6K) never reach; avg watch under 7 s on Hamlet says the city template loses people on the first slides. The owner already stopped the city series (Dec 6), consistent with this.
+  EVIDENCE: 1 list vs 5 city guides at 36-87 h (Hamlet, Vice Beach, Port Gellhorn, Key Lento, Capri); topics differ. Hypothesis only.
+  ACTION: true 72 h reads for patch 1.003 #022 / Watson Bay (Dec 8) and today's 3 INTEL posts (Dec 9, owner read); TT-SERIES-001 continues, TT-COVER-003 proposed for closing (owner dropped the artwork-cover rule).
+  APPROVAL: no (hypothesis).
+
+## 2026-12-06 weekly review (posts Nov 30 - Dec 6; views only, nearest read >=60 h from Buffer TT 06:10 UTC Dec 6, so NOT exact 72 h windows)
+- (2026-12-06 22:00, buffer) OBSERVATION: TT slideshows with a read >=60 h, n=13, median 3,047. Top 3: side missions 162,221 @139 h; hairstyles INTEL #008 88,516 @91 h; outfits INTEL #006 25,465 @114 h. Bottom 3: Hamlet 948 @60 h; side jobs INTEL #004 1,131 @84 h; Vice Beach 1,377 @67 h.
+  Medians by series: INTEL-tagged 3,578 (n=8: #001 #004 #005 #006 #007 #008 #009 #021); FILES #001 5,751 (n=1); untagged 1,779 (n=4). By format: person/look 56,991 (n=2), lists/guides 3,578 (n=8), city guides 1,377 (n=3). By posting time (owner post, Vienna): ~11:30 slot 56,991 (n=4), ~14:30 2,280 (n=4), ~18:30 2,089 (n=4), 22:00 10,528 (n=1); slot is confounded with topic. By platform (latest read, >=100 h): TT slideshows 3,047 (n=13); YT Shorts 1,178 (n=2: NPC $37,500 1,423, Black Widow 933); IG Reels 124 (n=5, all 118-141).
+  Growth targets (analytics/growth_targets.json): profile visits/views and follows/views need the owner's TikTok analytics read (Buffer has neither). Only known point: free cars 672 follows / ~1.0M views = 0.067 % (target 0.05 %), one post. Followers ~1,100 (milestone 1,000 reached; baseline 273).
+  HYPOTHESIS: topic (person/look + "free/don't miss" lists) explains far more variance than slot or series tag; IG Reels recycled from YT guides stay flat at ~120 views regardless of topic.
+  EVIDENCE: 13 TT slideshows, 2 YT, 5 IG this week; windows not exact, topics differ.
+  ACTION (proposals for the owner, no edits): 1) fill freed city-guide slots with person/look and "free / rare" lists; 2) IG: stop recycling YT guide Reels and test carousels only (IG 30-day test leans negative); 3) close TT-COVER-003 as inconclusive.
+  APPROVAL: no (proposals).
