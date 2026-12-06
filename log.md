@@ -554,3 +554,5 @@
 2026-12-06 slideshow INTEL #023 Jason haircuts built (card), QA PASS, handed to Upload agent
 2026-12-06 INTEL #023 cover = source tweet image 1 (owner)
 2026-12-06 slideshow INTEL #024 Lucia salons (part 2) built (card), QA PASS, handed to Upload agent
+
+- ~05:40 (Dec 6) OWNER: INTEL #024 Lucia salons (6b14e6ba) Dec 6 11:30 and INTEL #023 Jason haircuts (6b14e6bd) Dec 6 18:30, both TT reminders (sound: Flower In A Hurricane). INTEL #022 patch 1.003 reminder (6b143de6) was sent Dec 5 17:42. City series "Everything you can do in <place>" STOPPED by owner: deleted Belville (6b140531) and Catalan Key (6b140532) from Buffer, WAITING list cancelled. Standing order: finished slideshows from the slideshow session are scheduled automatically into the next free slot.
