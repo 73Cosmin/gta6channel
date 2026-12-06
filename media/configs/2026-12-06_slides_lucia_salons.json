@@ -1,0 +1,113 @@
+{
+ "out_dir": "media/edits/2026-12-06_slides_lucia_salons",
+ "tag": "LEONIDA INTEL #024",
+ "credit": "SOURCE: @SAINIVII (X)",
+ "save": "SAVE THIS LIST",
+ "slides": [
+  {
+   "cover": true,
+   "img": "media/raw/yt/lucia2/b/cover.jpg",
+   "crop_x": 0.5,
+   "h1": "LUCIA'S HAIR",
+   "h2": "PART 2: SALONS",
+   "sub": "Every new hairstyle and where to get it.",
+   "swipe": "SWIPE FOR THE SALONS \u2192"
+  },
+  {
+   "bleed": true,
+   "img": "media/raw/yt/lucia2/b/01.jpg",
+   "band": 300,
+   "step": "01 \u00b7 KEY LENTO",
+   "head": "BARNACLE BEAUTIES",
+   "body": "New hairstyles from the Vintage Vice City Pack."
+  },
+  {
+   "bleed": true,
+   "img": "media/raw/yt/lucia2/b/02.jpg",
+   "band": 300,
+   "step": "02 \u00b7 PEACOCK BAY",
+   "head": "AU COURANT",
+   "body": "New hairstyles from the Vintage Vice City Pack."
+  },
+  {
+   "end": true,
+   "img": "brand/artwork/Vice_City_Postcard.jpg",
+   "h1": "FOLLOW FOR",
+   "h2": "EVERY SECRET",
+   "sub": "Follow for every hidden location in Leonida.",
+   "swipe": "KEEP SWIPING \u2192"
+  },
+  {
+   "bleed": true,
+   "img": "media/raw/yt/lucia2/b/03.jpg",
+   "band": 300,
+   "step": "03 \u00b7 HAMLET \u00b7 ULTIMATE EDITION ONLY",
+   "head": "SARA'S UNISEX SALON",
+   "body": "New hairstyles from the Vintage Vice City Pack."
+  },
+  {
+   "bleed": true,
+   "img": "media/raw/yt/lucia2/b/04.jpg",
+   "band": 300,
+   "step": "04 \u00b7 CROSSTOWN",
+   "head": "CROSSTOWN CUTZ",
+   "body": "New hairstyles from the Vintage Vice City Pack."
+  },
+  {
+   "bleed": true,
+   "img": "media/raw/yt/lucia2/b/05.jpg",
+   "band": 300,
+   "step": "05 \u00b7 BELVILLE",
+   "head": "A BETTER YOU",
+   "body": "New hairstyles from the Vintage Vice City Pack."
+  },
+  {
+   "bleed": true,
+   "img": "media/raw/yt/lucia2/b/06.jpg",
+   "band": 300,
+   "step": "06 \u00b7 STOCKYARD",
+   "head": "CLIP & FADE",
+   "body": "New hairstyles from the Vintage Vice City Pack."
+  },
+  {
+   "bleed": true,
+   "img": "media/raw/yt/lucia2/b/07.jpg",
+   "band": 300,
+   "step": "07 \u00b7 ROCKRIDGE",
+   "head": "FABIOLA'S UNISEX SALON",
+   "body": "New hairstyles from the Vintage Vice City Pack."
+  },
+  {
+   "bleed": true,
+   "img": "media/raw/yt/lucia2/b/08.jpg",
+   "band": 300,
+   "step": "08 \u00b7 OCEAN BEACH, NEAR VICE BEACH",
+   "head": "GABRIEL WEXLER",
+   "body": "New hairstyles from the Vintage Vice City Pack."
+  },
+  {
+   "bleed": true,
+   "img": "media/raw/yt/lucia2/b/09.jpg",
+   "band": 300,
+   "step": "09 \u00b7 WATSON BAY",
+   "head": "LORI SCOTT HAIR & BEAUTY",
+   "body": "New hairstyles from the Vintage Vice City Pack."
+  },
+  {
+   "bleed": true,
+   "img": "media/raw/yt/lucia2/b/10.jpg",
+   "band": 300,
+   "step": "10 \u00b7 ROCKRIDGE",
+   "head": "SALON BELLE",
+   "body": "New hairstyles from the Vintage Vice City Pack."
+  },
+  {
+   "bleed": true,
+   "img": "media/raw/yt/lucia2/b/11.jpg",
+   "band": 300,
+   "step": "11 \u00b7 THE LOOK",
+   "head": "WHICH ONE IS YOURS?",
+   "body": "Only 1% found every salon. Which hairstyle are you picking?"
+  }
+ ]
+}
