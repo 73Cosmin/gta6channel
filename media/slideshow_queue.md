@@ -76,3 +76,5 @@ INTEL #016 Belville -> Dec 6 11:30 (6b140531), INTEL #017 Catalan Key -> Dec 6 1
 - City series "Everything you can do in <place>" STOPPED: WAITING list (Ambrosia, Waning Sands, Millport, Dalton Island, Belville, Catalan Key) cancelled; Belville + Catalan Key Buffer posts deleted.
 - INTEL #024 Lucia salons Dec 6 11:30, INTEL #023 Jason haircuts Dec 6 18:30. Prison tunnel stays Dec 6 14:30.
 - Standing order: slideshows handed over by the slideshow session are scheduled automatically in the next free slot.
+
+- INTEL #025 Jason & Lucia matching tattoos (X @its_faid, 5 tweet images, card bleed, 11 slides): media/edits/2026-12-06_slides_couple_tattoos - handed to Upload-Änderungen (Dec 6).
