@@ -1,0 +1,52 @@
+{
+ "out_dir": "media/edits/2026-12-06_slides_jason_haircuts",
+ "tag": "LEONIDA INTEL #023",
+ "credit": "SOURCE: @GTA6NEWSHUB (X)",
+ "save": "SAVE THIS LIST",
+ "slides": [
+  {
+   "cover": true,
+   "img": "brand/artwork/Jason_and_Lucia_01.jpg",
+   "crop_x": 0.5,
+   "h1": "JASON'S HAIR",
+   "h2": "EVERY SALON",
+   "sub": "Hot Rod Flames, Zigzag Cornrows and all cuts.",
+   "swipe": "SWIPE FOR THE CUTS \u2192"
+  },
+  {
+   "full": true,
+   "img": "media/raw/yt/hub/clean/02.jpg"
+  },
+  {
+   "full": true,
+   "img": "media/raw/yt/hub/clean/03.jpg"
+  },
+  {
+   "end": true,
+   "img": "brand/artwork/Vice_City_Postcard.jpg",
+   "h1": "FOLLOW FOR",
+   "h2": "EVERY SECRET",
+   "sub": "Follow for every hidden location in Leonida.",
+   "swipe": "KEEP SWIPING \u2192"
+  },
+  {
+   "full": true,
+   "img": "media/raw/yt/hub/clean/04.jpg"
+  },
+  {
+   "full": true,
+   "img": "media/raw/yt/hub/clean/06.jpg"
+  },
+  {
+   "full": true,
+   "img": "media/raw/yt/hub/clean/08.jpg"
+  },
+  {
+   "end": true,
+   "img": "brand/artwork/Official_Cover_Art.jpg",
+   "h1": "WHICH CUT",
+   "h2": "FOR JASON?",
+   "sub": "Hot Rod Flames or Zigzag Cornrows? Which one are you picking?"
+  }
+ ]
+}

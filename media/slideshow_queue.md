@@ -67,3 +67,5 @@ Update Dec 2 ~16:55 (owner): rare cars INTEL #021 Dec 3 14:30 (6b103f71); prison
 INTEL #016 Belville -> Dec 6 11:30 (6b140531), INTEL #017 Catalan Key -> Dec 6 18:30 (6b140532). Next: Waning Sands Dec 7 11:30, Millport Dec 7 18:30, Dalton Island Dec 8 11:30.
 
 - INTEL #022 GTA 6 patch 1.003: what got killed / still works (X @mistereben1, card design, 9 slides): media/edits/2026-12-05_slides_patch_1003 - owner uploads right away (Dec 5).
+
+- INTEL #023 Jason's haircuts (X @gta6newshub 20-slide guide, card 'full' frames, 8 slides: standard, Clip & Fade 1/2+2/2, Bellissima/Salon Belle, Sara's): media/edits/2026-12-06_slides_jason_haircuts - handed to Upload-Änderungen (Dec 6).
