@@ -567,3 +567,5 @@
 - ~05:44 (Dec 6) AUTO: FILES #002 Papas secret room (12 slides) -> TT reminder NOW at 05:50 (6b14e7f0), per slideshow session "upload right now" (images were missing on main at first, pushed later). Sound Flower In A Hurricane.
 
 - ~05:45 (Dec 6) CORRECTION from slideshow session (not an upload-now): FILES #002 reminder 6b14e7f0 moved from Dec 6 05:50 to next free FILES slot Dec 8 11:30. #025 stays Dec 7 11:30.
+
+- ~05:46 (Dec 6) OWNER asked why Dec 8: Dec 7 14:30/18:30 were free. FILES #002 (6b14e7f0) moved to Dec 7 14:30. Dec 7 18:30 stays free. Rule: any free slot counts, not only the labelled FILES/INTEL one.
