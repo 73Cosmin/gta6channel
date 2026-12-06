@@ -505,3 +505,10 @@ APPROVAL: none needed (inside the running IG 30-day test).
   EVIDENCE: 13 TT slideshows, 2 YT, 5 IG this week; windows not exact, topics differ.
   ACTION (proposals for the owner, no edits): 1) fill freed city-guide slots with person/look and "free / rare" lists; 2) IG: stop recycling YT guide Reels and test carousels only (IG 30-day test leans negative); 3) close TT-COVER-003 as inconclusive.
   APPROVAL: no (proposals).
+
+## 2026-12-06 owner read - TikTok 7-day overview (Nov 29 - Dec 5)
+- (2026-12-06 22:59, tiktok_owner screenshot) OBSERVATION: 7 d post views 1.7M (+160.7 %), profile views 5K (+281 %), likes 112.1K, comments 628, shares 11.7K, est. rewards $0.00. Profile views / post views = 0.29 % (baseline 0.20 %, target 0.35 %); shares / views 0.69 %. Daily views peaked Nov 30 (~500K) and fell to ~150K by Dec 5 as the free cars post faded. Follows not shown (Followers tab needed).
+  HYPOTHESIS: profile-visit rate is up vs baseline (+45 %) but still below target; most views come from one viral list (free cars ~1.1M of 1.7M), whose viewers save and leave rather than visit the profile.
+  EVIDENCE: one account-level 7 d read; dominated by a single post. Hypothesis only.
+  ACTION: ask the owner for the Followers tab (new follows, same 7 d) to compute follows / views; repeat this read next Sunday for a like-for-like week-over-week comparison; TT-SERIES-001 still needs per-post profile visits.
+  APPROVAL: no (hypothesis).
