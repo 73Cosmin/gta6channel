@@ -565,3 +565,5 @@
 2026-12-06 slideshow FILES #002 Papa's secret room built (card), QA PASS, handed to Upload agent
 
 - ~05:44 (Dec 6) AUTO: FILES #002 Papas secret room (12 slides) -> TT reminder NOW at 05:50 (6b14e7f0), per slideshow session "upload right now" (images were missing on main at first, pushed later). Sound Flower In A Hurricane.
+
+- ~05:45 (Dec 6) CORRECTION from slideshow session (not an upload-now): FILES #002 reminder 6b14e7f0 moved from Dec 6 05:50 to next free FILES slot Dec 8 11:30. #025 stays Dec 7 11:30.
