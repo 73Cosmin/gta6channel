@@ -513,3 +513,10 @@ APPROVAL: none needed (inside the running IG 30-day test).
   FOLLOWERS (owner screenshot 23:00, same 7 d): net +840 followers (+335 % vs prior 7 d), total 1,175. Follows / views = 840 / 1.7M = 0.049 % (baseline 0.03 %, target 0.05 % = on target); follows / profile visits = 840 / 5K = 16.8 % (baseline 15 %, target 20 %). Gains were steady every day (no single spike), so follows kept coming after the free cars peak.
   ACTION: repeat this read next Sunday for a like-for-like week-over-week comparison; TT-SERIES-001 still needs per-post profile visits.
   APPROVAL: no (hypothesis).
+
+## 2026-12-07 evening review (Mon) - daily (Buffer TT refresh 05:11 UTC Dec 7, YT 15:06 UTC, IG 04:46 UTC; owner TikTok read 17:10)
+- (2026-12-07 21:50, tiktok_owner + buffer) OBSERVATION: no exact 72 h slideshow read and no exact 24 h video read today. Owner 24 h reads (verdict only at 72 h, Dec 9): best Jason haircuts INTEL #023 2,203 @22.5 h (25 saves, 8 shares, 2 follows); weakest prison tunnel INTEL #003 1,504 @25.6 h (56 saves, 7 shares, 3 follows); Lucia salons #024 2,155 @29.5 h (71 saves, 2 follows). Follows / views: #003 0.20 %, #024 0.093 %, #023 0.091 % (target 0.05 %, baseline 0.03 %); saves / views 3.7 % / 3.3 % / 1.1 %. Video: YT Comet 4,459 @20.1 h (no exact 24 h read); YT/IG Tempesta posted 19:00 UTC, blind. 0 error posts.
+  HYPOTHESIS: small "free / secret reward" and look slideshows convert better per view (follows and saves) than the viral lists (free cars 672 follows / ~1.0M = 0.067 %); per-view conversion, not reach, may be the better daily signal for the 30-day goal.
+  EVIDENCE: 3 owner reads at ~24 h (#003, #023, #024) + 1 viral reference; follows are single digits, so noise is large. Hypothesis only.
+  ACTION: owner 72 h reads Dec 9 for #024/#003/#023 (incl. profile visits for TT-SERIES-001); patch 1.003 #022 72 h Dec 8; YT Tempesta 24 h Dec 8.
+  APPROVAL: no (hypothesis).
