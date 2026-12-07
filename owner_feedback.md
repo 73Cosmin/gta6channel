@@ -54,3 +54,11 @@ APPROVED: YES (owner asked to pass it to the slideshow agent)
 APPLIED: 2026-12-01 (see history/changelog.md)
 
 2026-12-06 OWNER: official-artwork cover rule dropped (more flexible); use the tweet's own images incl. its first slide as cover. -> SKILL.md 6b updated.
+
+DATE: 2026-12-07
+CONTENT: test TT-COVER-003 (official artwork vs gameplay covers)
+FEEDBACK: "Ja" to closing TT-COVER-003 as inconclusive (artwork-cover rule dropped Dec 6)
+ACTION: analytics/experiments.csv TT-COVER-003 status -> done, result inconclusive
+SCOPE: this test only; no rule change
+APPROVED: YES
+APPLIED: 2026-12-07 (see history/changelog.md)

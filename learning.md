@@ -520,3 +520,4 @@ APPROVAL: none needed (inside the running IG 30-day test).
   EVIDENCE: 3 owner reads at ~24 h (#003, #023, #024) + 1 viral reference; follows are single digits, so noise is large. Hypothesis only.
   ACTION: owner 72 h reads Dec 9 for #024/#003/#023 (incl. profile visits for TT-SERIES-001); patch 1.003 #022 72 h Dec 8; YT Tempesta 24 h Dec 8.
   APPROVAL: no (hypothesis).
+- (2026-12-07 22:10, owner) TT-COVER-003 closed as inconclusive (artwork 2/6 vs gameplay 1/6, topics differ; artwork-cover rule dropped Dec 6). Covers stay flexible (source images). APPROVAL: yes (closing only).
