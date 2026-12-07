@@ -1,0 +1,14 @@
+{
+ "footage": "media/raw/yt/tempesta/src.mkv", "footage_offset": 310.0,
+ "vo": "media/raw/yt/tempesta/vo.mp3",
+ "words": "media/raw/yt/tempesta/vo_words.json",
+ "cuts": [[0.0, 39.9, 1.15], [5.0, 4.4, 1.5, 0.5], [9.4, 16.6, 1.5], [14.7, 11.0, 1.4, 0.75], [18.6, 26.7, 1.35, 0.4], [23.9, 32.0, 1.25, 0.5], [25.9, 0.7, 1.2, 0.5], [29.5, 44.5, 1.1, 0.35]],
+ "hook": {"img_t": 46.0, "crop": [0, 160, 1440, 970], "img_gamma": 1.25,
+          "label": "PEGASSI TEMPESTA", "in": 0.0, "out": 4.8, "from": "right"},
+ "hook_y": 840, "caption_y": 1330,
+ "yellow_words": ["FREE", "GARAGE", "TEMPESTA", "THRAX", "RANDY"],
+ "music": "media/music/synthwave_trap_01.mp3", "music_vol": 0.05,
+ "credit": "Footage: @Caspahz (YouTube)",
+ "tail": 0.8,
+ "out": "media/edits/2026-12-07_guide_tempesta_v2.mp4"
+}
