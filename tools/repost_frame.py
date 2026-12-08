@@ -16,13 +16,13 @@ if C.get("style") == "caption":   # funny clips: TikTok-style plain white captio
     from PIL import ImageFilter
     sh = Image.new("RGBA", (W, H), (0, 0, 0, 0)); sd = ImageDraw.Draw(sh); cy = C.get("caption_y", 900)
     for i, t in enumerate(C["title"]):
-        size = 78; f = ImageFont.truetype(F7, size)
+        size = C.get("cap_size", 72); f = ImageFont.truetype(F7, size)
         while d.textlength(t, font=f) > 940: size -= 2; f = ImageFont.truetype(F7, size)
         yy = cy + i * int(size * 1.2); sd.text((W / 2 + 2, yy + 5), t, font=f, fill=(0, 0, 0, 200), anchor="mm", stroke_width=3, stroke_fill=(0, 0, 0, 200))
         sh = sh.filter(ImageFilter.GaussianBlur(0)); 
     ov = Image.alpha_composite(ov, sh.filter(ImageFilter.GaussianBlur(5))); d = ImageDraw.Draw(ov)
     for i, t in enumerate(C["title"]):
-        size = 78; f = ImageFont.truetype(F7, size)
+        size = C.get("cap_size", 72); f = ImageFont.truetype(F7, size)
         while d.textlength(t, font=f) > 940: size -= 2; f = ImageFont.truetype(F7, size)
         d.text((W / 2, cy + i * int(size * 1.2)), t, font=f, fill="white", anchor="mm", stroke_width=3, stroke_fill=(0, 0, 0, 215))
 C_titles = [] if C.get("style") == "caption" else C["title"]

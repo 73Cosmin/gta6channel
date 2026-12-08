@@ -1,16 +1,16 @@
 {
  "src": "media/raw/yt/escape/src.mp4",
  "title": [
-  "bro I'm trying",
-  "to escape MOVE"
+  "bro I'm trying to escape",
+  "MOVE"
  ],
  "pill": "GTA VI / CLIP",
  "credit": "Source: @kabukishirai (X)",
- "band_y": 560,
+ "band_y": 680,
  "brighten": 0.02,
  "gamma": 1.0,
  "out": "media/edits/2026-12-08_escape_move_caption.mp4",
  "crop": "crop=900:720:190:0",
  "style": "caption",
- "caption_y": 730
+ "caption_y": 440
 }
