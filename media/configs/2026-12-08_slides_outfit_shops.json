@@ -1,0 +1,64 @@
+{
+ "out_dir": "media/edits/2026-12-08_slides_outfit_shops",
+ "tag": "LEONIDA INTEL #027",
+ "credit": "SOURCE: @SIRKINGS97715 (X)",
+ "save": "SAVE THIS GUIDE",
+ "slides": [
+  {
+   "cover": true,
+   "img": "media/raw/yt/outfits3/cover.jpg",
+   "crop_x": 0.5,
+   "h1": "MORE OUTFITS",
+   "h2": "JASON & LUCIA",
+   "sub": "Where to buy every look across Leonida.",
+   "swipe": "SWIPE FOR THE SHOPS \u2192"
+  },
+  {
+   "full": true,
+   "img": "media/raw/yt/outfits3/01.jpg"
+  },
+  {
+   "full": true,
+   "img": "media/raw/yt/outfits3/02.jpg"
+  },
+  {
+   "end": true,
+   "img": "brand/artwork/Jason_and_Lucia_Beach.jpg",
+   "h1": "FOLLOW FOR",
+   "h2": "EVERY SECRET",
+   "sub": "Follow for every hidden location in Leonida.",
+   "swipe": "KEEP SWIPING \u2192"
+  },
+  {
+   "full": true,
+   "img": "media/raw/yt/outfits3/03.jpg"
+  },
+  {
+   "full": true,
+   "img": "media/raw/yt/outfits3/04.jpg"
+  },
+  {
+   "full": true,
+   "img": "media/raw/yt/outfits3/05.jpg"
+  },
+  {
+   "full": true,
+   "img": "media/raw/yt/outfits3/06.jpg"
+  },
+  {
+   "full": true,
+   "img": "media/raw/yt/outfits3/07.jpg"
+  },
+  {
+   "full": true,
+   "img": "media/raw/yt/outfits3/08.jpg"
+  },
+  {
+   "end": true,
+   "img": "brand/artwork/Official_Cover_Art.jpg",
+   "h1": "WHICH LOOK",
+   "h2": "ARE YOU COPYING?",
+   "sub": "Pick one: which outfit would you buy first?"
+  }
+ ]
+}

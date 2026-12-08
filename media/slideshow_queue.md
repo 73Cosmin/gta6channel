@@ -80,3 +80,7 @@ INTEL #016 Belville -> Dec 6 11:30 (6b140531), INTEL #017 Catalan Key -> Dec 6 1
 - INTEL #025 Jason & Lucia matching tattoos (X @its_faid, 5 tweet images, card bleed, 11 slides): media/edits/2026-12-06_slides_couple_tattoos - handed to Upload-Änderungen (Dec 6).
 
 - FILES #002 Papa's secret room (Watson Bay conspiracy board, X @kiminino72, 10 tweet images, card bleed, 12 slides): media/edits/2026-12-06_slides_papas_secret_room - handed to Upload-Änderungen (Dec 6).
+
+- INTEL #026 8 free garages (X @gta6newshub, 9 tweet images, card full, 11 slides): media/edits/2026-12-08_slides_free_garages - handed to Upload-Änderungen (Dec 8, order 1 of 3).
+- FILES #003 5 secret quests with no map marker (X @godmotherfyi, 7 tweet images, card full, 9 slides): media/edits/2026-12-08_slides_secret_quests - handed to Upload-Änderungen (Dec 8, order 2 of 3).
+- INTEL #027 outfit shops for Jason & Lucia (X @sirkings97715, 8 tweet images, card full, 11 slides): media/edits/2026-12-08_slides_outfit_shops - handed to Upload-Änderungen (Dec 8, order 3 of 3).
