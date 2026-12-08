@@ -12,7 +12,21 @@ pf = ImageFont.truetype(F8, 30); pw = d.textlength(C["pill"], font=pf)
 d.rounded_rectangle((130, 322, 130 + pw + 40, 322 + 54), 27, fill=(14, 12, 24, 190))
 d.rectangle((142, 336, 147, 362), fill=(94, 230, 200)); d.text((160, 349), C["pill"].lstrip("▍"), font=pf, fill=(94, 230, 200), anchor="lm")
 y = 400
-for t in C["title"]:
+if C.get("style") == "caption":   # funny clips: TikTok-style plain white caption with outline, over the footage (owner 2026-12-08)
+    from PIL import ImageFilter
+    sh = Image.new("RGBA", (W, H), (0, 0, 0, 0)); sd = ImageDraw.Draw(sh); cy = C.get("caption_y", 900)
+    for i, t in enumerate(C["title"]):
+        size = 78; f = ImageFont.truetype(F7, size)
+        while d.textlength(t, font=f) > 940: size -= 2; f = ImageFont.truetype(F7, size)
+        yy = cy + i * int(size * 1.2); sd.text((W / 2 + 2, yy + 5), t, font=f, fill=(0, 0, 0, 200), anchor="mm", stroke_width=3, stroke_fill=(0, 0, 0, 200))
+        sh = sh.filter(ImageFilter.GaussianBlur(0)); 
+    ov = Image.alpha_composite(ov, sh.filter(ImageFilter.GaussianBlur(5))); d = ImageDraw.Draw(ov)
+    for i, t in enumerate(C["title"]):
+        size = 78; f = ImageFont.truetype(F7, size)
+        while d.textlength(t, font=f) > 940: size -= 2; f = ImageFont.truetype(F7, size)
+        d.text((W / 2, cy + i * int(size * 1.2)), t, font=f, fill="white", anchor="mm", stroke_width=3, stroke_fill=(0, 0, 0, 215))
+C_titles = [] if C.get("style") == "caption" else C["title"]
+for t in C_titles:
     size = 72; f = ImageFont.truetype(F8, size)
     while d.textlength(t, font=f) > 780: size -= 2; f = ImageFont.truetype(F8, size)
     w = d.textlength(t, font=f); x = (W - w) / 2
