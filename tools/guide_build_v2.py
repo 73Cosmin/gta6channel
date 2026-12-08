@@ -196,7 +196,7 @@ for i, ch_ in enumerate(chunks):
     ws = [fnt.getlength(w) for w in words]; total = sum(ws) + sp * (len(words) - 1)
     x = (1080 - total) / 2
     for k, w in enumerate(words):
-        col = ("0x5EE6C8" if BR else "0xFFE81F") if k in hi else "white"
+        col = C.get("caption_color", "0x5EE6C8" if BR else "0xFFE81F") if k in hi else "white"
         dr.append(f"drawtext=fontfile={PF}:text='{esc(w)}':fontsize={fsz}:fontcolor={col}:borderw=3:bordercolor=black@0.85:"
                   f"shadowx=0:shadowy=5:shadowcolor=black@0.55:x={x:.0f}:y={cy}-ascent:"
                   f"enable='gte(t,{st:.3f})*lt(t,{en:.3f})'")
