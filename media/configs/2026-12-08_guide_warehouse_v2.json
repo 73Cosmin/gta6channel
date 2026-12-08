@@ -12,25 +12,25 @@
    0.5
   ],
   [
-   4.24,
+   3.68,
    1.6,
    1.1,
    0.5
   ],
   [
-   12.9,
+   12.4,
    17.5,
    1.6,
    0.5
   ],
   [
-   17.2,
+   16.6,
    28.0,
    1.7,
    0.5
   ],
   [
-   20.8,
+   18.98,
    34.5,
    1.5,
    0.5
@@ -46,20 +46,21 @@
   ],
   "crop_ref_w": 1080,
   "img_gamma": 1.8,
-  "label": "KALINGA .50 PISTOL",
+  "label": "STRONGEST PISTOL IN GTA 6",
   "in": 0.0,
-  "out": 4.0,
+  "out": 3.6,
   "from": "right"
  },
  "hook_y": 840,
  "caption_y": 1330,
  "yellow_words": [
-  "KALINGA",
+  "STRONGEST",
   "PISTOL",
   "789987",
   "031462",
   "ACR",
-  "BALSERO"
+  "BALSERO",
+  "KALINGA"
  ],
  "music": "media/music/synthwave_trap_01.mp3",
  "music_vol": 0.05,
