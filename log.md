@@ -589,3 +589,5 @@
 
 - ~02:12 (Dec 8) AUTO (standing order "etwas von der slideshow session"): owner own edit "escape MOVE" (orig @kabukishirai) -> automatic Dec 8 14:30 on TikTok (6b17590f), Instagram Reel (6b175911), YouTube Short (6b175914). QA PASS with WARN (loudness -22, opening luma 79). Real gameplay, isAiGenerated false.
 - Dec 8 (Slideshows session): built INTEL #026 free garages, FILES #003 secret quests, INTEL #027 outfit shops from owner links; other creators' handle rows/footers removed (tools/clean_src.py). Also videos: radio hidden message, escape clip (repost_frame.py). Handed to Upload agent.
+
+- ~02:20 (Dec 8) AUTO (standing order): 3 slideshows as TT reminders in owner order: INTEL #026 free garages Dec 8 18:30 (6b175a65), FILES #003 secret quests Dec 9 11:30 (6b175a68), INTEL #027 outfit shops Dec 9 14:30 (6b175a6a). Sound Flower In A Hurricane. Dec 8 11:30/14:30 are taken by the videos.
