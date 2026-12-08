@@ -84,3 +84,6 @@ INTEL #016 Belville -> Dec 6 11:30 (6b140531), INTEL #017 Catalan Key -> Dec 6 1
 - INTEL #026 8 free garages (X @gta6newshub, 9 tweet images, card full, 11 slides): media/edits/2026-12-08_slides_free_garages - handed to Upload-Änderungen (Dec 8, order 1 of 3).
 - FILES #003 5 secret quests with no map marker (X @godmotherfyi, 7 tweet images, card full, 9 slides): media/edits/2026-12-08_slides_secret_quests - handed to Upload-Änderungen (Dec 8, order 2 of 3).
 - INTEL #027 outfit shops for Jason & Lucia (X @sirkings97715, 8 tweet images, card full, 11 slides): media/edits/2026-12-08_slides_outfit_shops - handed to Upload-Änderungen (Dec 8, order 3 of 3).
+
+- FILES #004 8 secrets you missed (X @its_faid, 9 tweet images, card full, 11 slides): media/edits/2026-12-08_slides_8_secrets - handed to Upload-Änderungen (Dec 8, order 1 of 2).
+- INTEL #028 coolest masks + where to get them (X @r4jjesh, 10 tweet images, card full, 12 slides): media/edits/2026-12-08_slides_coolest_masks - handed to Upload-Änderungen (Dec 8, order 2 of 2).
