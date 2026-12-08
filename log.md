@@ -586,3 +586,5 @@
 - ~01:54 (Dec 8) OWNER: video "Hidden message in GTA 6 radio" (fan find @GTAClipperLive, rumor/fan discovery, real footage, isAiGenerated false) scheduled TikTok AUTOMATIC Dec 8 11:30 (6b17551e). QA PASS with WARNs (opening luma 76 <90, frozen stills), accepted by owner. Only TikTok (no other platform asked). Owner clarified: earlier "delete videos in drafts" only meant the videos in drafts at that time, not all videos.
 
 - ~01:55 (Dec 8) OWNER: radio hidden message video also on YouTube Short (6b17554a, title "Hidden message in GTA 6 radio #gta6", cat 20) and Instagram Reel (6b17554c), both automatic Dec 8 11:30. Owner exception: platform_rules says no creator clips on YT/IG; owner decision wins for this post only.
+
+- ~02:12 (Dec 8) AUTO (standing order "etwas von der slideshow session"): owner own edit "escape MOVE" (orig @kabukishirai) -> automatic Dec 8 14:30 on TikTok (6b17590f), Instagram Reel (6b175911), YouTube Short (6b175914). QA PASS with WARN (loudness -22, opening luma 79). Real gameplay, isAiGenerated false.
