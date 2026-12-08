@@ -26,4 +26,4 @@ fc = (f"[0:v]split[a][c];[a]scale=1080:1920:force_original_aspect_ratio=increase
       f"[bg][fg]overlay=0:{by}[m];[m][1:v]overlay=0:0,{video_mark()}[v]")
 subprocess.check_call(["ffmpeg", "-y", "-v", "error", "-i", C["src"], "-i", "/tmp/repost_ov.png", "-filter_complex", fc,
     "-map", "[v]", "-map", "0:a", "-c:v", "libx264", "-crf", "18", "-preset", "medium", "-pix_fmt", "yuv420p", "-r", "30",
-    "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", C["out"]])
+    "-af", "loudnorm=I=-14:TP=-1.5", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", C["out"]])
