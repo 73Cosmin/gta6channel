@@ -22,7 +22,7 @@ cf = ImageFont.truetype(F7, 18); d.text((124, 1545), C["credit"], font=cf, fill=
 ov.save("/tmp/repost_ov.png")
 by = C.get("band_y", 600); b = C.get("brighten", 0.06)
 fc = (f"[0:v]split[a][c];[a]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=40:6,eq=brightness=-0.05:saturation=1.3[bg];"
-      f"[c]scale=1080:-2:flags=lanczos,unsharp=5:5:0.6,eq=brightness={b}:contrast=1.08:gamma={C.get("gamma",1.12)}[fg];"
+      f"[c]{C.get("crop","null")},scale=1080:-2:flags=lanczos,unsharp=5:5:0.6,eq=brightness={b}:contrast=1.08:gamma={C.get("gamma",1.12)}[fg];"
       f"[bg][fg]overlay=0:{by}[m];[m][1:v]overlay=0:0,{video_mark()}[v]")
 subprocess.check_call(["ffmpeg", "-y", "-v", "error", "-i", C["src"], "-i", "/tmp/repost_ov.png", "-filter_complex", fc,
     "-map", "[v]", "-map", "0:a", "-c:v", "libx264", "-crf", "18", "-preset", "medium", "-pix_fmt", "yuv420p", "-r", "30",
