@@ -84,7 +84,7 @@ for i, cut in enumerate(cuts[1:], 1):
 # 1) segments: zoomed crop 1080x1500 per cut
 cuts = merged
 lst = os.path.join(tmp, "list.txt")
-bw = int(round(BAND_H * 16 / 9 / 2)) * 2
+bw = int(round(BAND_H * C.get("src_aspect", 16 / 9) / 2)) * 2   # src_aspect 1.0 = square source
 with open(lst, "w") as L:
     for i, cut in enumerate(cuts):
         vt, src = cut[0], cut[1]
