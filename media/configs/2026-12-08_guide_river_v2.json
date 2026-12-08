@@ -1,0 +1,14 @@
+{
+ "footage": "media/raw/yt/river/clean.mp4", "footage_offset": 0.0, "src_aspect": 0.870,
+ "vo": "media/raw/yt/river/vo.mp3",
+ "words": "media/raw/yt/river/vo_words.json",
+ "cuts": [[0.0, 0.0, 1.05, 0.5], [20.4, 36.0, 1.1, 0.5], [25.5, 45.0, 1.1, 0.5]],
+ "hook": {"img_t": 57.5, "crop": [30, 5, 546, 295], "crop_ref_w": 576, "img_gamma": 1.1,
+          "label": "DRX PISTOL", "in": 0.0, "out": 3.9, "from": "right"},
+ "hook_y": 620, "caption_y": 1000,
+ "yellow_words": ["DRAIN", "RIVER", "DRX", "PISTOL", "METEORITES", "LEVER"],
+ "music": "media/music/synthwave_trap_01.mp3", "music_vol": 0.05,
+ "credit": "Footage: @sayonalra (X)",
+ "tail": 0.8,
+ "out": "media/edits/2026-12-08_guide_river_v2.mp4"
+}
