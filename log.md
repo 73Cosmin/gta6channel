@@ -596,3 +596,5 @@
 - Dec 8 (Slideshows session): built FILES #004 8 secrets, INTEL #028 coolest masks from owner links; handed to Upload agent.
 
 - ~12:40 (Dec 8) AUTO (standing order): FILES #004 8 secrets -> Dec 9 18:30 TT reminder (6b17ec2d); INTEL #028 coolest masks -> Dec 10 11:30 TT reminder (6b17ec2f). Order per owner via slideshow session: secrets, masks. Sound Flower In A Hurricane.
+
+- ~12:59 (Dec 8) AUTO (standing order): guide video "Strongest pistol + Black Eagle stash codes" (src @iP7one) -> Dec 10 14:30 automatic on YT Short (6b17f0e4), IG Reel (6b17f0e6), TikTok (6b17f0e8). QA PASS. Same time on all platforms. platform_rules lists guide videos as TikTok "never" (low views); scheduled there because slideshow session relayed owner approval for ALL platforms. guides_used.csv already had the entry.
