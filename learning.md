@@ -521,3 +521,10 @@ APPROVAL: none needed (inside the running IG 30-day test).
   ACTION: owner 72 h reads Dec 9 for #024/#003/#023 (incl. profile visits for TT-SERIES-001); patch 1.003 #022 72 h Dec 8; YT Tempesta 24 h Dec 8.
   APPROVAL: no (hypothesis).
 - (2026-12-07 22:10, owner) TT-COVER-003 closed as inconclusive (artwork 2/6 vs gameplay 1/6, topics differ; artwork-cover rule dropped Dec 6). Covers stay flexible (source images). APPROVAL: yes (closing only).
+
+## 2026-12-08 evening review (Tue) - daily (Buffer TT refresh 04:12 UTC Dec 8, YT 16:32 UTC, IG 03:46 UTC)
+- (2026-12-08 21:50, buffer) OBSERVATION: no exact 72 h slideshow read and no exact 24 h video read today (TT refresh landed before every 72 h mark). Nearest slideshow 72 h reads, NOT full windows: best patch 1.003 INTEL #022 5,807 @59.5 h (reach 5,139, avg 15.5 s, but only 1 share); weakest Watson Bay city guide 1,251 @62.6 h (1 share, avg 9.7 s). Late reads: Key Lento 1,677 @89 h, easter eggs P1 1,586 @85 h, Capri 1,582 @82 h. Videos (no 24 h window): YT Tempesta guide 1,955 @21.5 h vs YT Comet 4,459 @20.1 h; today's owner videos YT escape clip 1,428 @3.0 h (views_3h, technical check), YT radio message 1,251 @6.0 h. Couple tattoos INTEL #025 9,850 @13.9 h (34 shares, avg 14.5 s) is the strongest early start since hairstyles. TT radio/escape copies and IG Reels of today are blind (refresh before posting), not zero. 0 error posts.
+  HYPOTHESIS: news/explainer slideshows (patch 1.003) hold watch time (15.5 s) and reach but are not shared (1 share in 5.8K), while look topics (tattoos, hairstyles) are shared 20-30x more per view; shares may be what pushes look posts past the 5K tier.
+  EVIDENCE: patch #022 (1 share / 5,807) vs tattoos #025 (34 / 9,850 @14 h) and hairstyles #008 (447 / 77.6K); 3 posts, topics and ages differ. Hypothesis only.
+  ACTION: owner 72 h reads Dec 9 for #024/#003/#023 (incl. profile visits for TT-SERIES-001) and 24 h reads for #025 tattoos, FILES #002 secret room, INTEL #026 free garages; YT Tempesta/radio/escape 24 h on the next YT refresh.
+  APPROVAL: no (hypothesis).
