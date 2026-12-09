@@ -175,9 +175,11 @@ for i, s in enumerate(C["segments"]):
 # ---------- end card ----------
 if C.get("end_card"):
     ec = Image.new("RGB", (W, H), (4, 4, 8)); d = ImageDraw.Draw(ec); f1 = ImageFont.truetype(TT8, int(H * 0.035)); f2 = ImageFont.truetype(pricedown(), int(H * 0.09))
-    l1, l2 = C["end_card"]
+    l1, l2 = C["end_card"][:2]
     d.text((W / 2, H * 0.47), l1, font=f1, fill=(255, 255, 255), anchor="ms")
     d.text((W / 2, H * 0.47 + H * 0.085), l2, font=f2, fill=(255, 255, 255), anchor="ms", stroke_width=3, stroke_fill=(30, 10, 30))
+    if len(C["end_card"]) > 2:   # optional series line under the name (brand_rules: 'LEONIDA AFTER DARK')
+        d.text((W / 2, H * 0.47 + H * 0.15), C["end_card"][2], font=ImageFont.truetype(TT8, int(H * 0.03)), fill=(0x5E, 0xE6, 0xC8), anchor="ms")
     ep = os.path.join(tmp, "end.png"); ec.save(ep); ed = float(C.get("end_secs", 2.0))
     es = os.path.join(tmp, "end.mp4")
     run("ffmpeg", "-v", "error", "-y", "-loop", "1", "-framerate", FPS, "-t", f"{ed:.3f}", "-i", ep, "-vf", "format=yuv420p",

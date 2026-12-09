@@ -1,0 +1,23 @@
+{
+ "out": "media/edits/2026-12-09_afterdark_bonnie_clyde.mp4",
+ "size": [1440, 1080], "fps": 60,
+ "music": "media/music/phonk_mentality_01.mp3", "music_start": 0.0,
+ "grade": "teal_orange", "lights": true,
+ "end_card": ["MADE BY", "NE0N", "LEONIDA AFTER DARK"], "end_secs": 2.0,
+ "segments": [
+  {"src": "media/official/trailer2_landscape_clean.mp4", "a": 64.2, "dur": 1.05, "zoom": [1.0, 1.12], "tilt": [-1.5, 1.0], "stars": 1, "gamma": 1.15},
+  {"src": "media/official/trailer2_landscape_clean.mp4", "a": 67.0, "dur": 1.05, "zoom": [1.05, 1.15], "tilt": [1.5, -1.0], "stars": 1, "trans": "flash"},
+  {"src": "media/official/trailer2_landscape_clean.mp4", "a": 96.3, "dur": 1.05, "zoom": [1.0, 1.12], "tilt": [-2, 1], "stars": 2, "trans": "whip"},
+  {"src": "media/official/trailer2_landscape_clean.mp4", "a": 100.3, "dur": 1.05, "zoom": [1.05, 1.18], "tilt": [2, -1], "stars": 2, "trans": "flash"},
+  {"src": "media/official/trailer2_landscape_clean.mp4", "a": 111.2, "dur": 1.5, "zoom": [1.0, 1.12], "tilt": [-1.5, 1.5], "stars": 3, "gamma": 1.2, "trans": "whip"},
+  {"src": "brand/artwork/Jason_and_Lucia_Robbery.jpg", "dur": 1.6, "zoom": [1.0, 1.1], "tilt": [1, -1], "stars": 4, "word": {"text": "wanted", "stars": 4, "t": [0.15, 1.5]}, "trans": "flash"},
+  {"src": "media/official/trailer2_landscape_clean.mp4", "a": 117.9, "dur": 1.0, "zoom": [1.05, 1.2], "tilt": [-2, 2], "shake": 6, "stars": 4, "trans": "flash"},
+  {"src": "media/official/trailer2_landscape_clean.mp4", "a": 121.3, "dur": 1.3, "zoom": [1.0, 1.14], "tilt": [2, -1], "stars": 5, "gamma": 1.25, "trans": "whip"},
+  {"src": "media/official/trailer2_landscape_clean.mp4", "a": 138.3, "dur": 1.2, "zoom": [1.0, 1.12], "tilt": [-1.5, 1.5], "shake": 4, "stars": 5, "trans": "whip"},
+  {"src": "media/official/trailer2_landscape_clean.mp4", "a": 140.3, "dur": 1.3, "zoom": [1.05, 1.15], "tilt": [1.5, -1.5], "stars": 5, "trans": "zoom"},
+  {"src": "media/official/trailer2_landscape_clean.mp4", "a": 144.0, "dur": 1.3, "zoom": [1.0, 1.15], "tilt": [-2, 1], "stars": 6, "gamma": 1.25, "word": {"text": "down", "t": [0.1, 1.1]}, "trans": "flash"},
+  {"src": "media/official/trailer2_landscape_clean.mp4", "a": 147.4, "dur": 1.0, "zoom": [1.0, 1.12], "tilt": [2, -1], "shake": 5, "stars": 6, "trans": "whip"},
+  {"src": "media/official/trailer2_landscape_clean.mp4", "a": 149.3, "dur": 1.6, "zoom": [1.0, 1.1], "tilt": [-1, 1], "stars": 6, "gamma": 1.15, "trans": "fade"},
+  {"src": "media/official/trailer2_landscape_clean.mp4", "a": 153.8, "dur": 2.0, "zoom": [1.0, 1.08], "tilt": [0.5, -0.5], "stars": 6, "trans": "fade"}
+ ]
+}
