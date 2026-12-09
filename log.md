@@ -610,3 +610,5 @@
 - Dec 9 (Slideshows session): built INTEL #029 adult spots from owner link; handed to Upload agent. River guide AI upscale running in background.
 
 - ~19:29 (Dec 9) AUTO (standing order): INTEL #029 adult entertainment spots (8 slides) -> Dec 10 18:30 TT reminder (6b199dcc). Sound Flower In A Hurricane. Note: suggestive (clothed) cover, TikTok moderation risk; owner to watch for a restriction after posting.
+
+- ~19:45 (Dec 9) OWNER: asked where the AFTER DARK video (6b1906e2, built by the 08:34 content run) came from -> deleted it from Buffer and told the content run to stop building AFTER DARK edits (slot 22:00 disabled, see history/changelog.md).

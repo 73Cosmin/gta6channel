@@ -62,3 +62,6 @@ ACTION: analytics/experiments.csv TT-COVER-003 status -> done, result inconclusi
 SCOPE: this test only; no rule change
 APPROVED: YES
 APPLIED: 2026-12-07 (see history/changelog.md)
+
+## 2026-12-09
+- AFTER DARK edits: owner does not want the content run to build them on its own ("sowas nicht mehr"). Applied to: config/publishing_schedule.json (22:00 slot disabled), strategy/current_strategy.md, config/platform_rules.json, .claude/skills/edit/SKILL.md.

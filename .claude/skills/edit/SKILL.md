@@ -42,7 +42,7 @@ Copy of the analysis frames: media/raw/yt/editref/ (gitignored).
    flash on explosions, whip between locations, words max 2-3, artwork match cut in the middle.
 5. **Build**: `python3 tools/edit_build.py media/configs/<date>_edit_<slug>.json` (~1 min for 20 s).
 6. **Check**: `python3 tools/qa_check.py <out.mp4>`, then read 4+ frames (first frame bright, a transition, the artwork cut, the end) and play the audio sync.
-7. **Publish** (series **LEONIDA AFTER DARK**, end card 'MADE BY / NE0N' + 'LEONIDA AFTER DARK'): TikTok VIDEO at the AFTER DARK
+7. **Publish** (owner-requested edits only; the content run never starts an AFTER DARK edit by itself, owner rule 2026-12-09) (series **LEONIDA AFTER DARK**, end card 'MADE BY / NE0N' + 'LEONIDA AFTER DARK'): TikTok VIDEO at the AFTER DARK
    slot from config/publishing_schedule.json (automatic; the owner can swap the sound in-app - suggest the trending sound in the final
    message), YouTube Shorts only if it is OWN footage (no creator footage on YT). Caption = short tease/question like
    the reference ("best mission..?" style) + max 4 hashtags (#gta6 #gtaedit #grandtheftauto6 #fyp). Credit footage

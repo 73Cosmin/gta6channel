@@ -72,12 +72,8 @@
           "format": "edit",
           "scheduling": "automatic",
           "required": false,
-          "days": [
-            "Wed",
-            "Fri",
-            "Sat"
-          ],
-          "note": "/edit vibe edit, 3 per week; other days empty"
+          "days": [],
+          "note": "DISABLED by owner 2026-12-09: the content run builds NO AFTER DARK edits on its own. Only when the owner asks for one (/edit) or hands one over."
         }
       ]
     },
