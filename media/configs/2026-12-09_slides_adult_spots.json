@@ -1,0 +1,52 @@
+{
+ "out_dir": "media/edits/2026-12-09_slides_adult_spots",
+ "tag": "LEONIDA INTEL #029",
+ "credit": "SOURCE: @NASTIK_BHAI (X)",
+ "save": "SAVE THIS LIST",
+ "slides": [
+  {
+   "cover": true,
+   "img": "media/raw/yt/kids/clean/cover.jpg",
+   "crop_x": 0.5,
+   "h1": "ADULT SPOTS",
+   "h2": "IN GTA 6",
+   "sub": "Every 18+ location with the exact map spot.",
+   "swipe": "SWIPE FOR THE SPOTS \u2192"
+  },
+  {
+   "full": true,
+   "img": "media/raw/yt/kids/clean/02.jpg"
+  },
+  {
+   "full": true,
+   "img": "media/raw/yt/kids/clean/03.jpg"
+  },
+  {
+   "end": true,
+   "img": "brand/artwork/Vice_City_Postcard.jpg",
+   "h1": "FOLLOW FOR",
+   "h2": "EVERY SECRET",
+   "sub": "Follow for every hidden location in Leonida.",
+   "swipe": "KEEP SWIPING \u2192"
+  },
+  {
+   "full": true,
+   "img": "media/raw/yt/kids/clean/04.jpg"
+  },
+  {
+   "full": true,
+   "img": "media/raw/yt/kids/clean/05.jpg"
+  },
+  {
+   "full": true,
+   "img": "media/raw/yt/kids/clean/06.jpg"
+  },
+  {
+   "end": true,
+   "img": "brand/artwork/Official_Cover_Art.jpg",
+   "h1": "WHICH SPOT",
+   "h2": "ARE YOU VISITING?",
+   "sub": "Delights, Nate's Bar or the villa? Tell me \ud83d\udc47"
+  }
+ ]
+}
