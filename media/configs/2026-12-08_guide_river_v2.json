@@ -1,5 +1,5 @@
 {
- "footage": "media/raw/yt/river/clean2.mp4",
+ "footage": "media/raw/yt/river/upscaled.mp4",
  "footage_offset": 0.0,
  "src_aspect": 0.87,
  "vo": "media/raw/yt/river/vo.mp3",
@@ -27,12 +27,12 @@
  "hook": {
   "img_t": 57.5,
   "crop": [
-   30,
-   40,
-   546,
-   330
+   60,
+   80,
+   1092,
+   660
   ],
-  "crop_ref_w": 576,
+  "crop_ref_w": 1152,
   "img_gamma": 1.1,
   "label": "DRX PISTOL",
   "in": 0.0,
