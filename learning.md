@@ -528,3 +528,10 @@ APPROVAL: none needed (inside the running IG 30-day test).
   EVIDENCE: patch #022 (1 share / 5,807) vs tattoos #025 (34 / 9,850 @14 h) and hairstyles #008 (447 / 77.6K); 3 posts, topics and ages differ. Hypothesis only.
   ACTION: owner 72 h reads Dec 9 for #024/#003/#023 (incl. profile visits for TT-SERIES-001) and 24 h reads for #025 tattoos, FILES #002 secret room, INTEL #026 free garages; YT Tempesta/radio/escape 24 h on the next YT refresh.
   APPROVAL: no (hypothesis).
+
+## 2026-12-09 evening review (Wed) - daily (Buffer TT refresh 03:59 UTC Dec 9, YT 18:29 UTC, IG 02:47 UTC)
+- (2026-12-09 21:50, buffer) OBSERVATION: no exact 24 h video read and no exact 72 h slideshow read (TT refresh before every 72 h mark; the owner's 72 h reads of INTEL #024/#003/#023 are still missing). Only YT refreshed today. Best (late 24 h reads, no window): YT NPC "bro I'm trying to escape" 25,907 @29.0 h (375 likes, 9 comments, ER 1.48 %) vs the same clip on TT 270 @14.5 h and IG 0. Weakest: YT radio hidden message 1,458 @32.0 h (41 likes). Exact-ish 72 h: YT Comet 6,492 @71.5 h; YT Tempesta 10,831 @47.4 h; river-drain guide 1,626 @12.5 h (too early). TT slideshows nearest 72 h: haircuts #023 2,706 @58.3 h, Lucia #024 2,376 @65.4 h, prison tunnel #003 1,762 @61.4 h. 0 posts in error status.
+  HYPOTHESIS: on YouTube the funny NPC clip reaches ~6-16x the guide Shorts (Comet 4.5K, radio 1.5K) while the same clip stalled on TT/IG, so platform fit matters more than the clip alone; YT may reward funny/short loops over how-to guides.
+  EVIDENCE: 1 funny clip (YT 25.9K / TT 270 / IG 0) vs 4 YT guides/mystery (1.5K-10.8K); ages 29-71 h, topics differ. Hypothesis only.
+  ACTION: owner 72 h reads of #024/#003/#023 (profile visits for TT-SERIES-001) + 24 h reads of #025, FILES #002, INTEL #026; keep watching YT funny clips vs guides (no new test started).
+  APPROVAL: no (hypothesis).

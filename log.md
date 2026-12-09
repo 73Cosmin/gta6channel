@@ -612,3 +612,4 @@
 - ~19:29 (Dec 9) AUTO (standing order): INTEL #029 adult entertainment spots (8 slides) -> Dec 10 18:30 TT reminder (6b199dcc). Sound Flower In A Hurricane. Note: suggestive (clothed) cover, TikTok moderation risk; owner to watch for a restriction after posting.
 
 - ~19:45 (Dec 9) OWNER: asked where the AFTER DARK video (6b1906e2, built by the 08:34 content run) came from -> deleted it from Buffer and told the content run to stop building AFTER DARK edits (slot 22:00 disabled, see history/changelog.md).
+- 21:55 evening review (Dec 9, Wed): validate_rules READY. Buffer list_posts (sent Dec 2-9, metrics; TT 03:59 UTC, YT 18:29, IG 02:47): YT notes on 5 rows (Comet views_72h 6,492 @71.5 h; escape 25,907 @29 h; Tempesta 10,831 @47 h; radio 1,458 @32 h; river 1,626 @12.5 h); no new TT/IG refresh; 0 error posts; opusclip_get_usage tool not available in this session. learning.md entry + TT-SERIES-001 note.
