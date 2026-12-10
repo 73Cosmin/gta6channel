@@ -528,3 +528,10 @@ APPROVAL: none needed (inside the running IG 30-day test).
   EVIDENCE: patch #022 (1 share / 5,807) vs tattoos #025 (34 / 9,850 @14 h) and hairstyles #008 (447 / 77.6K); 3 posts, topics and ages differ. Hypothesis only.
   ACTION: owner 72 h reads Dec 9 for #024/#003/#023 (incl. profile visits for TT-SERIES-001) and 24 h reads for #025 tattoos, FILES #002 secret room, INTEL #026 free garages; YT Tempesta/radio/escape 24 h on the next YT refresh.
   APPROVAL: no (hypothesis).
+
+## 2026-12-10 evening review (Thu) - daily (Buffer TT refresh 02:14 UTC Dec 10, YT 18:29 UTC Dec 9, IG 01:47 UTC Dec 10)
+- (2026-12-10 21:50, buffer) OBSERVATION: no exact 24 h video or 72 h slideshow read (refreshes land before every mark). Nearest reads: best slideshow tattoos INTEL #025 41,912 @59.9 h (3,143 likes, 225 shares = 0.54 % shares/views, reach 24.8K, avg 16.35 s); weakest recent slideshow prison tunnel INTEL #003 1,885 @83.7 h (7 shares, avg 9.8 s); #024 2,483 @87.6 h, #023 2,884 @80.5 h. Videos (past 24 h, notes only): YT "bro I'm trying to escape" 25,907 @29 h (375 likes) vs same clip TT 340 @36.7 h; YT Tempesta 10,831 @47.5 h; YT radio message 1,458 @32 h; YT river drain 1,626 @12.5 h (24 h not yet read). 0 error posts.
+  HYPOTHESIS: a 12 s funny NPC clip fits YouTube Shorts' swipe feed (76x its TT views) while the same clip stalls on TikTok; look/couple topics keep winning on shares (225 per 42K) while news/guide slideshows stall at ~2K.
+  EVIDENCE: escape clip YT vs TT (1 clip), tattoos vs #003/#023/#024 (4 slideshows); windows not exact, topics differ. Hypothesis only.
+  ACTION: owner 72 h read of tattoos #025 (profile visits / follows) and 24 h of masks, pistol; next YT refresh for river drain 24 h; TT-SERIES-001 unchanged (no profile visits yet).
+  APPROVAL: no (hypothesis).

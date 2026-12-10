@@ -614,3 +614,5 @@
 - ~19:45 (Dec 9) OWNER: asked where the AFTER DARK video (6b1906e2, built by the 08:34 content run) came from -> deleted it from Buffer and told the content run to stop building AFTER DARK edits (slot 22:00 disabled, see history/changelog.md).
 
 - ~23:00 (Dec 9) OWNER chose variant A: river drain / DRX pistol guide (2026-12-08_guide_river_v2.mp4, src @sayonalra) NOT again on YouTube (YT 07:00 Dec 9 already sent by content run); scheduled TikTok (6b19cf5c) + Instagram Reel (6b19cf5e) automatic Dec 11 11:30, same time.
+
+- 21:45 evening review (Dec 10, Thu): validate_rules READY (v7). Buffer list_posts (sent Dec 3-10, metrics; TT refresh 02:14 UTC, YT 18:29 UTC Dec 9, IG 01:47 UTC): no exact 24 h/72 h window -> notes on 25 scoreboard rows, 8 rows added (Dec 9-10 posts), AFTER DARK row marked deleted. 0 error posts. OpusClip tool not available in this session (credit not checked). experiments.csv TT-SERIES-001 note; learning.md daily entry.
