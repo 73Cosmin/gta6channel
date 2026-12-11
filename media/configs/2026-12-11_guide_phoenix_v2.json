@@ -1,0 +1,14 @@
+{
+ "footage": "media/raw/yt/nitro/src.mkv", "footage_offset": 288.0,
+ "vo": "media/raw/yt/nitro/vo.mp3",
+ "words": "media/raw/yt/nitro/vo_words.json",
+ "cuts": [[0.0, 10.0, 1.5], [7.08, 12.3, 1.3, 0.8], [11.6, 18.0, 1.5], [14.7, 20.6, 1.8], [17.5, 24.5, 1.8]],
+ "hook": {"img_t": 11.0, "crop": [300, 0, 1920, 1000], "img_gamma": 1.3,
+          "label": "IMPONTE BLOODBATH PHOENIX", "in": 0.0, "out": 3.6, "from": "right"},
+ "hook_y": 840, "caption_y": 1330,
+ "yellow_words": ["MAXED", "NITROUS", "PHOENIX", "3,550", "TRACKER"],
+ "music": "media/music/synthwave_trap_01.mp3", "music_vol": 0.05,
+ "credit": "Footage: @Caspahz (YouTube)",
+ "tail": 0.8,
+ "out": "media/edits/2026-12-11_guide_phoenix_v2.mp4"
+}
