@@ -1,0 +1,26 @@
+{
+ "src": "media/raw/yt/supercars/src.mkv",
+ "out_dir": "media/raw/yt/supercars/v2out",
+ "credit": "Source: @SurvittStudios (YouTube)",
+ "total": 10,
+ "item_index": [2, 3, 5, 6, 7, 8, 9],
+ "brand": {"tag": "LEONIDA INTEL #030"},
+ "cover": {"img": ["media/raw/yt/supercars/fr/94.jpg", 0, 1800], "title": ["x"], "sub": "x"},
+ "items": [
+  {"name": "TSUNAMI ZORRUSSO", "car_img": ["media/raw/yt/supercars/fr/26.jpg", 0, 1800], "cx": 0.62, "map_img": ["media/raw/yt/supercars/fr/41.jpg", 200, 1840], "mcx": 0.5,
+   "info": "TOUGHEST SUPERCAR - REGISTER $87,400", "where": "PEACOCK ESTATES - GARAGE ON THE LEFT (KEY CLONER)"},
+  {"name": "1010 GROTTI ('90s CHEETAH)", "car_img": ["media/raw/yt/supercars/fr/94.jpg", 0, 1800], "cx": 0.35, "map_img": ["media/raw/yt/supercars/fr/125.jpg", 430, 1840], "mcx": 0.5,
+   "info": "FREE - SNAP ALL 5 1010 MURALS (CHAPTER 3)", "where": "STORAGE UNIT NEAR SLATER TOWING - CODE 1010"},
+  {"name": "RAUL'S TEMPESTA", "car_img": ["media/raw/yt/supercars/fr/165.jpg", 0, 1800], "cx": 0.5, "map_img": ["media/raw/yt/supercars/fr/195.jpg", 0, 1750], "mcx": 0.6,
+   "info": "FREE + A GARAGE - RANDY'S CHAPTER 4 REWARD", "where": "DOMESTIC TIMBERS GARAGE (DELIVER RANDY A THRAX)"},
+  {"name": "GOLD ROPE INFERNUS", "car_img": ["media/raw/yt/supercars/fr/263.jpg", 0, 1800], "cx": 0.45, "map_img": ["media/raw/yt/supercars/fr/231.jpg", 430, 1840], "mcx": 0.5,
+   "info": "REGISTER $34,750 - SCAN IT FOR THE LIVERY", "where": "ON A DRIVEWAY NORTH OF AMBROSIA"},
+  {"name": "GROTTI DOLCE VITA RSX", "car_img": ["media/raw/yt/supercars/fr/290.jpg", 0, 1800], "cx": 0.4, "map_img": ["media/raw/yt/supercars/fr/293.0.jpg", 430, 1840], "mcx": 0.5,
+   "info": "STANDARD TRACKER - REGISTER $40,650", "where": "RIALTO ISLANDS - WEST SIDE OF VESPUCCI ISLAND"},
+  {"name": "SPLATTERED VITELLO", "car_img": ["media/raw/yt/supercars/fr/345.jpg", 0, 1800], "cx": 0.4, "map_img": ["media/raw/yt/supercars/fr/350.jpg", 430, 1840], "mcx": 0.5,
+   "info": "ALL-WHEEL DRIVE - REGISTER $43,750", "where": "CAPRI - THE HOUSE PAINTED TO MATCH"},
+  {"name": "TRUFFADE THRAX", "car_img": ["media/raw/yt/supercars/fr/434.jpg", 560, 1840], "cx": 0.55, "map_img": ["media/raw/yt/supercars/fr/411.jpg", 430, 1840], "mcx": 0.5,
+   "info": "FASTEST: 299 KM/H - REGISTER $100,000", "where": "BOONE SPEEDWAY, HAMLET - SOUTH ENTRANCE LOT"}
+ ],
+ "end": {"img": ["media/raw/yt/supercars/fr/94.jpg", 0, 1800], "lines": ["x"], "sub": "x"}
+}

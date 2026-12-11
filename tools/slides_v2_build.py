@@ -52,7 +52,7 @@ def credit(d):   # tiny bottom-left, no disclaimer (owner 2026-11-26)
 # as the card-style cover (tools/slides_card_build.py) on every slide, teal divider between item and map.
 TEAL, PILL, WHITE = (94, 230, 200), (18, 15, 24), (250, 246, 238)
 B = cfg.get("brand")
-TOTAL = len(cfg["items"]) + 2
+TOTAL = cfg.get("total", len(cfg["items"]) + 2)   # "total"/"item_index": when card-builder slides (cover, follow CTA) are mixed in
 def brand(d, i):
     if not B:
         return
@@ -80,7 +80,7 @@ for i, it in enumerate(cfg["items"], 1):
     mp = from_img(it["map_img"]) if it.get("map_img") else grab(it["map"])
     im.paste(sharp(fill(car, W, 680, it.get("cx", 0.5))), (0, 0))
     im.paste(sharp(fill(mp, W, 670, it.get("mcx", 0.5))), (0, 680))
-    d = ImageDraw.Draw(im); d.rectangle((0, 676, W, 684), fill=TEAL if B else (0, 0, 0)); brand(d, i + 1)
+    d = ImageDraw.Draw(im); d.rectangle((0, 676, W, 684), fill=TEAL if B else (0, 0, 0)); brand(d, cfg["item_index"][i - 1] if cfg.get("item_index") else i + 1)
     y = text(d, 548 if it.get("info") else 590, f"{i}. {it['name']}", 58)
     if it.get("info"):
         text(d, y, it["info"], 38, (255, 214, 0))
