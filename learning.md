@@ -528,3 +528,10 @@ APPROVAL: none needed (inside the running IG 30-day test).
   EVIDENCE: patch #022 (1 share / 5,807) vs tattoos #025 (34 / 9,850 @14 h) and hairstyles #008 (447 / 77.6K); 3 posts, topics and ages differ. Hypothesis only.
   ACTION: owner 72 h reads Dec 9 for #024/#003/#023 (incl. profile visits for TT-SERIES-001) and 24 h reads for #025 tattoos, FILES #002 secret room, INTEL #026 free garages; YT Tempesta/radio/escape 24 h on the next YT refresh.
   APPROVAL: no (hypothesis).
+
+## 2026-12-11 evening review (Fri) - daily (Buffer TT refresh 01:15 UTC Dec 11, IG 00:47 UTC Dec 11, YT 21:13 UTC Dec 10; no refresh since the morning run)
+- (2026-12-11 21:55, buffer) OBSERVATION: one exact window read today: FILES #002 secret room (slideshow, owner copy) 4,033 views @72.7 h (147 likes, 5 shares, reach 3,537, avg 13.4 s) = views_72h. No exact 24 h video read (pistol guide TT 331 @11.7 h / YT 1,098 @7.7 h / IG 131 @11.3 h; river TT/IG and Phoenix YT still blind). Late slideshow reads, NOT windows: best tattoos INTEL #025 43,109 @83 h (230 shares, avg 16.2 s), then garages #026 11,464 @52 h (47 shares); weakest prison tunnel #003 1,944 @107 h (7 shares, avg 9.6 s). Late video reads: YT escape clip 32,796 @56 h and YT Tempesta guide 12,327 @74 h vs YT radio message 1,549 @59 h; IG Reels stay 116-168 views. Owner copies of the 5 reminders from Dec 9-10 (FILES #003 quests, INTEL #027 outfit shops, FILES #004 8 secrets, INTEL #028 masks, INTEL #029 adult spots) are not in Buffer yet (blind, not zero). 0 error posts.
+  HYPOTHESIS: on YouTube, owner-made funny NPC clips (escape 32.8K) and "free + 1-of-1" guide hooks (Tempesta 12.3K) pull 8-20x more than fan-find news (radio 1.5K); on TikTok, look/identity topics (tattoos) keep outpacing secrets/mysteries (FILES #002 4.0K @72 h).
+  EVIDENCE: YT 3 posts at ~56-74 h (different ages, topics); TT 1 exact 72 h read + 5 late reads. Hypothesis only.
+  ACTION: owner TikTok reads (24 h/72 h incl. profile visits) for the 5 Dec 9-10 reminders and INTEL #030 supercars; TT-SERIES-001 still needs per-post profile visits.
+  APPROVAL: no (hypothesis).
