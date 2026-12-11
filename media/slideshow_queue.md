@@ -89,4 +89,4 @@ INTEL #016 Belville -> Dec 6 11:30 (6b140531), INTEL #017 Catalan Key -> Dec 6 1
 - INTEL #028 coolest masks + where to get them (X @r4jjesh, 10 tweet images, card full, 12 slides): media/edits/2026-12-08_slides_coolest_masks - handed to Upload-Änderungen (Dec 8, order 2 of 2).
 
 - INTEL #029 adult entertainment spots (X @nastik_bhai, 6 tweet images, card full, 8 slides): media/edits/2026-12-09_slides_adult_spots - handed to Upload-Änderungen (Dec 9).
-- INTEL #030 7 supercars worth owning (YouTube @SurvittStudios, 7 cars + maps, 10 slides, follow CTA slide 4): media/edits/2026-12-11_slides_supercars - built by the 13:34 content run Dec 11 -> TT reminder Dec 11 18:30.
+- INTEL #030 7 supercars worth owning (YouTube @SurvittStudios, 7 cars + maps, 10 slides, follow CTA slide 4): media/edits/2026-12-11_slides_supercars - built by the 13:34 content run Dec 11 -> TT reminder Dec 11 14:30 (6b1bf147).
