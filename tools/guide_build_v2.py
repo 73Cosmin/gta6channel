@@ -84,7 +84,9 @@ for i, cut in enumerate(cuts[1:], 1):
 # 1) segments: zoomed crop 1080x1500 per cut
 cuts = merged
 lst = os.path.join(tmp, "list.txt")
-bw = int(round(BAND_H * C.get("src_aspect", 16 / 9) / 2)) * 2   # src_aspect 1.0 = square source
+KT, KB = C.get("src_keep", [0.0, 1.0])   # keep only this vertical part of the source (fractions top..bottom): cuts letterbox bars + creator's burned-in captions
+KEEP_H = KB - KT
+bw = int(round(BAND_H * C.get("src_aspect", 16 / 9) / KEEP_H / 2)) * 2   # src_aspect 1.0 = square source
 with open(lst, "w") as L:
     for i, cut in enumerate(cuts):
         vt, src = cut[0], cut[1]
@@ -94,7 +96,7 @@ with open(lst, "w") as L:
         seg = os.path.join(tmp, f"s{i:02d}.mp4")
         x = int((bw - 1080) * xf)
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{src + OFF:.3f}", "-i", C["footage"], "-t", f"{end - vt:.3f}", "-an",
-                        "-vf", f"fps=30,scale={bw}:{BAND_H}:flags=lanczos,crop=1080:{BAND_H}:{x}:0,"
+                        "-vf", f"fps=30,crop=iw:trunc(ih*{KEEP_H}/2)*2:0:trunc(ih*{KT}/2)*2,scale={bw}:{BAND_H}:flags=lanczos,crop=1080:{BAND_H}:{x}:0,"
                                f"eq=gamma={g}:contrast=1.05:saturation={1.1 + (g - 1) * 0.3:.2f},"
                                f"unsharp=5:5:{SHARP}:5:5:0",
                         "-c:v", "libx264", "-preset", "fast", "-crf", "10", seg], check=True)

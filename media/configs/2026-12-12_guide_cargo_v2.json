@@ -1,0 +1,93 @@
+{
+ "format": "guide",
+ "footage": "media/raw/yt/cargo/src.mkv",
+ "footage_offset": 218.0,
+ "src_keep": [
+  0.115,
+  0.835
+ ],
+ "vo": "media/raw/yt/cargo/vo.mp3",
+ "words": "media/raw/yt/cargo/vo_words.json",
+ "cuts": [
+  [
+   0.0,
+   2.95,
+   1.2,
+   0.55
+  ],
+  [
+   0.8,
+   61.95,
+   1.15,
+   0.5
+  ],
+  [
+   2.36,
+   7.4,
+   1.3,
+   0.55
+  ],
+  [
+   5.86,
+   13.6,
+   1.0,
+   0.66
+  ],
+  [
+   9.4,
+   18.0,
+   1.15,
+   0.5
+  ],
+  [
+   26.42,
+   44.5,
+   1.15,
+   0.5
+  ],
+  [
+   31.18,
+   53.1,
+   1.2,
+   0.55
+  ],
+  [
+   34.02,
+   57.5,
+   1.15,
+   0.5
+  ]
+ ],
+ "hook": {
+  "img_t": 62.5,
+  "crop": [
+   480,
+   290,
+   1450,
+   836
+  ],
+  "img_gamma": 1.3,
+  "label": "CARGO SHIP CASH",
+  "in": 0.0,
+  "out": 4.6,
+  "from": "right"
+ },
+ "hook_y": 840,
+ "caption_y": 1330,
+ "yellow_words": [
+  "FREE",
+  "CASH",
+  "BACK",
+  "SCOOP",
+  "3,500",
+  "SAVE"
+ ],
+ "music": "media/music/synthwave_trap_01.mp3",
+ "music_vol": 0.05,
+ "credit": "Footage: @TheThirdMeteorite (YouTube)",
+ "tail": 0.8,
+ "out": "media/edits/2026-12-12_guide_cargo_v2.mp4",
+ "keep_cut": [
+  7
+ ]
+}
