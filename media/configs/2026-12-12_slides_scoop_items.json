@@ -1,0 +1,21 @@
+{
+ "src": "media/raw/yt/scoop/src.mkv",
+ "out_dir": "media/raw/yt/scoop/v2out",
+ "credit": "Source: @Vicenoxapp (YouTube)",
+ "total": 12,
+ "item_index": [2, 3, 5, 6, 7, 8, 9, 10, 11],
+ "brand": {"tag": "LEONIDA INTEL #031"},
+ "cover": {"img": ["media/raw/yt/scoop/fr/233.jpg", 0, 1080], "title": ["x"], "sub": "x"},
+ "items": [
+  {"name": "ANNIS PIXEL ELEGY", "car_img": ["media/raw/yt/scoop/fr/51.jpg", 300, 1080], "cx": 0.92, "map_img": ["media/raw/yt/scoop/fr/29.jpg", 90, 850], "mcx": 0.82, "where": "CAPRI - CONSTRUCTION SITE BY THE BEACH"},
+  {"name": "ALBANY CUBAN HERMES", "car_img": ["media/raw/yt/scoop/fr/83.jpg", 90, 790], "cx": 0.85, "map_img": ["media/raw/yt/scoop/fr/57.jpg", 90, 850], "mcx": 0.54, "where": "DRAPER ISLAND - THE DOCKS"},
+  {"name": "CALIENTE PICADOR", "car_img": ["media/raw/yt/scoop/fr/140.jpg", 250, 1080], "cx": 0.8, "map_img": ["media/raw/yt/scoop/fr/98.jpg", 90, 850], "mcx": 0.86, "where": "NORTH MARIANA COUNTY - THE OLD TRAINYARD"},
+  {"name": "PROGEN BLACK WIDOW EMERUS", "car_img": ["media/raw/yt/scoop/fr/206.jpg", 150, 1000], "cx": 0.62, "map_img": ["media/raw/yt/scoop/fr/172.jpg", 90, 850], "mcx": 0.89, "where": "PORT VICE CITY - EAST SIDE, BY THE SHIPS"},
+  {"name": "BENEFACTOR LAGOON SCHAFTER", "car_img": ["media/raw/yt/scoop/fr/233.jpg", 200, 1080], "cx": 0.58, "map_img": ["media/raw/yt/scoop/fr/212.jpg", 90, 850], "mcx": 0.93, "where": "VICE BEACH - BY THE BASEBALL FIELD"},
+  {"name": "OUBLIETTE COQUETTE", "car_img": ["media/raw/yt/scoop/fr/279.jpg", 150, 1050], "cx": 0.75, "map_img": ["media/raw/yt/scoop/fr/245.jpg", 90, 850], "mcx": 0.86, "where": "LA PERLE - BESIDE THE TOW TRUCK"},
+  {"name": "BF MUCKSPREADER BANDITO", "car_img": ["media/raw/yt/scoop/fr/325.jpg", 200, 1080], "cx": 0.7, "map_img": ["media/raw/yt/scoop/fr/286.jpg", 90, 850], "mcx": 0.85, "where": "HAMLET - JUNKYARD BY BOONE SPEEDWAY"},
+  {"name": "BULLION GAUNTLET", "car_img": ["media/raw/yt/scoop/fr/368.jpg", 200, 1080], "cx": 0.7, "map_img": ["media/raw/yt/scoop/fr/334.jpg", 90, 850], "mcx": 0.86, "where": "MILLPORT DOCKS - EAST LUMMOX COUNTY"},
+  {"name": "UBERMACHT BURNING CYPHER", "car_img": ["media/raw/yt/scoop/fr/464.jpg", 250, 1080], "cx": 0.6, "map_img": ["media/raw/yt/scoop/fr/433.jpg", 90, 850], "mcx": 0.84, "where": "KELLY COUNTY - JUST SOUTH OF PORT GELLHORN"}
+ ],
+ "end": {"img": ["media/raw/yt/scoop/fr/233.jpg", 0, 1080], "lines": ["x"], "sub": "x"}
+}
