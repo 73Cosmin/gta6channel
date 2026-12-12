@@ -90,3 +90,4 @@ INTEL #016 Belville -> Dec 6 11:30 (6b140531), INTEL #017 Catalan Key -> Dec 6 1
 
 - INTEL #029 adult entertainment spots (X @nastik_bhai, 6 tweet images, card full, 8 slides): media/edits/2026-12-09_slides_adult_spots - handed to Upload-Änderungen (Dec 9).
 - INTEL #030 7 supercars worth owning (YouTube @SurvittStudios, 7 cars + maps, 10 slides, follow CTA slide 4): media/edits/2026-12-11_slides_supercars - built by the 13:34 content run Dec 11 -> TT reminder Dec 11 14:30 (6b1bf147).
+- INTEL #031 9 free cars in SCOOP containers (YouTube @Vicenoxapp, 9 cars + maps, 12 slides, follow CTA slide 4): media/edits/2026-12-12_slides_scoop - built by the 08:34 content run Dec 12 for TT 14:30; NOT in Buffer (upload_asset refused, create_post now only takes asset ids) -> owner posts by hand or schedules after reconnecting Buffer.
