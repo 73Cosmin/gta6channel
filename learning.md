@@ -535,3 +535,10 @@ APPROVAL: none needed (inside the running IG 30-day test).
   EVIDENCE: YT 3 posts at ~56-74 h (different ages, topics); TT 1 exact 72 h read + 5 late reads. Hypothesis only.
   ACTION: owner TikTok reads (24 h/72 h incl. profile visits) for the 5 Dec 9-10 reminders and INTEL #030 supercars; TT-SERIES-001 still needs per-post profile visits.
   APPROVAL: no (hypothesis).
+
+## 2026-12-12 evening review (Sat) - daily (Buffer TT refresh 00:16 UTC Dec 12, IG 23:48 UTC Dec 11, YT 22:44 UTC Dec 11; no refresh since the 05:34 run)
+- (2026-12-12 21:50, buffer) OBSERVATION: no exact window read today (no 24 h video, no 72 h slideshow). Nearest reads, NOT windows: slideshows best garages INTEL #026 owner copy 12,787 @75.1 h (57 shares, reach 10,240) vs weakest FILES #002 secret room 4,033 @72.7 h (5 shares); videos best pistol guide YT 1,340 @33 h vs weakest pistol guide TT 385 @35 h. YouTube keeps climbing long after 24 h: Tempesta guide 1,955 @21.5 h -> 12,798 @99.7 h (6.5x), escape clip 1,428 @3 h -> 32,851 @81 h, Comet guide 4,459 @20 h -> 7,949 @124 h; radio message stalls (1,251 @6 h -> 1,583 @84 h). Today's posts (INTEL #031 TT reminder + IG carousel 14:30, cargo cash guide YT 20:00) are blind. 0 error posts.
+  HYPOTHESIS: YouTube Shorts get a second push 1-4 days after posting, so the 24 h YT read understates winners; the 7 d read is the fairer YT comparison point for guides.
+  EVIDENCE: 3 YT posts grew 1.8-23x after their first read (Tempesta, escape, Comet), 1 did not (radio); reads are at uneven ages. Hypothesis only.
+  ACTION: keep 24 h as the verdict window (rule), but add the 7 d YT read in every weekly review; proposal for the owner, no rule change.
+  APPROVAL: no (hypothesis).
