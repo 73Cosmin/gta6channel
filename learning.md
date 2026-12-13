@@ -542,3 +542,10 @@ APPROVAL: none needed (inside the running IG 30-day test).
   EVIDENCE: 3 YT posts grew 1.8-23x after their first read (Tempesta, escape, Comet), 1 did not (radio); reads are at uneven ages. Hypothesis only.
   ACTION: keep 24 h as the verdict window (rule), but add the 7 d YT read in every weekly review; proposal for the owner, no rule change.
   APPROVAL: no (hypothesis).
+
+## 2026-12-13 05:34 run (Sun) - Buffer TT refresh 23:18 UTC Dec 12, IG 23:39 UTC Dec 12, YT 01:00 UTC Dec 13
+- (2026-12-13 05:55, buffer) OBSERVATION: INTEL #030 supercars (owner copy, posted 22:07 UTC Dec 11) = 156,302 views @25.2 h (10,516 likes, 408 shares, 72 comments); next-best slideshows from the last 5 days sit at 4.6-13.4K @74-98 h (garages #026 13,442 @98 h, secrets #004 5,135 @74 h, masks #028 1,356 @56 h, adult spots #029 1,345 @51 h). Not a 72 h window (slideshow verdict comes Dec 14 ~22:07 UTC).
+  HYPOTHESIS: car lists with a concrete promise ("worth owning", "2 are FREE") + one car + map per slide hit the 100K+ tier (like 9 FREE cars 569K), while looks/shops/masks lists stay in the 1-5K tier; cars may be the strongest single INTEL topic.
+  EVIDENCE: 2 car-list slideshows (#030 156K @25 h, 9 free cars 569K) vs 6 non-car lists at 1.3-13.4K; ages and posting times differ (#030 owner-posted at 23:07 Vienna). Hypothesis only.
+  ACTION: 72 h read of #030 (Dec 14 eve) + INTEL #031 SCOOP cars (owner copy) to see if a 2nd car list repeats it; keep car lists in the INTEL rotation; no rule change.
+  APPROVAL: no (hypothesis).
