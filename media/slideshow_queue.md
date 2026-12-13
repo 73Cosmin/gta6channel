@@ -94,7 +94,7 @@ INTEL #016 Belville -> Dec 6 11:30 (6b140531), INTEL #017 Catalan Key -> Dec 6 1
 - FILES #005 8 GTA 6 details nobody noticed (YouTube @MrRoflWaffles, 8 details, card step slides, 11 slides, follow CTA slide 4): media/edits/2026-12-13_slides_details - built by the 05:34 content run Dec 13 -> TT reminder Dec 13 11:30 (6b1e25ed).
 
 ## ORDERS FOR THE SLIDESHOW AGENT (content run writes, slideshow agent builds; owner 2026-12-13)
-Rule: the content run no longer builds slideshows. Target 3 slideshows per day (slots: config/publishing_schedule.json).
+Rule: the content run no longer builds slideshows. Builder = routine 'ne0nleonida slideshow run' (routines/slideshow_run.md, 06:04 + 11:04 Vienna). The 18:34 content run / evening review writes the next day's orders here. Target 3 slideshows per day (slots: config/publishing_schedule.json).
 Hand-over = finished slides on main under media/edits/<date>_slides_<topic>/ + a line below ("READY: <series #> <dir>").
 The next content run checks QA and schedules it as a TikTok reminder (+ IG carousel for INTEL when IG is free).
 

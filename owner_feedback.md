@@ -80,3 +80,10 @@ FEEDBACK: "Mein slideshow agent ist ein chat in dem cloud env, der 'slideshows' 
 ACTION: slideshow agent named ("slideshows" cloud chat; orders via media/slideshow_queue.md + SendMessage when reachable); new subagent .claude/agents/guide-video.md (model sonnet) builds YT guides, content run schedules; 3 slideshows/day confirmed. Applied to strategy/current_strategy.md, guide-video skill.
 APPROVED: YES (owner, live)
 APPLIED: 2026-12-13 (see history/changelog.md)
+
+DATE: 2026-12-13 (3)
+CONTENT: TT slideshow slots 14:30 + 18:30 empty (the "slideshows" chat only works when someone opens it)
+FEEDBACK: "bitte dauerhaft variante A" (= slideshow agent gets its own scheduled routine)
+ACTION: routine prompt routines/slideshow_run.md (06:04 builds 11:30 + 14:30, 11:04 builds 18:30; hand-over via READY line); slideshow_runs in config/publishing_schedule.json; strategy autonomy model, slideshow skill, slideshow_queue updated; 18:34 run / evening review writes next-day orders. Owner creates the routine in claude.ai/code (the agent cannot create durable schedules).
+APPROVED: YES (owner, live)
+APPLIED: 2026-12-13 (see history/changelog.md)

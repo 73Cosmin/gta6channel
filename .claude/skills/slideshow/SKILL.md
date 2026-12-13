@@ -11,6 +11,7 @@ description: >-
 
 > **WHO BUILDS (owner 2026-12-13):** the owner's slideshow agent builds slideshows. The scheduled content run does NOT
 > run this skill: it writes topic orders into `media/slideshow_queue.md` and schedules hand-overs. Target: 3 per day (slots in config/publishing_schedule.json).
+> The slideshow agent runs as its own routine (`routines/slideshow_run.md`, times = `slideshow_runs` in config/publishing_schedule.json).
 
 > **Slideshows are THE TikTok format** (strategy/current_strategy.md): every slideshow belongs to the series
 > **LEONIDA FILES** (easter eggs, mysteries, hidden details) or **LEONIDA INTEL** (locations, cars, weapons, money, how-tos).

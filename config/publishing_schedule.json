@@ -8,6 +8,11 @@
     "13:34",
     "18:34"
   ],
+  "slideshow_runs": [
+    "06:04",
+    "11:04"
+  ],
+  "slideshow_runs_doc": "slideshow agent routine (routines/slideshow_run.md): 06:04 builds 11:30 + 14:30, 11:04 builds 18:30; content runs schedule the hand-overs (08:34 -> 11:30 + 14:30, 13:34 -> 18:30)",
   "evening_review": "21:41",
   "run_rules": {
     "max_new_builds_per_run": 2,
