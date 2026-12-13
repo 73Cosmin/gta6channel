@@ -38,3 +38,4 @@ Not adopted (owner excluded "Punkt 7 Risiken"): removing the made-up hype-stats 
 - 2026-12-07: TT-COVER-003 closed as inconclusive (owner approved; artwork 2/6 vs gameplay 1/6, rule dropped Dec 6) (analytics/experiments.csv).
 
 - 2026-12-09 OWNER: AFTER DARK edits paused. Content run builds/schedules none on its own (only on explicit owner request/hand-over). 22:00 slot disabled (days []), strategy + platform_rules + /edit skill updated. Deleted the 22:00 edit 6b1906e2 from Buffer.
+- 2026-12-13 OWNER: content run = analysis + scheduling only; slideshows are built by the slideshow agent (orders via media/slideshow_queue.md). TikTok slideshows 3 per day: 18:30 slot now required. strategy, publishing_schedule, slideshow skill, queue updated.

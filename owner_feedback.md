@@ -65,3 +65,12 @@ APPLIED: 2026-12-07 (see history/changelog.md)
 
 ## 2026-12-09
 - AFTER DARK edits: owner does not want the content run to build them on its own ("sowas nicht mehr"). Applied to: config/publishing_schedule.json (22:00 slot disabled), strategy/current_strategy.md, config/platform_rules.json, .claude/skills/edit/SKILL.md.
+
+## 2026-12-13
+DATE: 2026-12-13
+CONTENT: content run (05:34 run built FILES #005 itself)
+FEEDBACK: "Du solltest am besten nur die analysen machen und bspw. die erstellung der slideshows an meinen slideshow agenten übergeben. Und 1 Slideshow pro Tag ist zu wenig"
+ACTION: content run no longer builds slideshows: it analyses, writes topic orders for the slideshow agent into media/slideshow_queue.md (section "ORDERS FOR THE SLIDESHOW AGENT") and schedules the slideshows the agent hands over. TikTok slideshow target = 3 per day: 11:30, 14:30 and 18:30 all required (config/publishing_schedule.json). Applied to strategy/current_strategy.md, config/publishing_schedule.json, .claude/skills/slideshow/SKILL.md, media/slideshow_queue.md.
+SCOPE: slideshows (FILES / INTEL). YouTube guide building unchanged until the owner says otherwise (asked Dec 13).
+APPROVED: YES (owner, live)
+APPLIED: 2026-12-13 (see history/changelog.md)

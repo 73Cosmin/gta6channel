@@ -31,14 +31,16 @@
           "series": "LEONIDA FILES",
           "format": "slideshow",
           "scheduling": "notification",
-          "required": true
+          "required": true,
+          "built_by": "slideshow agent (hand-over via media/slideshow_queue.md); content run only schedules"
         },
         {
           "time": "14:30",
           "series": "LEONIDA INTEL",
           "format": "slideshow",
           "scheduling": "notification",
-          "required": true
+          "required": true,
+          "built_by": "slideshow agent (hand-over via media/slideshow_queue.md); content run only schedules"
         },
         {
           "time": "16:30",
@@ -54,8 +56,9 @@
           "series": "FILES or INTEL",
           "format": "slideshow",
           "scheduling": "notification",
-          "required": false,
-          "note": "only if a genuinely useful, verified topic is in media/slideshow_queue.md - otherwise leave empty"
+          "required": true,
+          "note": "3rd slideshow of the day (owner 2026-12-13: 1 per day is too few -> 3 per day)",
+          "built_by": "slideshow agent (hand-over via media/slideshow_queue.md); content run only schedules"
         },
         {
           "time": "20:00",

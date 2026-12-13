@@ -15,7 +15,7 @@ This file is the only source for content priorities. Slots and limits are in `co
 Every post must visibly belong to a series (series tag + number on the cover). FILES and INTEL are numbered as one running database (`FILE #004`). A new entry is recorded in `knowledge/leonida_db.csv` when it is built. Follow CTAs promise the series' value (see brand_rules), not a fake "Part 2".
 
 ## Priorities (in this order)
-1. **TikTok slideshows**: FILES and INTEL, 2 per day plus an optional 3rd. This is our strongest repeatable format: Platinum 433K, Hurricane 38.7K @48 h, Supercars 10K @24 h. Lists of many cool things beat single items. Topics first: easter egg locations, secret/gold weapons, hidden cars, money spots.
+1. **TikTok slideshows**: FILES and INTEL, **3 per day** (owner 2026-12-13: 1 per day is too few). Built by the owner's **slideshow agent**, not by the content run (see autonomy model). This is our strongest repeatable format: Platinum 433K, Hurricane 38.7K @48 h, Supercars 10K @24 h. Lists of many cool things beat single items. Topics first: easter egg locations, secret/gold weapons, hidden cars, money spots.
 2. **YouTube guide Shorts**: YouTube is the guide platform (Serial killer quest 17.8K, Porsche 5.8K, vs 425-1.2K for the same guides on TikTok). Secret quests and concrete hidden rewards win.
 3. **Instagram, 30-day test**: own Reels (3-4 per week) plus INTEL carousels with their own captions, measured by follows per 1,000 accounts reached and saves. Best IG so far: serial killer guide, 504 views / 36 saves.
 4. **AFTER DARK edits**: PAUSED by owner 2026-12-09. The content run never builds or schedules one on its own; only on explicit owner request or hand-over (high quality, consistent end card).
@@ -26,8 +26,9 @@ Effort split (a guide, not a measured optimum): TikTok 50 % · YouTube 30 % · I
 ## 30-day experiment (2026-11-29 → 2026-12-28)
 | Format | Frequency | Goal |
 |---|---|---|
-| FILES slideshow | 1 per day | reach + follows |
-| INTEL slideshow | 1 per day | saves + search |
+| FILES slideshow | 1-2 per day | reach + follows |
+| INTEL slideshow | 1-2 per day | saves + search |
+| (FILES + INTEL together) | 3 per day (owner 2026-12-13) | built by the slideshow agent |
 | Own YouTube Short | 1 per day (target, not mandatory) | YT growth |
 | Instagram Reel / carousel | 3-4 per week | platform test |
 | AFTER DARK edit | paused (owner request only) | brand |
@@ -45,5 +46,6 @@ The tests are in `analytics/experiments.csv` and the targets in `analytics/growt
 ## Autonomy model
 The agent decides within the strategy. The owner decides the strategy.
 - **Agent alone:** research, ideas, building, QA, publishing within the schedule, metrics, tests already listed in experiments.csv, learning notes.
+- **Division of work (owner 2026-12-13):** the content run focuses on ANALYSIS (metrics, scoreboard, learning, topic orders) and on SCHEDULING. It does NOT build slideshows: it writes data-backed topic orders for the slideshow agent into `media/slideshow_queue.md` ("ORDERS FOR THE SLIDESHOW AGENT": slot, series, topic, source link, why) and schedules the finished slideshows the agent hands over (QA first). If a slideshow slot has no hand-over, it stays empty and the final message says so.
 - **Owner:** new formats, brand or identity changes, strategy and schedule changes, new publishing rules, unclear copyright cases, safety limits. Money is never spent.
 - Owner feedback goes into `owner_feedback.md` first. Once the owner has approved it there, the agent puts it into the one config, skill or strategy file it belongs to and adds a line to `history/changelog.md`. A lesson the agent draws from its own data stays a hypothesis in learning.md until the owner approves it.

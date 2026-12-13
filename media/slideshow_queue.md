@@ -92,3 +92,13 @@ INTEL #016 Belville -> Dec 6 11:30 (6b140531), INTEL #017 Catalan Key -> Dec 6 1
 - INTEL #030 7 supercars worth owning (YouTube @SurvittStudios, 7 cars + maps, 10 slides, follow CTA slide 4): media/edits/2026-12-11_slides_supercars - built by the 13:34 content run Dec 11 -> TT reminder Dec 11 14:30 (6b1bf147).
 - INTEL #031 9 free cars in SCOOP containers (YouTube @Vicenoxapp, 9 cars + maps, 12 slides, follow CTA slide 4): media/edits/2026-12-12_slides_scoop - built by the 08:34 content run Dec 12 -> 13:34 run: TT reminder Dec 12 14:30 (6b1d3f9f) + IG carousel automatic 14:30 (6b1d3fc4); images attached by URL in create_post/edit_post ("url" key; upload_asset still refused).
 - FILES #005 8 GTA 6 details nobody noticed (YouTube @MrRoflWaffles, 8 details, card step slides, 11 slides, follow CTA slide 4): media/edits/2026-12-13_slides_details - built by the 05:34 content run Dec 13 -> TT reminder Dec 13 11:30 (6b1e25ed).
+
+## ORDERS FOR THE SLIDESHOW AGENT (content run writes, slideshow agent builds; owner 2026-12-13)
+Rule: the content run no longer builds slideshows. Target 3 slideshows per day (slots: config/publishing_schedule.json).
+Hand-over = finished slides on main under media/edits/<date>_slides_<topic>/ + a line below ("READY: <series #> <dir>").
+The next content run checks QA and schedules it as a TikTok reminder (+ IG carousel for INTEL when IG is free).
+
+### Dec 13 (Sun) - open: INTEL 14:30, 3rd slideshow 18:30 (11:30 = FILES #005, built before this rule)
+1. INTEL #032 (14:30) - "All of Wyman's car locations" ('67 Transgressor, '70 Riata, '64 Mamba GT, Reynolds Kit Car, final reward Born Free Deviant). Source: IGN https://youtu.be/vsjxOOtjMVQ (65K views @38 h, chapters per location). Why: car lists are our strongest tier (INTEL #030 supercars 156K @25 h, 9 free cars 1.0M). Note: Ultimate Edition exclusive - say so on the cover/caption.
+2. INTEL #033 or FILES #006 (18:30) - either "7 hidden stock cars + cost to register/sell" (SubscribeForTacos https://youtu.be/2KPEy6LA8Qc, 14K @15 h) or FILES "13 scariest locations in GTA 6" (Mr Lore https://youtu.be/TZZQOq-_Xpo, 59K @14 h, needs a map per location, rule 6d).
+Avoid: SCOOP containers (#031 done), supercars (#030), garages (#026), Caspahz BMW/Phoenix (used as YT guides).
