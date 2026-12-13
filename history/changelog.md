@@ -39,3 +39,4 @@ Not adopted (owner excluded "Punkt 7 Risiken"): removing the made-up hype-stats 
 
 - 2026-12-09 OWNER: AFTER DARK edits paused. Content run builds/schedules none on its own (only on explicit owner request/hand-over). 22:00 slot disabled (days []), strategy + platform_rules + /edit skill updated. Deleted the 22:00 edit 6b1906e2 from Buffer.
 - 2026-12-13 OWNER: content run = analysis + scheduling only; slideshows are built by the slideshow agent (orders via media/slideshow_queue.md). TikTok slideshows 3 per day: 18:30 slot now required. strategy, publishing_schedule, slideshow skill, queue updated.
+- 2026-12-13 OWNER: slideshow agent = cloud chat 'slideshows'; YT guides built by new subagent guide-video (.claude/agents/guide-video.md, sonnet), content run only schedules; 3 slideshows/day confirmed.

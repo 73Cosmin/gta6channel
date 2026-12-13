@@ -19,7 +19,7 @@ This file covers production processes for formats without their own skill, plus 
 | Format | Where it's defined | Builder |
 |---|---|---|
 | Slideshow (FILES / INTEL) | skill `/slideshow` | slides_card_build / slides_v2_build / slides_neon_build |
-| Guide video (YouTube) | skill `/guide-video` | guide_build_v2.py |
+| Guide video (YouTube) | subagent `guide-video` (.claude/agents/guide-video.md, sonnet) runs skill `/guide-video` | guide_build_v2.py |
 | AFTER DARK beat edit | skill `/edit` | edit_build.py (race_edit.py for montages) |
 | Story clip | skill `/story-clip` (on hold: the owner rejected the first build) | story_build.py |
 | Sound effects | skill `/sfx` | sfx.py |

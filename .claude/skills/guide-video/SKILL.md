@@ -10,6 +10,9 @@ description: >-
 
 # guide-video
 
+> **WHO BUILDS (owner 2026-12-13):** the subagent `guide-video` (`.claude/agents/guide-video.md`, model sonnet) runs this skill.
+> The content run starts it with the Agent tool and only checks + schedules the result.
+
 Proven format (owner 2026-11-26, refs @1deflay; first two: serial killer quest, free Rolls Royce).
 Every sentence of the voiceover gets its own gameplay cut that SHOWS exactly that step.
 

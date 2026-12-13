@@ -74,3 +74,9 @@ ACTION: content run no longer builds slideshows: it analyses, writes topic order
 SCOPE: slideshows (FILES / INTEL). YouTube guide building unchanged until the owner says otherwise (asked Dec 13).
 APPROVED: YES (owner, live)
 APPLIED: 2026-12-13 (see history/changelog.md)
+
+DATE: 2026-12-13 (2)
+FEEDBACK: "Mein slideshow agent ist ein chat in dem cloud env, der 'slideshows' heißt. Für Video Guides sollst du bitte einen eigenen agenten mit passender Modellwahl erstellen. Und ja 3 slideshows pro tag reichen"
+ACTION: slideshow agent named ("slideshows" cloud chat; orders via media/slideshow_queue.md + SendMessage when reachable); new subagent .claude/agents/guide-video.md (model sonnet) builds YT guides, content run schedules; 3 slideshows/day confirmed. Applied to strategy/current_strategy.md, guide-video skill.
+APPROVED: YES (owner, live)
+APPLIED: 2026-12-13 (see history/changelog.md)
