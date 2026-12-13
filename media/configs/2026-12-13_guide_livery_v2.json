@@ -1,0 +1,25 @@
+{
+ "format": "guide",
+ "footage": "media/raw/yt/livery/src.mkv",
+ "footage_offset": 530.0,
+ "vo": "media/raw/yt/livery/vo.mp3",
+ "words": "media/raw/yt/livery/vo_words.json",
+ "cuts": [
+  [0.0, 4.6, 2.0, 0.5],
+  [3.6, 8.0, 1.5, 0.5],
+  [12.8, 17.8, 1.4, 0.5],
+  [19.8, 27.0, 1.4, 0.5],
+  [26.4, 36.0, 1.0, 0.5]
+ ],
+ "hook": {"img_t": 37.0, "crop": [450, 330, 1650, 1005], "img_gamma": 1.2,
+          "label": "PFISTER COMET S2 MAXED", "in": 0.0, "out": 4.4, "from": "right"},
+ "hook_y": 840,
+ "caption_y": 1330,
+ "yellow_words": ["MAXED", "FREE", "SUPERCAR", "PATCHED", "SAVE"],
+ "music": "media/music/synthwave_trap_01.mp3",
+ "music_vol": 0.05,
+ "credit": "Footage: @Caspahz (YouTube)",
+ "tail": 0.8,
+ "out": "media/edits/2026-12-13_guide_livery_v2.mp4",
+ "keep_cut": [1, 2, 3, 4]
+}
