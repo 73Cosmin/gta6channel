@@ -549,3 +549,11 @@ APPROVAL: none needed (inside the running IG 30-day test).
   EVIDENCE: 2 car-list slideshows (#030 156K @25 h, 9 free cars 569K) vs 6 non-car lists at 1.3-13.4K; ages and posting times differ (#030 owner-posted at 23:07 Vienna). Hypothesis only.
   ACTION: 72 h read of #030 (Dec 14 eve) + INTEL #031 SCOOP cars (owner copy) to see if a 2nd car list repeats it; keep car lists in the INTEL rotation; no rule change.
   APPROVAL: no (hypothesis).
+
+## 2026-12-13 evening review (Sun) - daily + weekly (Buffer TT refresh 23:18 UTC Dec 12, IG 23:39 UTC Dec 12, YT 01:00 UTC Dec 13; Comet guide YT/IG only at send)
+- (2026-12-13 21:50, buffer) OBSERVATION: no exact window read today (no video hit 24 h with a fresh refresh, no slideshow hit 72 h; first 72 h = INTEL #030 supercars Dec 14 22:07 UTC). Weekly view, latest reads at mixed ages (NOT same window, no verdict): TT median 3,770 (n=16, Dec 6-12 owner copies + automatic), YT median 2,041 (n=7), IG median 140 (n=4). Top 3 (latest read): INTEL #030 supercars 156,302 @25 h; escape clip YT 33,005 @~84 h; tattoos #025 44,669. Bottom 3: IG pistol 135, IG river 145, IG hidden message 177 (all blind-ish, IG reach stays ~130-180). Nothing blind treated as zero: 3 posts sent today (BMW guide, FILES #005 reminder, Comet guide YT+IG) have no usable read yet.
+  HYPOTHESIS: unchanged from Dec 12/13: cars lists and YT guides with a second push (day 2-5) carry the week; IG Reels stay in the 130-180 tier regardless of topic.
+  EVIDENCE: 16 TT / 7 YT / 4 IG latest reads above; ages differ, so only a hypothesis.
+  ACTION: 72 h read of #030 + INTEL #031 (SCOOP cars) on Dec 14-15 evening; 7 d YT reads for Dec 6-7 guides in tomorrow's review (Buffer refresh after 19:00 UTC Dec 13); Dec 14 slideshow orders already written by the 18:34 run.
+  APPROVAL: no (hypothesis).
+- (2026-12-13 21:50, weekly) growth_targets: profile visits / views, follows / views and followers (baseline 273) can't be computed - Buffer has no profile visits and no owner TikTok analytics read since Dec 7 (follows only for 3 posts). Proposal for the owner: send one TikTok analytics screenshot (7 days: views, profile visits, follows, followers). No slot or strategy change proposed this week.
