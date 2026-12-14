@@ -556,3 +556,9 @@ APPROVAL: none needed (inside the running IG 30-day test).
   EVIDENCE: 1 car list at 211K vs 5 non-car lists at 1.4-5.4K; ages differ (48-102 h). Hypothesis only.
   ACTION: #030 72 h read tonight; INTEL #032/#033 today are car lists (Wyman cars, hidden stock cars) -> 2 more data points; no rule change.
   APPROVAL: no (hypothesis).
+
+- (2026-12-14 21:45, buffer) OBSERVATION: IG carousel INTEL #032 (Wyman cars) failed twice with "Instagram flagged this post as potential spam": first as 20 slides + 5 hashtags (14:30), again after the 18:34 edit to 10 slides + 3 hashtags (20:00). Moved to Buffer draft at 21:42 with no hashtags (not posted). The 12-slide INTEL #031 carousel on Dec 12 sent fine. No new Buffer refresh since this morning (TT 22:19 UTC Dec 13, IG 23:40 UTC, YT 04:05 UTC Dec 14), so no exact 24 h / 72 h window to compare today.
+  HYPOTHESIS: the trigger is the hashtag/caption pattern or the number of carousels from this account in a short time, not slide count alone.
+  EVIDENCE: n=1 post failed twice (INTEL #032) vs 1 carousel sent (INTEL #031). Too thin to call it a pattern.
+  ACTION: next IG carousel: no hashtags, 10 slides or fewer, caption without a list of names; watch status (30-day IG carousel test).
+  APPROVAL: no (stays a hypothesis)
