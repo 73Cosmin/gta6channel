@@ -549,3 +549,10 @@ APPROVAL: none needed (inside the running IG 30-day test).
   EVIDENCE: 2 car-list slideshows (#030 156K @25 h, 9 free cars 569K) vs 6 non-car lists at 1.3-13.4K; ages and posting times differ (#030 owner-posted at 23:07 Vienna). Hypothesis only.
   ACTION: 72 h read of #030 (Dec 14 eve) + INTEL #031 SCOOP cars (owner copy) to see if a 2nd car list repeats it; keep car lists in the INTEL rotation; no rule change.
   APPROVAL: no (hypothesis).
+
+## 2026-12-14 05:34 run (Mon) - Buffer TT refresh 22:19 UTC Dec 13, IG 23:40 UTC Dec 13, YT 04:05 UTC Dec 14
+- (2026-12-14 05:45, buffer) OBSERVATION: INTEL #030 supercars (owner copy) kept climbing: 156,302 @25.2 h -> 211,576 @48.2 h (544 shares, 92 comments, reach 142,877); the Dec 9-10 non-car slideshows sit at 1.4-5.4K @74-102 h (outfit shops #027 5,437, 8 secrets #004 5,232, quests #003 4,720, adult spots #029 1,844 @74 h, masks #028 1,424 @78 h). No exact window (72 h for #030 = Dec 14 22:07 UTC). YT guides near/after 24 h: cargo cash 3,150 @33 h > BMW 1,477 @22 h; Comet S2 1,898 @9 h.
+  HYPOTHESIS: same as Dec 13 (car lists = strongest INTEL topic); new: masks/adult-spot lists fall below the 2K tier, so cosmetic/"spots" lists are the weakest INTEL angle.
+  EVIDENCE: 1 car list at 211K vs 5 non-car lists at 1.4-5.4K; ages differ (48-102 h). Hypothesis only.
+  ACTION: #030 72 h read tonight; INTEL #032/#033 today are car lists (Wyman cars, hidden stock cars) -> 2 more data points; no rule change.
+  APPROVAL: no (hypothesis).
