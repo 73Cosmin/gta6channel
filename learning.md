@@ -569,3 +569,10 @@ APPROVAL: none needed (inside the running IG 30-day test).
   EVIDENCE: still one car-list at 72 h; INTEL #031 SCOOP cars and #032 Wyman cars owner reads pending (72 h Dec 15 / Dec 17). Hypothesis only.
   ACTION: keep car lists in rotation; read #031/#032 at 72 h; no rule change.
   APPROVAL: no (hypothesis).
+
+## 2026-12-15 evening review (Tue) - daily (Buffer TT refresh 20:23 UTC Dec 15, IG 19:51 UTC, YT 05:54 UTC)
+- (2026-12-15 21:50, buffer) OBSERVATION: no new exact window today. Closest: INTEL #030 supercars (owner copy) 264,220 views @94.3 h (17,808 likes, 677 shares, reach 187,542); its exact ~72 h read stays 241,916 @71.3 h (best 72 h slideshow of the period). Weakest same-type late read: adult spots #029 3,445 @120 h. New: FILES #006 scariest locations 8,344 @26.8 h (78 shares, avg 17.4 s) and INTEL #032 Wyman cars 1,306 @20.4 h (not 72 h windows; due Dec 17). Videos: YT Comet guide 2,269 @34.9 h and BMW guide 1,642 @47.9 h (late 24 h); TT/IG guide copies stay at 137-866.
+  HYPOTHESIS: "scariest/mystery" FILES #006 starts ~6x faster than the Dec 9-10 non-car lists (4.9-5.8K at 6 days), but "Wyman cars" is NOT repeating the supercar hit, so the car-list edge may come from the "worth owning / 2 FREE" promise, not from the topic.
+  EVIDENCE: 2 cars lists (#030 242K, #032 1.3K @20 h, early) vs 1 FILES (8.3K @27 h); ages differ, no 72 h read yet for #031/#032/#006. Hypothesis only.
+  ACTION: 72 h reads of #031 (SCOOP, due now), #006 and #032 (Dec 17) need the owner TikTok read incl. profile visits (TT-SERIES-001); IG carousels still blind in Buffer.
+  APPROVAL: no (hypothesis).
