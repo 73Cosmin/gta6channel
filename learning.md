@@ -562,3 +562,10 @@ APPROVAL: none needed (inside the running IG 30-day test).
   EVIDENCE: n=1 post failed twice (INTEL #032) vs 1 carousel sent (INTEL #031). Too thin to call it a pattern.
   ACTION: next IG carousel: no hashtags, 10 slides or fewer, caption without a list of names; watch status (30-day IG carousel test).
   APPROVAL: no (stays a hypothesis)
+
+## 2026-12-15 05:34 run (Tue) - Buffer TT refresh 01:29 UTC Dec 15, IG 23:40 UTC Dec 14, YT 04:05 UTC Dec 14
+- (2026-12-15 05:45, buffer) OBSERVATION: INTEL #030 supercars (owner copy) reads 241,916 views @71.3 h (~72 h window): 16,438 likes, 638 shares, 106 comments, avg watch 18.5 s. FILES #006 scariest locations (owner copy) 4,951 @~4.6 h (not a window); IG INTEL #031/#032 carousels show 0-1 views (IG metrics blind or no reach).
+  HYPOTHESIS: same as Dec 13/14: car lists are the strongest INTEL topic (one post at 242K vs non-car lists 1.4-13K).
+  EVIDENCE: still one car-list at 72 h; INTEL #031 SCOOP cars and #032 Wyman cars owner reads pending (72 h Dec 15 / Dec 17). Hypothesis only.
+  ACTION: keep car lists in rotation; read #031/#032 at 72 h; no rule change.
+  APPROVAL: no (hypothesis).
