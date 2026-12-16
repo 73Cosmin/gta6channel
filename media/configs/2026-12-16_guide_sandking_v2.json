@@ -1,0 +1,15 @@
+{
+ "format": "guide",
+ "footage": "media/raw/yt/sandking/src.mkv",
+ "footage_offset": 0.0,
+ "vo": "media/raw/yt/sandking/vo.mp3",
+ "words": "media/raw/yt/sandking/vo_words.json",
+ "cuts": [[0.0,27.0,1.1,0.5],[7.48,90.0,1.0,0.5],[10.74,69.0,1.0,0.5],[13.6,104.0,1.0,0.6],[20.42,181.5,1.2,0.5],[24.18,330.0,1.0,0.5],[27.82,378.0,1.0,0.5]],
+ "hook": {"img_t": 105.0, "crop": [680,170,1880,846], "img_gamma": 1.1, "label": "VAPID SANDKING XT", "in": 0.0, "out": 6.2, "from": "right"},
+ "hook_y": 840, "caption_y": 1330,
+ "yellow_words": ["SANDKING","GIANT","PORT","GELLHORN","21,000","RIDEOUT","SAVE"],
+ "music": "media/music/synthwave_trap_01.mp3", "music_vol": 0.05,
+ "credit": "Footage: @CODYSEVEN2 (YouTube)",
+ "tail": 0.8,
+ "out": "media/edits/2026-12-16_guide_sandking_v2.mp4"
+}
