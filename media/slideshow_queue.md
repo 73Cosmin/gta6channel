@@ -110,3 +110,7 @@ Avoid: SCOOP containers (#031 done), supercars (#030), garages (#026), Caspahz B
 Avoid: SCOOP containers (#031), supercars (#030), garages (#026), Caspahz BMW/Phoenix/Comet (YT guides), MrRoflWaffles details (#005).
 READY: FILES #006 media/edits/2026-12-14_slides_scariest (2026-12-14 11:30) - 5 scariest GTA 6 locations - source https://youtu.be/TZZQOq-_Xpo - sound suggestion: 'Flower In A Hurricane' (official GTA VI soundtrack) or a slowed creepy ambient sound
 READY: INTEL #032 media/edits/2026-12-14_slides_wyman_cars (2026-12-14 14:30) - All Wyman's car locations - source https://youtu.be/vsjxOOtjMVQ - sound suggestion: 'Flower In A Hurricane' (official GTA VI soundtrack) or a trending car/drive sound. IG caption: caption_ig.txt (20 slides; QA warn only for count)
+
+### Dec 16 (Wed) - built by the slideshow run Dec 16 (no orders; self-picked, focus Easter eggs)
+READY: FILES #007 media/edits/2026-12-16_slides_secret_locations (2026-12-16 11:30) - 5 secret locations not marked on the map - source https://youtu.be/m5JWMEGnq7A - sound suggestion: 'Flower In A Hurricane' (official GTA VI soundtrack) or a slowed creepy ambient sound
+READY: INTEL #034 media/edits/2026-12-16_slides_secret_cars (2026-12-16 14:30) - 7 secret cars + where to find them - source https://youtu.be/IEEJD31ZSHA - sound suggestion: 'Flower In A Hurricane' or a trending car/drive sound. IG caption: caption_ig.txt
