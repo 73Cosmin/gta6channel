@@ -668,3 +668,4 @@ Built FILES #006 (media/edits/2026-12-14_slides_scariest, 13 slides, slot 11:30)
 ## 2026-12-16 06:04 slideshow run (Vienna)
 - validate_rules: READY. No Dec 16 orders in slideshow_queue. Retest tools/yt.sh -F on IEEJD31ZSHA: "cookies no longer valid" + "Sign in to confirm you're not a bot" -> no YouTube source (3rd day in a row). No other verifiable source (X images not verifiable). Nothing built; no READY lines for 11:30 / 14:30.
 - Owner must refresh YT_COOKIES (base64 Netscape file) in the cloud gta6 environment.
+- 08:34 run (Dec 16, Wed): validate_rules READY (v7). Buffer (Vienna 08:35) reachable. YouTube still blocked (yt.sh -F IEEJD31ZSHA: cookies no longer valid, 'Sign in to confirm you're not a bot'); no READY slideshow hand-over for Dec 16; streamer inbox empty; AFTER DARK disabled -> TT 11:30/14:30, YT 07:00 passed empty. Built nothing. No new metrics read. OpusClip/ElevenLabs not used.
